@@ -1,0 +1,337 @@
+@use "variables.scss" as *;
+
+// General Classes
+:root {
+  color-scheme: light dark;
+}
+html {
+  height: 100%;
+  min-width: 100%;
+  background: light-dark($light-background, $dark-background);
+  font-family: system-ui, "Avenir Next", "Oxygen", "Fira Sans", "Droid Sans", Verdana, sans-serif;
+  line-height: 1.5;
+  color: light-dark($black, $white);
+}
+::selection {
+  background: light-dark($light-box-highlight, $dark-box-highlight);
+  color: light-dark($white, $black);
+  text-shadow: none;
+}
+
+// Header
+.header {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: $spacing-website;
+}
+.header_title {
+  &,
+  &:visited {
+    font-size: 3em;
+    font-weight: 600;
+    color: light-dark($light-box-highlight, $dark-box-highlight);
+    padding-top: 0.4rem;
+    margin-bottom: 0.2em;
+    text-decoration: none;
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    cursor: pointer;
+    color: light-dark($light-selector, $dark-selector);
+  }
+}
+.header_menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 0.6rem;
+}
+.header_link {
+  &,
+  &:visited {
+    @include header_menu-element;
+    @include dark-button;
+    margin-left: 0.2rem;
+    margin-right: 0.2rem;
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    @include dark-button_focus;
+  }
+}
+.header_link-selected {
+  @include header_menu-element;
+  border-radius: $rounded-corners;
+  background: light-dark($light-selector, $dark-selector);
+  cursor: default;
+  margin-left: 0.2rem;
+  margin-right: 0.2rem;
+}
+
+// Main Page Game List
+.list {
+  @include button-container;
+  flex-direction: column;
+}
+.list_input {
+  display: none;
+}
+.list_labelpublication,
+.list_labelrelease {
+  &,
+  &:visited {
+    @include light-button;
+    width: 15rem;
+    list-style: none;
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    @include light-button-radio_focus;
+  }
+}
+input#pub:checked ~ .list_labelpublication,
+input#rel:checked ~ .list_labelrelease {
+  background: light-dark($light-selector, $dark-selector);
+  color: light-dark($black, $white);
+  cursor: default;
+}
+input#pub:checked ~ .list_release,
+input#rel:checked ~ .list_publication {
+  display: none;
+}
+input#pub:checked ~ .list_publication,
+input#rel:checked ~ .list_release {
+  display: block;
+}
+.list_publication,
+.list_release {
+  margin-top: $spacing-website;
+}
+.list_year {
+  font-family: "gb";
+  font-size: $font_large;
+  font-weight: 100;
+  clear: both;
+  width: 100%;
+  height: 2.6em;
+  line-height: 2.7em;
+  margin-bottom: 0.2em;
+  color: light-dark(black, black);
+}
+
+// Main Page Game Items
+.game {
+  &,
+  &:visited {
+    @include rounded-box;
+    @include dark-grey-box;
+    @include dark-button;
+    display: inline-block;
+    max-width: 320px;
+
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    @include dark-button_focus;
+  }
+}
+.game_img {
+  image-rendering: pixelated;
+  vertical-align: bottom;
+  margin-bottom: $spacing-game-box;
+}
+.game_title {
+  margin-bottom: $spacing-game-box;
+}
+.game_developers {
+  font-size: $font_small;
+  text-align: left;
+  margin-left: $spacing-game-box;
+  margin-bottom: $spacing-game-box;
+}
+.game_release {
+  font-size: $font_small;
+  text-align: right;
+  margin-right: $spacing-game-box;
+}
+
+// Articles & Pages Container
+.article,
+.page {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0.45rem;
+  padding-right: 0.45rem;
+  max-width: 72ch;
+}
+
+// Articles Footer
+hr {
+  border: 0;
+  height: 2px;
+  background-color: light-dark($black, $white);
+  margin-top: $spacing-paragraph;
+}
+
+// Articles navigation
+.navigation {
+  @include button-container;
+  margin-top: $spacing-paragraph;
+  flex-direction: row;
+}
+.navigation_button {
+  &,
+  &:visited {
+    @include light-button;
+    width: 15rem;
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    @include light-button-selector_focus;
+  }
+}
+
+// Media
+.figure,
+video,
+audio,
+object {
+  @include rounded-box;
+  display: grid;
+  clear: both;
+  background-color: light-dark($light-info-box, $dark-info-box);
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: $spacing-paragraph;
+}
+video {
+  width: 160px;
+}
+object {
+  width: 100%;
+  height: 500px;
+}
+.figure_gb {
+  max-width: 320px;
+}
+.figure_gb img {
+  width: 320px;
+  height: 100%;
+  vertical-align: top;
+  image-rendering: pixelated;
+}
+.figure_pixel {
+  max-width: 70%;
+}
+.figure_pixel img {
+  image-rendering: pixelated;
+  @include width-height;
+}
+.figure_art {
+  max-width: 70%;
+}
+.figure_art img,
+.figure_boxart img {
+  @include width-height;
+}
+.figure_figcaption {
+  padding-top: 0.4em;
+  text-align: center;
+}
+.gallery {
+  display: flex;
+  clear: both;
+  text-align: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: $spacing-paragraph;
+}
+.gallery_element {
+  margin-left: 0.15rem;
+  margin-right: 0.15rem;
+  max-width: 48%;
+}
+.gallery .figure {
+  margin-top: 0.15rem;
+  margin-bottom: 0.15rem;
+}
+.gallery .figure_pixel {
+  max-width: 100%;
+}
+.gallery .figure_art {
+  max-width: 100%;
+}
+.float {
+  margin-top: 0.4em;
+  margin-bottom: 0.4em;
+}
+.float.figure_pixel {
+  max-width: 35%;
+}
+.float.figure_art {
+  max-width: 35%;
+}
+.left {
+  float: left;
+  margin-right: 0.5em;
+}
+.right {
+  float: right;
+  margin-left: 0.5em;
+}
+
+// Media Queries
+@media only screen and (max-width: 640px) {
+  .left, .right {
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .gallery_element,
+  .float.figure_pixel,
+  .figure_pixel,
+  .float.figure_art,
+  .figure_art,
+  .float.figure_boxart,
+  .figure_boxart {
+    max-width: 90%;
+    width: 90%;
+  }
+  .figure_gb img {
+    width: 100%;
+  }
+}
+
+// Footer
+.footer {
+  margin-top: $spacing-website;
+  padding-top: 2em;
+  padding-bottom: 2em;
+  background: light-dark($light-action-box, $dark-action-box);
+  text-align: center;
+}
+.footer_link {
+  &,
+  &:visited {
+    @include link;
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    @include link-focus;
+  }
+}
+.footer_search {
+  margin-top: $spacing-website;
+  margin-bottom: $spacing-website;
+}
+.footer_copyright {
+  font-size: $font_medium;
+}

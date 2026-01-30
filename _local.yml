@@ -1,0 +1,4 @@
+# Site Settings Override When Using Serve
+host: portable-pl.local
+destination: "_site-local"
+exclude: [/_site-local]

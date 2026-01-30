@@ -1,0 +1,9 @@
+{
+  "actions" : {
+    "build" : {
+      "enabled" : true,
+      "script" : "#!\/bin\/zsh\ncd _intégrateur\nzsh intégrateur.sh"
+    }
+  },
+  "openLogOnRun" : "start"
+}

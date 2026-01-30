@@ -1,0 +1,30 @@
+<body>
+  <header class="header">
+    <a class="header_title" href="/">{{ site.title }}</a>
+    <nav class="header_menu">
+      {% assign sorted = site.folio | sort: 'weight' %}
+      {% for item in sorted %}
+        {% if jekyll.environment == 'production' %}
+          {% case handle %}
+            {% assign handle = item.production %}
+            {% when false %}
+            {% else %}
+            {% if page.slug == item.slug %}
+              <div class="header_link-selected">{{ item.title }}</div>
+              {% else %}
+              <a class="header_link" href="/{{ item.slug }}">{{ item.title }}</a>
+            {% endif %}
+          {% endcase %}
+          {% else %}
+            {% if page.slug == item.slug %}
+              <div class="header_link-selected">{{ item.title }}</div>
+              {% else %}
+              <a class="header_link" href="/{{ item.slug }}">{{ item.title }}</a>
+            {% endif %}
+        {% endif %}
+      {% endfor %}
+      {% if jekyll.environment == 'local_serve' %}
+        <a class="header_link" href="/drafts">Drafts</a>
+      {% endif %}
+    </nav>
+  </header>
