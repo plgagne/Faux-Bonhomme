@@ -21,6 +21,7 @@ html {
 // Header
 .header {
   display: flex;
+  background: light-dark($light-action-box, $dark-action-box);
   flex-direction: column;
   text-align: center;
   margin-bottom: $spacing-website;
@@ -30,7 +31,7 @@ html {
   &:visited {
     font-size: 3em;
     font-weight: 600;
-    color: light-dark($light-box-highlight, $dark-box-highlight);
+    color: light-dark($white, $black);
     padding-top: 0.4rem;
     margin-bottom: 0.2em;
     text-decoration: none;
@@ -202,47 +203,25 @@ hr {
 video,
 audio,
 object {
-  @include rounded-box;
   display: grid;
   clear: both;
-  background-color: light-dark($light-info-box, $dark-info-box);
   text-align: center;
   margin-left: auto;
   margin-right: auto;
   margin-bottom: $spacing-paragraph;
 }
-video {
-  width: 160px;
-}
 object {
   width: 100%;
   height: 500px;
 }
-.figure_gb {
-  max-width: 320px;
-}
-.figure_gb img {
-  width: 320px;
-  height: 100%;
-  vertical-align: top;
-  image-rendering: pixelated;
-}
-.figure_pixel {
-  max-width: 70%;
-}
-.figure_pixel img {
-  image-rendering: pixelated;
-  @include width-height;
-}
-.figure_art {
-  max-width: 70%;
-}
-.figure_art img,
-.figure_boxart img {
-  @include width-height;
+.figure_img,
+.article img {
+  max-width: 100%;
 }
 .figure_figcaption {
-  padding-top: 0.4em;
+  background: light-dark($light-info-box, $dark-info-box);
+  padding-top: $spacing-game-box;
+  padding-bottom: $spacing-game-box;
   text-align: center;
 }
 .gallery {

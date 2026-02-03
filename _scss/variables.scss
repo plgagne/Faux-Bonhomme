@@ -1,21 +1,21 @@
 // # Éléments fondamentaux
 // Couleurs mode Light
 $light-background: #fbfbfb;
-$light-box-highlight: black;
+$light-box-highlight: #79bbff;
 $light-selector: #4183c4;
-$light-action-box: #4e4d4a;
+$light-action-box: #79bbff;
 $light-info-box: #c1c1c1;
 
 // Couleurs mode Dark
 $dark-background: #353432;
-$dark-box-highlight: #A82332;
+$dark-box-highlight: #79bbff;
 $dark-selector: #4183C4;
-$dark-action-box: #4e4d4a;
+$dark-action-box: #79bbff;
 $dark-info-box: #636260;
 
 // Noir & Blanc
 $white: #fbfbfb;
-$black: black;
+$black: #353432;
 
 // Tailles de la typographie
 $font_largest: 3em;
@@ -116,7 +116,7 @@ $spacing-game-box: 0.2rem;
 // Bouton foncé
 @mixin dark-button {
   border-radius: $rounded-corners;
-  color: light-dark($light-box-highlight, $dark-box-highlight);
+  color: light-dark($white, $black);
   text-decoration: none;
 }
 @mixin dark-button_focus {
