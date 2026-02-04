@@ -20,9 +20,9 @@ Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort.reverse_each do |path|
 
   begin
     File.rename(path, new_path)
-    puts "Renommer: #{path} -> #{new_path}"
+    puts "Renommé: #{path} -> #{new_path}"
   rescue => e
-    warn "A échoué de renommer: #{path}: #{e}"
+    warn "A échoué: #{path}: #{e}"
   end
 
 end
