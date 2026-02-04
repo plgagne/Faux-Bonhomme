@@ -41,7 +41,7 @@ Dir.glob("_temp/**/*.{md,txt}").each do |file|
         .tr(" ", "_")
         .gsub(/[^a-z0-9._-]/, "")
       end.join("/")
-    "![#{alt}](#{path})"
+    "{% include figure.html filename=\"#{path}\" figcaption=\"#{alt}\" %}"
   end
 
   # Écrire les changements dans le fichier
