@@ -1,12 +1,7 @@
 {
-  "art": {
+  "image": {
     "alt": "Picture",
     "extension": "jpg",
-    "name": "art"
-  },
-  "art-png": {
-    "alt": "Picture",
-    "extension": "png",
     "name": "art"
   },
   "audio": {
@@ -17,27 +12,12 @@
     "type": "audio/mpeg",
     "wrapper": "audio"
   },
-  "boxart": {
-    "alt": "Boxart",
-    "extension": "jpg",
-    "name": "boxart"
-  },
-  "boxart-png": {
-    "alt": "Boxart",
-    "extension": "png",
-    "name": "boxart"
-  },
   "pdf": {
     "data-location": "data",
     "extension": "pdf",
     "name": "pdf",
     "type": "application/pdf",
     "wrapper": "object"
-  },
-  "pixel": {
-    "alt": "Screenshot",
-    "extension": "png",
-    "name": "pixel"
   },
   "video": {
     "controllers": "controls loop",
