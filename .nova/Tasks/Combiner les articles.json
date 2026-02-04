@@ -2,7 +2,7 @@
   "actions" : {
     "build" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\ncd _intégrateur\nruby intégrateur.rb"
+      "script" : "#!\/bin\/zsh\ncd _combinateur\nruby combinateur.rb"
     }
   },
   "openLogOnRun" : "start"
