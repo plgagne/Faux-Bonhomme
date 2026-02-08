@@ -1,4 +1,4 @@
 # Site Settings Override When Using Serve
-host: portable-pl.local
+host: macbook-pro.local
 destination: "_site-local"
 exclude: [/_site-local]

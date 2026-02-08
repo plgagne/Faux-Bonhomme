@@ -2,7 +2,7 @@
   "actions" : {
     "build" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\n# Make resized social media card images\nfind \"assets\" -type f -name '*-start.png' -print0 | while IFS= read -r -d '' line; do\n  filename=\"${line%.*}\"\n  finalname=\"${filename}-social-share-card.png\"\n  if [ ! -f \"${finalname}\" ]; then\n\techo \"${RED}Card image for \"${line}\" does not exist.\"\n\tcp \"${line}\" \"${finalname}\"\n\tmagick mogrify -interpolate nearest -filter point -resize 437.5% \"$finalname\"\n\tmagick mogrify -bordercolor black -border 250x0 \"$finalname\"\n\techo \"${RED}Card image \"${finalname}\" done\"\n  fi\ndone\necho \"${RED}Card images checked\"\n\necho \"${RED}Removing _site\"\nrm -r _site\n\n# Bâtir le site\necho \"${RED}Building site\"\nJEKYLL_ENV=production bundle exec jekyll build --profile --config _config.yml\n\n# Minify\necho \"${RED}Minifying _site\"\nminify -r -o _site\/ _site\/ --match \"*.css\" --match \"*.html\" --match \"*.json\" --match \"*.xml\"\n\necho \"${RED}Done\""
+      "script" : "#!\/bin\/zsh\n# Make resized social media card images\nfind \"assets\" -type f -name '*-start.png' -print0 | while IFS= read -r -d '' line; do\n  filename=\"${line%.*}\"\n  finalname=\"${filename}-social-share-card.png\"\n  if [ ! -f \"${finalname}\" ]; then\n\techo \"${RED}Card image for \"${line}\" does not exist.\"\n\tcp \"${line}\" \"${finalname}\"\n\tmagick mogrify -interpolate nearest -filter point -resize 437.5% \"$finalname\"\n\tmagick mogrify -bordercolor black -border 250x0 \"$finalname\"\n\techo \"${RED}Card image \"${finalname}\" done\"\n  fi\ndone\necho \"${RED}Card images checked\"\n\necho \"${RED}Removing _site\"\nrm -r _site\n\n# Bâtir le site\necho \"${RED}Building site\"\nJEKYLL_ENV=production bundle exec jekyll build --profile --config _config.yml\n\n# Bâtir la copie pour Annie\necho \"${RED}Construction de la copie pour Annie\"\nJEKYLL_ENV=copie_de_annie bundle exec jekyll build --profile --config _config.yml --destination '\/Users\/plgagne\/Library\/Mobile Documents\/com~apple~CloudDocs\/Faux bonhomme\/Site web'\n\n# Minify\necho \"${RED}Minifying _site\"\nminify -r -o _site\/ _site\/ --match \"*.css\" --match \"*.html\" --match \"*.json\" --match \"*.xml\"\n\necho \"${RED}Done\""
     },
     "clean" : {
       "enabled" : true,
@@ -10,7 +10,7 @@
     },
     "run" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\necho \"${RED}Removing _site-local\"\nrm -r _site-local\nJEKYLL_ENV=local_serve bundle exec jekyll serve --host 0.0.0.0 --incremental --livereload --force_polling --config _config.yml,_local.yml --trace --profile"
+      "script" : "#!\/bin\/zsh\necho \"${RED}Removing _site-local\"\nrm -r _site-local\nJEKYLL_ENV=local_serve bundle exec jekyll serve --host macbook-pro.local --port 5000 --incremental --livereload --force_polling --config _config.yml,_local.yml --trace --profile"
     }
   },
   "openLogOnRun" : "start"
