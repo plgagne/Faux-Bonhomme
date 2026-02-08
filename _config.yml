@@ -12,10 +12,11 @@ exclude: [/_site-local, /_folio/test-suite.md]
 collections:
   articles:
     output: true
-    permalink: /articles/:title
+    permalink: /articles/:slug
   folio:
     output: true
     permalink: /:slug
+    layout: page
 
 defaults:
   -
@@ -25,6 +26,12 @@ defaults:
     values:
       layout: article
       article: true
+  -
+    scope:
+      path: ""
+      type: folio
+    values:
+      layout: page
 
 ## SASS
 sass:
