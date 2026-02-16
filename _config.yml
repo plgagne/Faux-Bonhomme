@@ -42,7 +42,7 @@ sass:
 ## Markdown
 markdown: kramdown
 kramdown:
-  entity_output: :symbolic
+  hard_wrap: false
 
 ## Plugins
 plugins:

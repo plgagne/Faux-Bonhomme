@@ -2,8 +2,8 @@
 {% if include.class == 'gallery' %}
   <div class="gallery_element">
 {% endif %}
-<figure class="figure{% if include.class %} {{ include.class }}{% endif %}">
-<img class="figure_img" src="{{ include.filename }}" {% imagesize variable:props %} alt="{{ figure.figcaption }}">
-{% if include.figcaption %}<figcaption class="figure_figcaption">{{ include.figcaption | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines }}</figcaption>{% endif %}
+<figure class="figure{% if include.class %} {{ include.class }}{% endif %}" markdown="0">
+<img class="figure_img" src="{{ include.filename }}" alt="{{ include.figcaption | split: '[^' | first | strip_html }}">
+{% if include.figcaption %}<figcaption class="figure_figcaption" markdown="span">{{ include.figcaption }}</figcaption>{% endif %}
 </figure>
 {% if include.class == 'gallery' %}</div>{% endif %}
