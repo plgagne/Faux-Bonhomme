@@ -6,13 +6,13 @@ publication: 2026-02-10
 ---
 # Bonhomme Pointe-Gatineau
 
-- *Ville/Municipalité:* Pointe-Gatineau (fusionnée en 1975 à Gatineau puis en 2002 à la grande ville de Gatineau)
-- *Population:* 15 640 en 1971
-- *Région:* Outaouais
-- *Province:* Québec
-- *Statut:* Actif sous une nouvelle formule
-- *Dates:* 1946-1965, 1966-1975, 2019 à aujourd’hui
-- *Nombre d’éditions:* 10 pour 1966-1975
+- **Ville/Municipalité:** Pointe-Gatineau (fusionnée en 1975 à Gatineau puis en 2002 à la grande ville de Gatineau)
+- **Population:** 15 640 en 1971
+- **Région:** Outaouais
+- **Province:** Québec
+- **Statut:** Actif sous une nouvelle formule
+- **Dates:** 1946-1965, 1966-1975, 2019 à aujourd’hui
+- **Nombre d’éditions:** 10 pour 1966-1975
 
 {% include figure.html filename="/ressources/pointe_gatineau/image_1_carte.png" figcaption="L'ancienne ville de Pointe-Gatineau est en Outaouais[^1]" %}
 
@@ -23,12 +23,14 @@ Jadis, beaucoup des anciennes villes, des villages, des paroisses, des écoles e
 Mais les carnavals et les faux bonhommes furent très populaires dans les années soixante et soixante-dix. Pour dix années, la ville de Pointe-Gatineau a tenu un Carnaval dynamique et a eu un des bonhommes les plus mémorables. Son visage hante encore les enfants qui l’ont côtoyé durant ces années.
 
 ## Le secteur de Pointe-Gatineau
-{% include figure.html filename="/ressources/pointe_gatineau/image_2_gatineau_point_carte_postale.jpg" figcaption="Pointe-Gatineau en 190?. Source: BAnQ[^2]" %}
+{% include figure.html filename="/ressources/pointe_gatineau/image_2_gatineau_point_carte_postale.jpg" figcaption="Pointe-Gatineau en 190?. Source: BAnQ[^2]" class="float right" %}
 
 Pointe-Gatineau a connu beaucoup de changements dans les dernières décennies et il m’a été difficile (sans une recherche plus approfondie) de trouver certains lieux mentionnés dans les sources. Ce secteur est situé à la jonction de la rivière Gatineau et de la rivière des Outaouais et a subi de nombreuses inondations. La plus récente en 2019. Ainsi, les emplacements mentionnés dans les articles ont beaucoup changé, surtout le secteur de la paroisse Saint-Jean-de-Brébeuf qui est presque méconnaissable.
 
-{% include figure.html filename="/ressources/pointe_gatineau/image_3_le_secteur_de_la_paroisse_st-francois.jpg" figcaption="Le secteur de la paroisse Saint-François en 1941, photo prise du pont Lady Aberdeen, vue sur la rivière Gatineau. Source BAnQ[^3]." %}
-{% include figure.html filename="/ressources/pointe_gatineau/image_4_innondation_76.jpg" figcaption="Une autre inondation en 1976 vue sur la rue Saint-Louis et l’autoroute 5. Source : Ville de Gatineau[^4]." %}
+<div class="gallery">
+{% include figure.html filename="/ressources/pointe_gatineau/image_3_le_secteur_de_la_paroisse_st-francois.jpg" figcaption="Le secteur de la paroisse Saint-François en 1941, photo prise du pont Lady Aberdeen, vue sur la rivière Gatineau. Source BAnQ[^3]." class="gallery" %}
+{% include figure.html filename="/ressources/pointe_gatineau/image_4_innondation_76.jpg" figcaption="Une autre inondation en 1976 vue sur la rue Saint-Louis et l’autoroute 5. Source : Ville de Gatineau[^4]." class="gallery" %}
+</div>
 
 ## Avant 1966
 Avant 1966, j’ai pu trouver trois carnavals dans trois paroisses de la ville de Pointe-Gatineau: la paroisse Saint-Jean-de-Brébeuf, la paroisse Saint-François et la paroisse Saint-Rosaire.
@@ -45,22 +47,22 @@ J’ai pu trouver une seule source du Carnaval de cette paroisse. Celle-ci date 
 {% include figure.html filename="/ressources/pointe_gatineau/image_6_saint-francois_le_droit_16_fevrier_1946.png" figcaption="Source: Le Droit[^6]" %}
 
 ## Carnaval de la paroisse Saint-Jean-de-Brébeuf
-{% include figure.html filename="/ressources/pointe_gatineau/image_7_brebeuf.jpg" figcaption="L’ancienne église de Saint-Jean-de-Brébeuf dans Pointe-Gatineau au 1367 rue Saint-Louis. Source: Les églises du Québec[^7]" %}
+{% include figure.html filename="/ressources/pointe_gatineau/image_7_brebeuf.jpg" figcaption="L’ancienne église de Saint-Jean-de-Brébeuf dans Pointe-Gatineau au 1367 rue Saint-Louis. Source: Les églises du Québec[^7]" class="float left" %}
 
 En 1964, l’Abbé Jean-Paul Cousineau chapeaute le projet de construction d’un centre communautaire avec chapelle, bureaux, salles et résidence à partir d’un
 bâtiment commercial en vente au lieu d'avoir une église traditionnelle dans ce secteur, faute de moyens financiers.
 
 Les sources sont rares pour ce Carnaval de ce secteur. J’ai pu en trouver deux pour 1965, soit la dernière année avant la fusion des trois carnavals de la Pointe.
 
-{% include figure.html filename="/ressources/pointe_gatineau/image_8_brebeuf_le_droit_5_fevrier_1965.png" figcaption="Source: Le Droit.[^8]" %}
-
 On trouve deux éditions presque une après l’autre, la première étant du 19 au 21 février 1965. La reine fut choisie parmi les princesses comme elle avait vendu le plus de billets pour le tirage. Pour ce qui est des activités, il y a eu un tournoi de ballon sur glace avec un prix de 100$ et un trophée. Le second prix fut de 50$. Il y a eu des courses d’autos-neige, des courses de chien, du hockey et des sculptures sur glace. Il y a aussi eu un grand défilé auquel prirent part les cadets de Saint-Rédempteur de Hull et les majorettes de Pointe-Gatineau.
-
-{% include figure.html filename="/ressources/pointe_gatineau/image_9_p174.s1d28561_2_fonds_champlain_marcil.jpg" figcaption="Défilé de majorettes à Pointe-Gatineau, 20 octobre 1962. Source: Fonds Champlain Marcil, BAnQ[^9]" %}
 
 L’autre Carnaval eut lieu au printemps en mars 1965. Il y eut des courses de chiens, un marathon de twist et le couronnement d’une reine, d’un roi, d’un duc, d’une duchesse d’une princesse et d’un prince.
 
+<!-- carrousel -->
+{% include figure.html filename="/ressources/pointe_gatineau/image_8_brebeuf_le_droit_5_fevrier_1965.png" figcaption="Source: Le Droit.[^8]" %}
+{% include figure.html filename="/ressources/pointe_gatineau/image_9_p174.s1d28561_2_fonds_champlain_marcil.jpg" figcaption="Défilé de majorettes à Pointe-Gatineau, 20 octobre 1962. Source: Fonds Champlain Marcil, BAnQ[^9]" %}
 {% include figure.html filename="/ressources/pointe_gatineau/image_10_brebeuf_le_droit_16_mars_1965.png" figcaption="Source: Le Droit[^10]" %}
+<!-- fin-carrousel -->
 
 ## Carnaval de la paroisse Saint-Rosaire
 {% include figure.html filename="/ressources/pointe_gatineau/image_11_notre_dame_du_rosaire.jpeg" figcaption="Église Notre-Dame-du-Très-Saint-Rosaire au 5, rue Saint-Arthur. Elle est toujours ouverte en 2026. Source: Églises du Québec[^11]" %}
