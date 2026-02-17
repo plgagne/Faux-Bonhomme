@@ -1,5 +1,6 @@
 # Faux Bonhomme
 ## Tâches
+- demander à annie les trois fichiers du moodboard
 - Créer un intégrateur solide
   - ajouter une étape de validation (avec mdl-markdownlint)
   - échec sur certaines situations supposément correcte
@@ -7,6 +8,7 @@
 - bonhomme2 en direct dans le bas
 - ceinture fléché saur le coté
 - couleurs basé sur le moodboard
+- mettre à jour le schema.org dans le head
 
 ## Liste de vérification pour publication d'un article
 - [] Vérifier que toutes les dates sont bien incluses
