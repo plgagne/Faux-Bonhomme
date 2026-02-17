@@ -1,0 +1,43 @@
+.carrousel input[type="radio"] {
+  display: none;
+}
+
+.carrousel_track {
+  overflow: hidden;
+}
+
+.carrousel_slides {
+  display: flex;
+  width: calc(var(--count) * 100%);
+  transition: transform 0.4s ease;
+}
+
+.carrousel_slide {
+  width: calc(100% / var(--count));
+  flex-shrink: 0;
+}
+
+.carrousel_slide label {
+  display: block;
+  cursor: pointer;
+}
+
+.carrousel_dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.carrousel_dots label {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+  display: block;
+}
+
+.carrousel_dots label.active {
+  background: #333;
+}
