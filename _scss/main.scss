@@ -208,13 +208,13 @@ hr {
 video,
 audio,
 object {
-  display: grid;
+  @include rounded-box;
   clear: both;
   text-align: center;
   margin-left: auto;
   margin-right: auto;
   margin-bottom: $spacing-paragraph;
-  width: 55%;
+  background-color: light-dark($light-info-box, $dark-info-box);
 }
 object {
   width: 100%;
@@ -258,12 +258,6 @@ object {
   margin-bottom: 0.4em;
   width: 50%;
 }
-.float.figure_pixel {
-  max-width: 35%;
-}
-.float.figure_art {
-  max-width: 35%;
-}
 .left {
   float: left;
   margin-right: 0.5em;
@@ -289,9 +283,6 @@ object {
   .figure_boxart {
     max-width: 90%;
     width: 90%;
-  }
-  .figure_gb img {
-    width: 100%;
   }
 }
 
