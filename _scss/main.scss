@@ -227,6 +227,7 @@ object {
 }
 .figure_img {
   max-width: 100%;
+  cursor: pointer;
 }
 .figure_figcaption {
   background: light-dark($light-info-box, $dark-info-box);

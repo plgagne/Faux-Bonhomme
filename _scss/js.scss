@@ -1,5 +1,6 @@
 @use "variables.scss" as *;
 
+//Carrousel
 .carrousel input[type="radio"] {
   display: none;
 }
@@ -44,4 +45,16 @@
 .carrousel_dots label.active {
   background: light-dark($light-selector, $dark-selector);
   cursor: default;
+}
+//Zoom
+img.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 9999;
+  cursor: zoom-out;
 }
