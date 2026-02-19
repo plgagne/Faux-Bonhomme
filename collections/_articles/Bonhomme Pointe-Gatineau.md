@@ -65,7 +65,7 @@ L’autre Carnaval eut lieu au printemps en mars 1965. Il y eut des courses de c
 <!-- fin-carrousel -->
 
 ## Carnaval de la paroisse Saint-Rosaire
-{% include figure.html filename="/ressources/pointe_gatineau/image_11_notre_dame_du_rosaire.jpeg" figcaption="Église Notre-Dame-du-Très-Saint-Rosaire au 5, rue Saint-Arthur. Elle est toujours ouverte en 2026. Source: Églises du Québec[^11]" %}
+{% include figure.html filename="/ressources/pointe_gatineau/image_11_notre_dame_du_rosaire.jpeg" figcaption="Église Notre-Dame-du-Très-Saint-Rosaire au 5, rue Saint-Arthur. Elle est toujours ouverte en 2026. Source: Églises du Québec[^11]" class="float left" %}
 
 J’ai seulement pu trouver des traces du Carnaval de la paroisse St-Rosaire après 1964. Ainsi, j’ignore s’il y a eu des éditions précédentes comme il n’y a aucune mention de carnavals avant ces années. Il y a eu deux éditions avant la fusion des trois carnavals soit 1964 et 1965.
 
@@ -73,13 +73,14 @@ Du 14 au 16 février 1964, il y a aurait eu cinq (ou six selon l’article) duch
 
 C’est finalement Pierrette Côté qui remporte le titre. Le tout avait lieu au gymnase Renaud et à la patinoire Saint-Rosaire. Le Carnaval était organisé par l’Association des loisirs de la paroisse.
 
-{% include figure.html filename="/ressources/pointe_gatineau/image_12_saint-rosaire_le_droit_17_fevrier_1964.png" figcaption="Source: Le Droit[^12]" %}
-
 L’année suivante, du 11 au 14 février 1965, trois duchesses se présentent: Jocelyne Paquet, représentante des Chevaliers de Champlain, Pauline Hammond, représentante de la chambre de commerce et Nicole Brunet, représentante de la légion canadienne. Pauline Hammond fut élue reine avec le nom de Pauline première. Elle fut couronnée par Pierrette Côté, la reine de l'année précédente. Les deux duchesses ont reçu des diadèmes.
 
 On assista à un défilé, un jeu paroissial, un gala et un feu de joie. Il y a aussi eu un concours d’endurance de patins où six jeunes ont battu le record régional. Roger Charbonneau et Jacques Régimbald ont patiné sans interruption pendant 31 heures 45 minutes. L’ancien record était de 20 heures.
 
+<div class="gallery">
+{% include figure.html filename="/ressources/pointe_gatineau/image_12_saint-rosaire_le_droit_17_fevrier_1964.png" figcaption="Source: Le Droit[^12]" %}
 {% include figure.html filename="/ressources/pointe_gatineau/image_13_saint-rosaire_le_droit_11_fevrier_1965.png" figcaption="Source : Le Droit[^13]" %}
+</div>
 
 ## 1966: Une première édition du nouveau Carnaval fusionné
 

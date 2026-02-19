@@ -9,6 +9,7 @@
 - ceinture fléché saur le coté
 - couleurs basé sur le moodboard
 - mettre à jour le schema.org dans le head
+- choisir une police pour le titre
 
 ## Liste de vérification pour publication d'un article
 - [] Vérifier que toutes les dates sont bien incluses
