@@ -23,7 +23,8 @@ html {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  background: light-dark($light-action-box, $dark-action-box);
+  background-image: url('/ressources/Bonhomme3long.jpg');
+  background-size: contain;
   margin-bottom: $spacing-website;
 }
 .header_logo {
@@ -33,7 +34,6 @@ html {
     flex-direction: row;
     align-self: center;
     color: light-dark($white, $black);
-    text-decoration: none;
   }
   &:hover,
   &:focus,
@@ -48,6 +48,11 @@ html {
 }
 .header_logo-title {
   align-self: center;
+  font-family: 'Lobster Two';
+  font-weight: 400;
+  font-style: normal;
+  filter: drop-shadow(1px 1px 3px black)
+          drop-shadow(0px 0px 8px rgba(0,0,0,0.5));
 }
 .header_menu {
   align-self: center;
@@ -310,4 +315,11 @@ object {
 }
 .footer_copyright {
   font-size: $font_medium;
+}
+#bonhomme-bas {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 20%;
+  image-rendering: smooth;
 }

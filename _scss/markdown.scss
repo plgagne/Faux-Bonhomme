@@ -7,9 +7,15 @@ h1, h2 {
 h1 {
   font-size: $font_largest;
 }
+h1, h2, h3 {
+  font-family: 'Fjalla One';
+}
 h2 {
   font-size: $font_very-large;
   margin-top: $spacing-paragraph;
+}
+h3 {
+  font-size: $font_large;
 }
 /* Lists */
 ul,
@@ -29,7 +35,6 @@ ol {
 li {
   margin-left: 1.2em;
 }
-h3,
 caption {
   font-size: $font_large;
   font-weight: bold;
