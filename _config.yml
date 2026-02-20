@@ -2,11 +2,11 @@
 title: "Faux Bonhomme"
 domain: "fauxbonhomme.com"
 url: ""
-email: "annie@fauxbonhomme.com"
+email: "fauxbonhomme@gmail.com"
 description: "Description à écrire"
 incremental: false
 collections_dir: collections
-exclude: [/_site-local, /_folio/test-suite.md]
+exclude: [/_site-local]
 lang: fr_CA
 locale: fr_CA
 
