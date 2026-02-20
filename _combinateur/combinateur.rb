@@ -33,7 +33,7 @@ Dir.glob("_temp/**/*.{md,txt}").each do |file|
   original = contents.dup
 
   # Retirer les caractères non souhaité dans les liens d'images
-  contents.gsub!(/!\[([^\]]*)\]\(([^)]*)\)/) do
+  contents.gsub!(/!\[(.*?)\]\(([^)]*)\)/) do
     alt  = Regexp.last_match(1)
     # Séparer l'URL, et retirer
     path = Regexp.last_match(2).split("/").map do |part|
