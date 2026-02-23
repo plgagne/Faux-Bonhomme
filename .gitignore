@@ -50,3 +50,7 @@ Gemfile.lock
 .jekyll-metadata
 _site-local/
 _temp
+
+# NPM #
+######################
+node_modules
