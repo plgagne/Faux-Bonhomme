@@ -6,6 +6,7 @@
 - Insérer un article test
 - mettre à jour le schema.org dans le head
 - choisir une MEILLEURE police pour le titre
+- intégrer leaflet pour la carte
 
 
 ## Liste de vérification pour publication d'un article
