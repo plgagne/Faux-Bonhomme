@@ -6,9 +6,16 @@ email: "fauxbonhomme@gmail.com"
 description: "Description à écrire"
 incremental: false
 collections_dir: collections
-exclude: [/_site-local]
 lang: fr_CA
 locale: fr_CA
+
+## Exclusions
+exclude:
+  - /_site-local
+  - README.md
+  - package.json
+  - node_modules
+  - package-lock.json
 
 ## Use of Collections for underscored folders
 collections:
@@ -19,6 +26,9 @@ collections:
     output: true
     permalink: /:slug
     layout: page
+  racine:
+    output: true
+    permalink: /:name
 
 defaults:
   -
