@@ -1,3 +1,0 @@
-[submodule "_plugins/leaflet"]
-	path = _plugins/leaflet
-	url = https://github.com/Leaflet/Leaflet.git
