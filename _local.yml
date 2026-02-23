@@ -1,4 +1,3 @@
 # Site Settings Override When Using Serve
 host: macbook-pro.local
 destination: "_site-local"
-exclude: [/_site-local]
