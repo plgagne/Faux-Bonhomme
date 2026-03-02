@@ -21,4 +21,5 @@
 - [] Bâtir avec la tâche Production
 - [] Git Push le dossier _site
 - [] Vérifier que tout fonctionne en ligne
-- [] Publier le lien de l'article sur Mastodon
+- [] Publier le lien de l'article sur Mastodon# deploy
+
