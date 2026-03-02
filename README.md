@@ -5,8 +5,10 @@
   - échec sur certaines situations supposément correcte
 - Insérer un article test
 - mettre à jour le schema.org dans le head
-- choisir une MEILLEURE police pour le titre
+- mettre la MEILLEURE police avec l'image pour le titre
 - intégrer leaflet pour la carte
+- transférer le social-card a la structure actuelle
+- arrêter l'erreur de JS quand il n'y a pas de caroussel
 
 
 ## Liste de vérification pour publication d'un article
