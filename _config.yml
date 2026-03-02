@@ -3,6 +3,7 @@ title: "Faux Bonhomme"
 domain: "fauxbonhomme.com"
 url: ""
 email: "fauxbonhomme@gmail.com"
+author: "La duchesse de la recherche"
 description: "Description à écrire"
 incremental: false
 collections_dir: collections
