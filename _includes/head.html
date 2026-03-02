@@ -13,11 +13,7 @@
   <link rel="canonical" href="{% if page.slug == 'index' %}{{ site.url }}{% else %}{{ site.url }}{{ page.url }}{% endif %}">
   <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS feed for {{ site.title }}">
   <link rel="alternate" type="application/json" href="/feed.json" title="JSON Feed for {{ site.title }}">
-  {% if jekyll.environment == 'copie_de_annie' %}
-    <link rel="stylesheet" href="{{ page.depth }}style.css">
-  {% else %}
-    <link rel="stylesheet" href="/style.css">
-  {% endif %}
+  <link rel="stylesheet" href="/ressources/style.css">
   <title>{% if page.slug == 'index' %}{{ site.title }}{% else %}{{ page.title }} — {{ site.title }}{% endif %}</title>
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#4e4d4a">
@@ -53,7 +49,7 @@
     "url": "{{ site.url }}",
     "genre": "Carnaval",
     "description": "{{ site.description }}",
-    "author": {"@type": "Person","name": "La duchesse de la recherche","url": "https://fauxbonhomme.com/a-propos"}
+    "author": {"@type": "Person","name": "{{ site.author }}","url": "https://fauxbonhomme.com/a-propos"}
   }
   </script>
 
