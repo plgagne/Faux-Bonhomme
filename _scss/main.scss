@@ -22,44 +22,67 @@ html {
 .header {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  background-image: url('/ressources/header.jpg');
-  background-size: contain;
+  background: light-dark($light-action-box, $dark-action-box);
   margin-bottom: $spacing-website;
+  height: 8rem;
+  overflow: hidden;
 }
 .header_logo {
   &,
   &:visited {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    margin-left: 3rem;
     align-self: center;
-    color: light-dark($white, $black);
+    fill: light-dark($white, $white);
   }
   &:hover,
   &:focus,
   &:active {
     cursor: pointer;
-    color: light-dark($light-selector, $dark-selector);
+    fill: light-dark($light-box-highlight, $dark-box-highlight);
   }
 }
-.header_logo-img {
-  max-height: 5rem;
-  margin: $spacing-website;
-}
 .header_logo-title {
-  align-self: center;
-  font-family: 'Lobster Two';
-  font-weight: 400;
-  font-style: normal;
-  filter: drop-shadow(1px 1px 3px black)
-          drop-shadow(0px 0px 8px rgba(0,0,0,0.5));
-}
-.header_menu {
-  align-self: center;
   display: flex;
-
+  flex-direction: column;
+  align-items: center;
+  place-self: center;
+  grid-area: 1 / 1;
 }
-.header_link {
+.header_logo-title-line1 {
+  align-self: left;
+  font-family: 'Bowlby One SC';
+  font-weight: 400;
+  font-size: 2.7rem;
+  color: light-dark($dark-selector, $dark-selector);
+  z-index: 1;
+  line-height: 1;
+}
+.header_logo-title-line2 {
+  align-self: left;
+  font-family: 'Cormorant';
+  font-weight: 500;
+  font-size: 1.8rem;
+  color: light-dark($dark-action-box, $dark-action-box);
+  z-index: 1;
+  line-height: 1;
+  padding-left: 0.2rem;
+}
+.header_logo-background {
+  width: 10rem;
+  height: 10rem;
+  z-index: 0;
+  grid-area: 1 / 1;
+  transform: rotate(32deg);
+  place-self: center;
+}
+.nav_menu {
+  display: flex;
+  align-self: center;
+  background: light-dark($light-action-box, $dark-action-box);
+  margin-bottom: $spacing-website;
+}
+.nav_link {
   &,
   &:visited {
     @include header_menu-element;
@@ -73,7 +96,7 @@ html {
     @include dark-button_focus;
   }
 }
-.header_link-selected {
+.nav_link-selected {
   @include header_menu-element;
   border-radius: $rounded-corners;
   background: light-dark($light-selector, $dark-selector);
