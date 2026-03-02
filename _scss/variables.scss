@@ -54,7 +54,6 @@ $spacing-game-box: 0.2rem;
   src: url('/ressources/typo/BowlbyOneSC-Regular.woff2') format('Woff2');
 }
 
-
 // Liens
 @mixin link {
   color: light-dark($light-selector, $dark-selector);

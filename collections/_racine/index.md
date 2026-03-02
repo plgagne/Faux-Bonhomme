@@ -7,5 +7,5 @@ weight: 1
 <section class="list_publication">
 {% assign sorted = site.articles | sort: "publication" | reverse %}
 {% for article in sorted %}
-  {% include game.html %}
+  {% include bonhomme.html %}
 {% endfor %}

@@ -1,0 +1,7 @@
+<a class="bonhomme" href="/articles/{{ article.slug }}">
+{% capture image-variable %}/ressources/{{ article.slug }}/00.jpg{% endcapture %}
+  <img class="game_img" src="{{ image-variable }}" alt="{{ article.title }}">
+  <div class="bonhomme_title">{{ article.title }}</div>
+  {% if gamerelease %}<div class="game_developers">{{ article.developers }}</div>
+  <div class="game_release">First released in {{ article.release-date | date: "%B %Y"}}</div>{% endif %}
+</a>
