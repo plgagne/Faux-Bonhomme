@@ -1,11 +1,11 @@
 ---
 Manquablement: "Ayoye s'il-vous-plaît"
 slug: contrecoeur
-title: "Bonhomme Contrecoeur"
+title: "Contrecoeur"
 adresse: "5000 Rte Marie-Victorin, Contrecoeur, QC J0L 1C0"
 publication: "2026-02-10"
 ---
-# Bonhomme Contrecoeur
+# Contrecoeur
 
 - *Ville/Municipalité:* Contrecœur
 - *Population:* autour de 3000 en 1960, 9 480 habitants en 2021

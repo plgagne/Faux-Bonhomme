@@ -16,7 +16,7 @@
       "date_published": "{{ article.publication | date: "%FT%T-05:00" }}",
       "url": "{{ article.url | prepend: site.url }}",
       "title": {{ article.title | jsonify }},
-      "image": "/assets/{{ article.slug }}/{{ article.slug }}-start.png",
+      "image": "/assets/{{ article.slug }}/00.jpg",
       "banner-image": "/assets/{{ article.slug }}/{{ article.slug }}-start-social-share-card.png",
       "content_html": {{ article.content | markdownify | jsonify }}
       }{% unless forloop.last %},

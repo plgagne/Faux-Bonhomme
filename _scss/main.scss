@@ -79,17 +79,19 @@ html {
 .nav_menu {
   display: flex;
   justify-content: center;
+  @include button-container;
   margin-bottom: $spacing-website;
 }
 .nav_link {
   &,
   &:visited {
-
+  @include light-button;
+  width: 15rem;
   }
   &:hover,
   &:focus,
   &:active {
-
+  @include light-button-selector_focus;
   }
 }
 .nav_link-selected {
@@ -256,14 +258,12 @@ object {
   justify-content: center;
   margin-bottom: $spacing-paragraph;
 }
-.gallery_element {
-  margin-left: 0.15rem;
-  margin-right: 0.15rem;
-  max-width: 48%;
-}
 .gallery .figure {
   margin-top: 0.15rem;
   margin-bottom: 0.15rem;
+  margin-left: 0.15rem;
+  margin-right: 0.15rem;
+  max-width: 48%;
 }
 .gallery .figure_pixel {
   max-width: 100%;
