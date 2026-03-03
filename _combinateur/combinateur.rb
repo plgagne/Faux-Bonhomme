@@ -27,6 +27,46 @@ Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort.reverse_each do |path|
 
 end
 
+# Optimiser les images avec ImageOptim
+image_files = Dir.glob("_temp/**/*.{jpg,jpeg,png,gif,svg}")
+unless image_files.empty?
+  puts "Optimisation des images avec ImageOptim..."
+  system("imageoptim", *image_files)
+end
+
+# Optimiser les PDFs avec Ghostscript
+GS_SETTINGS = "/screen" # /screen, /ebook, /printer, /prepress
+
+Dir.glob("_temp/**/*.pdf").each do |pdf|
+  tmp = "#{pdf}.tmp.pdf"
+  original_size = File.size(pdf)
+
+  success = system(
+    "gs", "-sDEVICE=pdfwrite",
+          "-dCompatibilityLevel=1.4",
+          "-dPDFSETTINGS=#{GS_SETTINGS}",
+          "-dNOPAUSE", "-dQUIET", "-dBATCH",
+          "-sOutputFile=#{tmp}",
+          pdf
+  )
+
+  if success && File.exist?(tmp)
+    new_size = File.size(tmp)
+    if new_size < original_size
+      File.rename(tmp, pdf)
+      saved = ((1 - new_size.to_f / original_size) * 100).round(1)
+      puts "Optimisé: #{pdf} (#{saved}% réduit)"
+    else
+      File.delete(tmp)
+      puts "Ignoré: #{pdf} (déjà optimisé)"
+    end
+  else
+    File.delete(tmp) if File.exist?(tmp)
+    warn "Échec GS: #{pdf}"
+  end
+end
+
+
 # Ouvrir tous les fichiers se terminant par .md ou .txt
 Dir.glob("_temp/**/*.{md,txt}").each do |file|
   contents = File.read(file, encoding: "UTF-8")
