@@ -128,7 +128,6 @@ $spacing-game-box: 0.2rem;
   color: light-dark($light-selector, $dark-selector);
 }
 @mixin light-button-selector_focus {
-  cursor: pointer;
   color: light-dark($black, $white);
   background: light-dark($light-selector, $dark-selector);
 }

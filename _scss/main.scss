@@ -95,10 +95,12 @@ html {
   }
 }
 .nav_link-selected {
-
+  @include light-button;
+  width: 15rem;
+  @include light-button-selector_focus;
 }
 
-// Main Page Game List
+// Main Page Bonhomme list
 .list {
   @include button-container;
   flex-direction: column;
@@ -150,7 +152,7 @@ input#rel:checked ~ .list_release {
   color: light-dark(black, black);
 }
 
-// Main Page Game Items
+// Main Page Bonhomme
 .bonhomme {
   &,
   &:visited {
