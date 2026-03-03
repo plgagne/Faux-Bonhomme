@@ -180,7 +180,7 @@ Le 21 février, on a le couronnement de la reine suivi d’une danse en costumes
 ### 3e édition : 3 au 10 février 1968
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_38_la_revue_de_gatineau_31_janvier_1968.jpg" figcaption="Source : La revue de Gatineau[^38]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_38_la_revue_de_gatineau_31_janvier_1968-B.jpg" figcaption="Source : La revue de Gatineau[^38]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_38_la_revue_de_gatineau_31_janvier_1968-b.jpg" figcaption="Source : La revue de Gatineau[^38]" %}
 <!-- fin-carrousel -->
 
 Le Carnaval début en force le samedi 3 février 1968 avec l’ouverture officielle et une promenade avec Bonhomme Carnaval. On lui remit aussi les clefs de la ville. On couronna la reine dès la première journée et il y eu une grande parade.
@@ -196,7 +196,7 @@ On trouve moins d'informations sur la 4e édition du Carnaval. On sait qu'il y a
 ### 5e édition : 14 au 22 février 1970
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970-B.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970-b.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
 <!-- fin-carrousel -->
 Le 5e Carnaval ouvra sur les terrains du magasin Steinberg avec arrivée du bonhomme et la remise des clefs de la ville par la Reine du carnaval.
 
@@ -211,7 +211,7 @@ La dernière journée se passait majoritairement avec la Légion canadienne avec
 ### 6e édition : 6 au 14 février 1971
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_41_la_revue_de_gatineau_10_fevrier_1971.jpg" figcaption="Source: La revue de Gatineau[^41]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_41_la_revue_de_gatineau_10_fevrier_1971-B.jpg" figcaption="Source: La revue de Gatineau[^41]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_41_la_revue_de_gatineau_10_fevrier_1971-b.jpg" figcaption="Source: La revue de Gatineau[^41]" %}
 <!-- fin-carrousel -->
 Le Carnaval ouvre avec une soirée de couronnement de la reine au restaurant l'Étoile du Nord. On trouve encore beaucoup d'épreuves sportives dans la programmation: un tournoi de ballon-balai, une parade aux flambeaux en auto-neige, un tournoi de crible, un tournoi de 500, un tournoi de quilles, des courses de chien, une joute de balle-molle en raquette, un tournoi de poche et des courses en auto-neige.
 
@@ -232,14 +232,14 @@ Le tout se termina le dimanche avec une soirée dansante avec discothèque et ma
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_42_la_revue_de_gatineau_2_fevrier_1972.jpg" figcaption="Source: La revue de Gatineau[^42]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_42_la_revue_de_gatineau_2_fevrier_1972-B.jpg" figcaption="Source: La revue de Gatineau[^42]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_42_la_revue_de_gatineau_2_fevrier_1972-b.jpg" figcaption="Source: La revue de Gatineau[^42]" %}
 <!-- fin-carrousel -->
 
 ### 8e édition : 9 au 18 février 1973
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_43_la_revue_de_gatineau_7_fevrier_1973.jpg" figcaption="Source: La revue de Gatineau[^43]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_43_la_revue_de_gatineau_7_fevrier_1973-B.jpg" figcaption="Source: La revue de Gatineau[^43]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_43_la_revue_de_gatineau_7_fevrier_1973-b.jpg" figcaption="Source: La revue de Gatineau[^43]" %}
 <!-- fin-carrousel -->
 Le Carnaval de 1973 commença le vendredi 9 février avec une soirée d'orchestre bavaroise. La reine fut couronnée le lendemain à l'étoile du Nord. Bonhomme fit une visite des marchands avec son «cavalier servant», Guy Séguin, à bord d'une décapotable.
 
@@ -257,9 +257,9 @@ Cette édition n'eut pas de soirée de clôture spéciale pour ce Carnaval ni de
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-B.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-C.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-D.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-b.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-c.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-d.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
 <!-- fin-carrousel -->
 Le 9e Carnaval débute avec la remise de la clef à Bonhomme à l'Hôtel de Ville puis une visite au Bingo. Tout le long du Carnaval se tient un tournoi municipal de Hockey avec 80 équipes.
 
@@ -283,10 +283,10 @@ Une nouveauté: un concours d'épluchage de patates frites a eu lieu le second s
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-B.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-C.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-D.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-E.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-b.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-c.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-d.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-e.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
 <!-- fin-carrousel -->
 ## La cour royale
 
@@ -359,7 +359,7 @@ En 1973, on a des biographies très détaillées des trois duchesses: Lyne Allen
 <div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_65_la_revue_de_gatineau_24_janvier_1973.png" figcaption="Source: La revue de Gatineau[^65]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_66_la_revue_de_gatineau_7_fevrier_1973.png" figcaption="Source: La revue de Gatineau[^66]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_67_La_revue_de_Gatineau_14_fevrier_1973.png" figcaption="Source: La revue de Gatineau[^67]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_67_la_revue_de_gatineau_14_fevrier_1973.png" figcaption="Source: La revue de Gatineau[^67]" %}
 </div>
 
 ### 1974

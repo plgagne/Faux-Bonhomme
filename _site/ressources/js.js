@@ -1,3 +1,10 @@
+document.addEventListener('click', (e) => {
+  const img = e.target.closest('.article img:not(.carrousel_figure_img)');
+  if (!img) return;
+
+  img.classList.toggle('fullscreen');
+});
+
 document.querySelectorAll('.carrousel').forEach((carrousel, carrouselIndex) => {
   const slides = carrousel.querySelector('.carrousel_slides');
   const slideItems = carrousel.querySelectorAll('.carrousel_slide');
@@ -5,7 +12,6 @@ document.querySelectorAll('.carrousel').forEach((carrousel, carrouselIndex) => {
 
   slides.style.setProperty('--count', count);
 
-  // Re-ID the radio inputs to be unique per carousel
   carrousel.querySelectorAll('input[type="radio"]').forEach((radio, index) => {
     radio.setAttribute('id', `c${carrouselIndex}_s${index + 1}`);
     radio.setAttribute('name', `carrousel${carrouselIndex}`);
@@ -21,7 +27,6 @@ document.querySelectorAll('.carrousel').forEach((carrousel, carrouselIndex) => {
 
   const dots = carrousel.querySelectorAll('.carrousel_dots label');
 
-  // Re-ID dot labels too
   dots.forEach((dot, index) => {
     dot.setAttribute('for', `c${carrouselIndex}_s${index + 1}`);
   });

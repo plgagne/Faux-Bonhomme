@@ -4,12 +4,15 @@
   - ajouter une étape de validation (avec mdl-markdownlint)
   - échec sur certaines situations supposément correcte
 - Insérer un article test
-- mettre à jour le schema.org dans le head
-- mettre la MEILLEURE police avec l'image pour le titre
 - intégrer leaflet pour la carte
-- transférer le social-card a la structure actuelle
 - arrêter l'erreur de JS quand il n'y a pas de caroussel
-
+- fouiller les références au social-share-card et les corriger
+- pointe-gat image 21(le point) et 67 (les majuscules)
+- créer un style side-by-side pour les coupures de journaux
+- bogue que ça marche pas quand tu clique sur le vrai site web
+- le bleu du figcaption va jusqu'au bat de tous les voisins
+- ajouter imageoptim dans l'intégrateur
+- imageoptim toutes les images déjà là
 
 ## Liste de vérification pour publication d'un article
 - [] Vérifier que toutes les dates sont bien incluses
@@ -22,4 +25,3 @@
 - [] Git Push le dossier _site
 - [] Vérifier que tout fonctionne en ligne
 - [] Publier le lien de l'article sur Mastodon# deploy
-

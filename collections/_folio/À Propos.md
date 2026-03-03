@@ -6,7 +6,7 @@ weight: 1
 #  À Propos
 Ce site se veut un répertoire aucunement sérieux des carnavals d'hiver, mais plus précisément de ceux qui ont leur «faux bonhomme» Carnaval.
 
-Si vous souhaitez recevoir chaque nouvel article par courriel, inscrivez-vous ici : (à déterminer comment)
+Si vous souhaitez recevoir chaque nouvel article, vous pouvez vous inscrire à mon [fil RSS qui se trouve ici](/rss.xml).
 
 **Pour toute question, commentaire, témoignage, ou pour suggérez un faux bonhomme pour mon prochain article, écrivez-moi à fauxbonhomme@gmail.com**
 
@@ -22,14 +22,13 @@ Le tout n’est pas fait pour se moquer des gens ayant créé ces mascottes et c
 
 {% include figure.html filename="/ressources/a-propos.jpg" figcaption="Moi en rédaction sur le prochain article de faux Bonhomme. Source: Carnaval de Brébeuf[^1]" class="float right" %}
 
+Les sources consultées seront celles disponibles sur Internet: des thèses, articles de revues, images et coupures de journaux sur BAnQ, site web, vidéos, balados, enregistrements et dus à notre ère moderne, sur les médias sociaux. Je commence aussi à collectionner les items promotionnels de ces carnavals et j'arpente les antiquaires et eBay. Dans de rares exceptions, je contacterai le comité organisateur si je souhaite faire un article plus étoffé si j'ai le temps et l'envie. Encore plus rarement, j'irai consulter des archives non numérisées. Ainsi, le tout ne se veut pas exhaustif, mais je ferai mon effort pour dresser un portrait de chaque faux Bonhomme et de son Carnaval. Comme certains carnavals sont encore actifs, je tenterai de faire des mises à jour au fil des éditions. Au moment d'écrire ces lignes, j'ai répertorié 232 faux bonhommes. Il est certain que ça peut prendre des années avant que j'arrive à votre faux bonhomme et votre carnaval. Mais j'y arriverai... et je peux même être soudoyée à y arriver plus rapidement avec une tasse du 50e du Carnaval de Brébeuf ou de vieux macarons du Carnaval de Bosco!
 
-Les sources consultées seront celles disponibles sur Internet: des thèses, articles de revues, images et coupures de journaux sur BAnQ, site web, vidéos, balados, enregistrements et dus à notre ère moderne, sur les médias sociaux. Je commence aussi à collectionner les items promotionnels de ces carnavals et j'arpente les antiquaires et eBay. Dans de rares exceptions, je contacterai le comité organisateur si je souhaite faire un article plus étoffé si j'ai le temps et l'envie. Encore plus rarement, j'irai consulter des archives non numérisées. Ainsi, le tout ne se veut pas exhaustif, mais je ferai mon effort pour dresser un portrait de chaque faux Bonhomme et de son Carnaval. Comme certains carnavals sont encore actifs, je tenterai de faire des mises à jour au fil des éditions. Au moment d'écrire ces lignes, j'ai répertorié 170 faux bonhommes. Il est certain que ça peut prendre des années avant que j'arrive à votre faux bonhomme et votre carnaval. Mais j'y arriverai... et je peux même être soudoyée à y arriver plus rapidement avec une tasse du 50e du Carnaval de Brébeuf ou de vieux macarons du Carnaval de Bosco!
-
-Un gros merci à mon chum d’être mon webmestre, à mon amie Audrey d’avoir créé la bannière, à Pierre pour la mise en musique de vieilles partitions et à mes amis.es qui endurent depuis des années que je leur envoie des photos après photos de faux bonhommes. Un merci particulier à Bonhomme et aux milliers de gens qui créent et rendent ces carnavals possibles.
+Un gros merci à mon chum d’être mon webmestre, à Pierre pour la mise en musique de vieilles partitions et à mes amis.es qui endurent depuis des années que je leur envoie des photos après photos de faux bonhommes. Un merci particulier à Bonhomme et aux milliers de gens qui créent et rendent ces carnavals possibles.
 
 Et bon Carnaval à tout le monde!
 
-La duchesse de la recherche
+<p>— <cite>La duchesse de la recherche</cite></p>
 
 <video src="/ressources/404/404.mp4" autoplay loop></video>
 
