@@ -1,2 +1,2 @@
 {%- assign details = site.data.static-files[include.type] -%}
-<{{ details.wrapper }} {{ details.data-location }}="{{ include.filename }}" loading="lazy" type="{{ details.type }}" {{ details.controllers }}></{{ details.wrapper }}>
+<{{ details.wrapper }} {{ details.data-location }}="{{ include.filename }}" type="{{ details.type }}" {{ details.controllers }}></{{ details.wrapper }}>
