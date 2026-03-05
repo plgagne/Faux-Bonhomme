@@ -1,8 +1,5 @@
 # Faux Bonhomme
 ## Tâches
-- Créer un intégrateur solide
-  - ajouter une étape de validation (avec mdl-markdownlint)
-  - échec sur certaines situations supposément correcte
 - Insérer un article test
 - intégrer leaflet pour la carte
 - arrêter l'erreur de JS quand il n'y a pas de caroussel
