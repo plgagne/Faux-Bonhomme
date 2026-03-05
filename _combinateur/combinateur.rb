@@ -15,7 +15,7 @@ end
   end
 end
 
-Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort.reverse_each do |path|
+Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort_by { |path| -path.count("/") }.each do |path|
   next if path == "." || path == ".."
   next if path.match?(/\.(txt|md)$/)
   next if path.split("/").any? { |part| part.start_with?(".") }
