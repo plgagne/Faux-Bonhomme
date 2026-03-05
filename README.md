@@ -7,12 +7,9 @@
 - intégrer leaflet pour la carte
 - arrêter l'erreur de JS quand il n'y a pas de caroussel
 - fouiller les références au social-share-card et les corriger
-- pointe-gat image 21(le point) et 67 (les majuscules)
 - créer un style side-by-side pour les coupures de journaux
-- bogue que ça marche pas quand tu clique sur le vrai site web
-- le bleu du figcaption va jusqu'au bat de tous les voisins
-- ajouter imageoptim dans l'intégrateur
-- imageoptim toutes les images déjà là
+- mettre les autres images de bas dans le site (autres > clippy)
+- enlever les points dans les noms (pas les remplacer, les enlever)
 
 ## Liste de vérification pour publication d'un article
 - [] Vérifier que toutes les dates sont bien incluses

@@ -112,11 +112,11 @@ On mentionne un Bonhomme Pointe-Gatineau pour la première en 1967 dans certaine
 
 <div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_21_pointe_gatineau_le_droit_3_fevrier_1969.pdf" figcaption="La première apparition de Bonhomme Pointe-Gatineau en 1969?. Source: Le Droit, 3 février 1969[^21]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_22._le_droit_27_janvier_1967.png" figcaption="Bonhomme Hull en 1967 avec sa reine. Source: Le Droit, 27 janvier 1967[^22]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_23._le_droit_27_janvier_1967.png" figcaption="Bonhomme Hull en 1967 avec ses duchesses. Source: Le Droit, 27 janvier 1967[^23]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_22_le_droit_27_janvier_1967.png" figcaption="Bonhomme Hull en 1967 avec sa reine. Source: Le Droit, 27 janvier 1967[^22]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_23_le_droit_27_janvier_1967.png" figcaption="Bonhomme Hull en 1967 avec ses duchesses. Source: Le Droit, 27 janvier 1967[^23]" %}
 </div>
 
-{% include figure.html class="float right" filename="/ressources/pointe-gatineau/image_24._la_revue_de_gatineau_2_fevrier_1972.png" figcaption="Source: La revue de la Gatineau, 2 février 1972[^24]" %}
+{% include figure.html class="float right" filename="/ressources/pointe-gatineau/image_24_la_revue_de_gatineau_2_fevrier_1972.png" figcaption="Source: La revue de la Gatineau, 2 février 1972[^24]" %}
 En 1972, on commence à voir une illustration d'un homme avec un chapeau haut de forme, une ceinture fléchée sur les programmes. Il y restera jusqu'en 1975. Pas trop de similitudes avec notre Bonhomme.
 
 La même année, on peut voir une offre d'objet souvenir du Carnaval dont des figurines à 50 sous.
@@ -124,8 +124,8 @@ La même année, on peut voir une offre d'objet souvenir du Carnaval dont des fi
 J'ai pu retrouver une figurine du Carnaval de Pointe-Gatineau sur un groupe Facebook de souvenirs de l'Outaouais. On pouvait trouver ces mêmes designs dans plusieurs carnavals qui sont faits à l'usine de Jos Gagnon et Fils de Saint-Jean-Port-Joli, soit les mêmes qui faisaient les figurines du Carnaval de Québec. Cette entreprise, renommée plus tard Plastiques Gagnon, est toujours en activité. En 1992, l'entreprise s'est départie de sa division d'impression. Depuis ce temps, la coopérative Promo Plastik est responsable de la création d'effigies de Québec et de plusieurs autres carnavals.
 
 <!-- carrousel -->
-{% include figure.html filename="/ressources/pointe-gatineau/image_25._1972_la_revue_de_gatineau_2_fevrier_1972_souvenirs.png" figcaption="Source: La revue de la Gatineau, 2 février 1972[^25]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_26._effigie_pointe-gatineau.jpg" figcaption="[^26]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_25_1972_la_revue_de_gatineau_2_fevrier_1972_souvenirs.png" figcaption="Source: La revue de la Gatineau, 2 février 1972[^25]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_26_effigie_pointe-gatineau.jpg" figcaption="[^26]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_27_effigie_loisirs_st-claude.jpg" figcaption="Effigie de Loisirs Claude. Source: Ebay[^27]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_28_effigie_club_des_bons_voisins.jpg" figcaption="Effigie du club des bons voisins. Source: Ebay[^28]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_29_effigie_espanola_74.jpg" figcaption="Effigie pour Espanola 74, un Carnaval en Ontario. Source: Facebook[^29]" %}
