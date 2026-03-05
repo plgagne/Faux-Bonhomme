@@ -4,7 +4,12 @@
     <input type="hidden" name="sites" value="fauxbonhomme.com">
   </form>
   <div class="footer_copyright">© 2025 - {{ 'now' | date: '%Y' }}</div>
-  <img id="bonhomme-bas" src="/ressources/bonhomme-bas.png" onclick="this.style.display='none'">
+  <img id="bonhomme-bas" onclick="this.style.display='none'">
+  <script>
+    const maxImages = 12;
+    const randomNum = Math.floor(Math.random() * maxImages) + 1;
+    document.getElementById('bonhomme-bas').src = `/ressources/bonhomme-bas/bonhomme-bas${randomNum}.png`;
+  </script>
 </footer>
 </body>
 </html>
