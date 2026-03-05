@@ -254,6 +254,7 @@ object {
 }
 .gallery {
   display: flex;
+  align-items: flex-start;
   clear: both;
   text-align: center;
   flex-wrap: wrap;
