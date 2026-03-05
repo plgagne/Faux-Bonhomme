@@ -55,13 +55,13 @@ On trouve deux éditions presque une après l’autre, la première étant du 19
 L’autre Carnaval eut lieu au printemps en mars 1965. Il y eut des courses de chiens, un marathon de twist et le couronnement d’une reine, d’un roi, d’un duc, d’une duchesse d’une princesse et d’un prince.
 
 <!-- carrousel -->
-{% include figure.html filename="/ressources/pointe-gatineau/image_9_p174.s1d28561_2_fonds_champlain_marcil.jpg" figcaption="Défilé de majorettes à Pointe-Gatineau, 20 octobre 1962. Source: Fonds Champlain Marcil, BAnQ[^9]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_9_p174s1d28561_2_fonds_champlain_marcil.jpg" figcaption="Défilé de majorettes à Pointe-Gatineau, 20 octobre 1962. Source: Fonds Champlain Marcil, BAnQ[^9]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_8_brebeuf_le_droit_5_fevrier_1965.png" figcaption="Source: Le Droit.[^8]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_10_brebeuf_le_droit_16_mars_1965.png" figcaption="Source: Le Droit[^10]" %}
 <!-- fin-carrousel -->
 
 ## Carnaval de la paroisse Saint-Rosaire
-{% include figure.html filename="/ressources/pointe-gatineau/image_11_notre_dame_du_rosaire.jpeg" figcaption="Église Notre-Dame-du-Très-Saint-Rosaire au 5, rue Saint-Arthur. Elle est toujours ouverte en 2026. Source: Églises du Québec[^11]" class="float left" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_11_notre_dame_du_rosaire.jpg" figcaption="Église Notre-Dame-du-Très-Saint-Rosaire au 5, rue Saint-Arthur. Elle est toujours ouverte en 2026. Source: Églises du Québec[^11]" class="float left" %}
 
 J’ai seulement pu trouver des traces du Carnaval de la paroisse St-Rosaire après 1964. Ainsi, j’ignore s’il y a eu des éditions précédentes comme il n’y a aucune mention de carnavals avant ces années. Il y a eu deux éditions avant la fusion des trois carnavals soit 1964 et 1965.
 
@@ -160,10 +160,10 @@ Il y a aussi des promenades en traîneau, un grand souper de fèves au lard, une
 {% include figure.html filename="/ressources/pointe-gatineau/image_35_le_droit_21_fevrier_1966.pdf" figcaption="Le populaire artiste Jean Raffa remit le prix du concours de tricotage à Gilberte Laflamme. Source: Le Droit[^35]" %}
 
 ### 2e édition: 14 au 22 janvier 1967
-<!-- carrousel -->
+<div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_37_la_revue_de_gatineau_19_janvier_1967.png" figcaption="Source: la revue de Gatineau[^37]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_36_le_droit_14_janvier_1967.pdf" figcaption="Source: le Droit[^36]" %}
-<!-- fin-carrousel -->
+</div>
 
 Après la première édition, la jeune Chambre continua à l'organiser malgré les critiques du président de l’Association des loisirs de St-Rosaire.
 
@@ -178,10 +178,7 @@ On assiste aussi à une soirée artistique genre amateur, une mascarade, un gran
 Le 21 février, on a le couronnement de la reine suivi d’une danse en costumes d’époque. Pour la dernière journée, il y eut une messe à laquelle devait assister le gouverneur général du Canada, Georges Vanier.  Durant celle-ci on présenta le plus vieux couple de la ville. On fit tirer un grand prix, un téléviseur-couleur.
 
 ### 3e édition : 3 au 10 février 1968
-<!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_38_la_revue_de_gatineau_31_janvier_1968.jpg" figcaption="Source : La revue de Gatineau[^38]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_38_la_revue_de_gatineau_31_janvier_1968-b.jpg" figcaption="Source : La revue de Gatineau[^38]" %}
-<!-- fin-carrousel -->
 
 Le Carnaval début en force le samedi 3 février 1968 avec l’ouverture officielle et une promenade avec Bonhomme Carnaval. On lui remit aussi les clefs de la ville. On couronna la reine dès la première journée et il y eu une grande parade.
 
@@ -194,10 +191,8 @@ Le carnaval fini avec un bal costumé masqué avec orchestre. Cette année-là, 
 On trouve moins d'informations sur la 4e édition du Carnaval. On sait qu'il y a eu un tournoi de ballon sur glace, un concours de fers à cheval, un jeu de poche, un tricothon, des promenades en motoneiges pour les enfants, un tournoi de quilles, une marche forcée de 10 milles et un souper de fèves au lard. Le tout fini avec un grand Bal masqué.
 
 ### 5e édition : 14 au 22 février 1970
-<!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970-b.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
-<!-- fin-carrousel -->
+
 Le 5e Carnaval ouvra sur les terrains du magasin Steinberg avec arrivée du bonhomme et la remise des clefs de la ville par la Reine du carnaval.
 
 Du côté des sports: il y a un tournoi de poche, des courses en auto-neige, une marche forcé d’un mille pour les dames, une marche de 4 milles pour les hommes, une parade aux flambeaux en autos-neige, un tournoi de crible et finalement un tournoi de ballon-balai.
@@ -209,10 +204,8 @@ Les événements festifs et soupers étaient aussi nombreux: une soirée du bon 
 La dernière journée se passait majoritairement avec la Légion canadienne avec une parade, un dîner, un souper pour ensuite finir avec une danse. À 11 heures du soir, le Carnaval se termine avec une réception à l'Hôtel de Ville.
 
 ### 6e édition : 6 au 14 février 1971
-<!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_41_la_revue_de_gatineau_10_fevrier_1971.jpg" figcaption="Source: La revue de Gatineau[^41]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_41_la_revue_de_gatineau_10_fevrier_1971-b.jpg" figcaption="Source: La revue de Gatineau[^41]" %}
-<!-- fin-carrousel -->
+
 Le Carnaval ouvre avec une soirée de couronnement de la reine au restaurant l'Étoile du Nord. On trouve encore beaucoup d'épreuves sportives dans la programmation: un tournoi de ballon-balai, une parade aux flambeaux en auto-neige, un tournoi de crible, un tournoi de 500, un tournoi de quilles, des courses de chien, une joute de balle-molle en raquette, un tournoi de poche et des courses en auto-neige.
 
 La parade de mode de cette année est organisée par «La Boutique pour vous Madame» et la pièce de théâtre présenté par le théâtre populaire de Pointe-Gatineau est celle de René de Obaldia « Du vent dans les branches de Sassafras»
@@ -230,17 +223,11 @@ Pour les activités classiques, il y a eu un souper de fèves aux lard, une soir
 
 Le tout se termina le dimanche avec une soirée dansante avec discothèque et maître de cérémonie.
 
-<!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_42_la_revue_de_gatineau_2_fevrier_1972.jpg" figcaption="Source: La revue de Gatineau[^42]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_42_la_revue_de_gatineau_2_fevrier_1972-b.jpg" figcaption="Source: La revue de Gatineau[^42]" %}
-<!-- fin-carrousel -->
 
 ### 8e édition : 9 au 18 février 1973
-
-<!-- carrousel -->
 {% include figure.html filename="/ressources/pointe-gatineau/image_43_la_revue_de_gatineau_7_fevrier_1973.jpg" figcaption="Source: La revue de Gatineau[^43]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_43_la_revue_de_gatineau_7_fevrier_1973-b.jpg" figcaption="Source: La revue de Gatineau[^43]" %}
-<!-- fin-carrousel -->
+
 Le Carnaval de 1973 commença le vendredi 9 février avec une soirée d'orchestre bavaroise. La reine fut couronnée le lendemain à l'étoile du Nord. Bonhomme fit une visite des marchands avec son «cavalier servant», Guy Séguin, à bord d'une décapotable.
 
 Le dimanche, la grande parade du Carnaval eut lieu avec un départ du Restaurant Montcalm sur le boulevard Gréber pour se terminer au Parc-école Robinson.
@@ -255,12 +242,12 @@ Cette édition n'eut pas de soirée de clôture spéciale pour ce Carnaval ni de
 
 ### 9e édition : 7 au 17 février 1974
 
-<!-- carrousel -->
+<div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-b.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-c.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_45_la_revue_de_gatineau_6_fevrier_1974-d.jpg" figcaption="Source: La revue de Gatineau[^45]" %}
-<!-- fin-carrousel -->
+</div>
+
 Le 9e Carnaval débute avec la remise de la clef à Bonhomme à l'Hôtel de Ville puis une visite au Bingo. Tout le long du Carnaval se tient un tournoi municipal de Hockey avec 80 équipes.
 
 D'autres activités sportives ont lieu comme un tournoi de ballon-balai, du billard, une démonstration de patin à roulettes et de patinage artistique et une compétition de motoneige pour les 10 à 16 ans.
@@ -281,13 +268,12 @@ Le dernier Carnaval fut présenté sur une formule similaire aux dernières ann�
 
 Une nouveauté: un concours d'épluchage de patates frites a eu lieu le second samedi du Carnaval. De plus, le Théâtre Populaire de Pointe-Gatineau était de retour avec la pièce de Michel Garneau «4 à 4».
 
-<!-- carrousel -->
+<div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-b.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-c.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-d.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-{% include figure.html filename="/ressources/pointe-gatineau/image_49_la_revue_de_gatineau_12_fevrier_1975-e.jpg" figcaption="Source: La revue de Gatineau[^49]" %}
-<!-- fin-carrousel -->
+</div>
+
 ## La cour royale
 
 La cour de Bonhomme est composée de duchesses attitrées soit à des secteurs de la ville, des entreprises ou des établissements selon les éditions. Certaines ont des commanditaires, des parrains ou même des duchés. Les articles de journaux donnent des fois des informations très détaillées sur les duchesses comme leurs intérêts et ambitions, mais aussi le nom de leurs parents, leur profession, leur employeur et même leur adresse dans certains cas.
