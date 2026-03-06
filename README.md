@@ -2,11 +2,7 @@
 ## Tâches
 - Insérer un article test
 - intégrer leaflet pour la carte
-- arrêter l'erreur de JS quand il n'y a pas de caroussel
-- fouiller les références au social-share-card et les corriger
-- créer un style side-by-side pour les coupures de journaux
-- mettre les autres images de bas dans le site (autres > clippy)
-- enlever les points dans les noms (pas les remplacer, les enlever)
+- régler le fond blanc manquant des bonhommes de bas de page
 
 ## Liste de vérification pour publication d'un article
 - [] Vérifier que toutes les dates sont bien incluses
