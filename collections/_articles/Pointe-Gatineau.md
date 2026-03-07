@@ -2,7 +2,7 @@
 Manquablement: "Ayoye s'il-vous-plaît"
 slug: pointe-gatineau
 title: "Pointe-Gatineau"
-publication: 2026-02-10
+publication: 2026-03-06
 ---
 # Pointe-Gatineau
 
