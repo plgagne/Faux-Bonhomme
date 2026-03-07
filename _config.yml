@@ -1,10 +1,10 @@
 # Site Settings
 title: "Faux Bonhomme"
 domain: "fauxbonhomme.com"
-url: ""
+url: "https://fauxbonhomme.com"
 email: "fauxbonhomme@gmail.com"
 author: "La duchesse de la recherche"
-description: "Description à écrire"
+description: "Un répertoire aucunement sérieux des faux bonhommes."
 incremental: false
 collections_dir: collections
 lang: fr_CA
