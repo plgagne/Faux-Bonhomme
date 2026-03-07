@@ -1,3 +1,6 @@
+---
+layout: null
+---
 {
   "name": "{{ site.title }}",
   "short_name": "Faux",
