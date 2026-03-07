@@ -232,12 +232,16 @@ audio,
 object {
   @include rounded-box;
   clear: both;
-  width: fit-content;
   text-align: center;
   margin-left: auto;
   margin-right: auto;
   margin-bottom: $spacing-paragraph;
   background-color: light-dark($light-info-box, $dark-info-box);
+}
+.figure,
+video,
+object {
+  width: fit-content;
 }
 object {
   width: 100%;
