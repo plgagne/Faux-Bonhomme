@@ -103,15 +103,15 @@ Le Carnaval de Pointe-Gatineau a un de mes bonhommes préférés. Il a un sourir
 
 Quand je fais mes recherches de faux bonhommes, il m’arrive souvent d’avoir des doutes lorsque je regarde de vieilles photos noir et blanc mal numérisées. Mais Bonhomme Pointe-Gatineau est impossible à manquer !
 
-En 1966, on voit sur le programme du 1er Carnaval un premier bonhomme costumé de style Mardi-gras qui n’a rien à voir avec la future mascotte.
+En 1966, on voit sur le programme du 1er Carnaval un premier Bonhomme costumé de style Mardi-gras qui n’a rien à voir avec la future mascotte.
 
 {% include figure.html filename="/ressources/pointe-gatineau/image_20_le_droit_14_janvier_1967.png" figcaption="Source: Le Droit, 14 janvier 1967[^20]" %}
 En 1967, une figure de simple bonhomme de neige orne le programme.
 
-On mentionne un Bonhomme Pointe-Gatineau pour la première en 1967 dans certaines coupures de journaux. En 1969, on trouve une première photo. Mais est-ce bel et bien le cas ? Nommé comme Bonhomme Pointe-Gatineau, impossible de s’y méprendre, il s’agit de Bonhomme Hull, avec un torse différent. Erreur du journaliste ou prêt du costume ? On ne le saura jamais.
+On mentionne un Bonhomme Pointe-Gatineau pour la première en 1967 dans certaines coupures de journaux. En 1969, on trouve une première photo. Mais est-ce bel et bien le cas ? Nommé comme Bonhomme Pointe-Gatineau, impossible de s’y méprendre. Il s’agit de Bonhomme Hull avec un torse différent. Erreur du journaliste ou prêt du costume ? On ne le saura jamais.
 
 <div class="gallery">
-{% include figure.html filename="/ressources/pointe-gatineau/image_21_pointe_gatineau_le_droit_3_fevrier_1969.pdf" figcaption="La première apparition de Bonhomme Pointe-Gatineau en 1969?. Source: Le Droit, 3 février 1969[^21]" %}
+{% include figure.html filename="/ressources/pointe-gatineau/image_21_pointe_gatineau_le_droit_3_fevrier_1969.pdf" figcaption="La première apparition de Bonhomme Pointe-Gatineau en 1969? Source: Le Droit, 3 février 1969[^21]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_22_le_droit_27_janvier_1967.png" figcaption="Bonhomme Hull en 1967 avec sa reine. Source: Le Droit, 27 janvier 1967[^22]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_23_le_droit_27_janvier_1967.png" figcaption="Bonhomme Hull en 1967 avec ses duchesses. Source: Le Droit, 27 janvier 1967[^23]" %}
 </div>
@@ -131,13 +131,13 @@ J’ai pu retrouver une figurine du Carnaval de Pointe-Gatineau sur un groupe Fa
 {% include figure.html filename="/ressources/pointe-gatineau/image_29_effigie_espanola_74.jpg" figcaption="Effigie pour Espanola 74, un Carnaval en Ontario. Source: Facebook[^29]" %}
 <!-- fin-carrousel -->
 
-En 1973, on retrouve plusieurs photos du bonhomme qu’on associe avec Pointe-Gatineau. Il garda cette apparence jusqu’en 1975.
+En 1973, on retrouve plusieurs photos du Bonhomme qu’on associe avec Pointe-Gatineau. Il garda cette apparence jusqu’en 1975.
 
 {% include figure.html filename="/ressources/pointe-gatineau/image_30_la_revue_de_gatineau_14_fevrier_1973.png" figcaption="Bonhomme Pointe-Gatineau rencontre… Bonhomme Gatineau. Le journaliste lance une pointe à l’éventuel conflit qui les opposera quand les fusions arriveront. Il ne peut qu’y avoir un seul bonhomme pour cette nouvelle ville. Source: La revue de Gatineau[^30]" %}
 
 Une tradition dans certains carnavals, tout le long des activités, on tente de trouver qui se trouve dans le costume de Bonhomme. À la fin des célébrations, on démasque, ou plutôt on détête Bonhomme.
 
-En 1974, on voit un mini-Bonhomme à la proclamation officielle de la semaine sportive de l’École le Progrès en compagnie de « Mlle Carnaval », Carnavalo, Carnavalette et L’Ourson d’École. Cette même année, un concours demande aux gens de deviner qui se trouve dans Bonhomme Carnaval. Le prix de 25 $.
+En 1974, on voit un mini-Bonhomme à la proclamation officielle de la semaine sportive de l’École le Progrès en compagnie de « Mlle Carnaval », Carnavalo, Carnavalette et L’Ourson d’École. Cette même année, un concours demande aux gens de deviner qui se trouve dans Bonhomme Carnaval. Le prix est de 25 $.
 
 Sa dernière apparition officielle pour le Carnaval a lieu lors de la dernière édition en 1975. On peut le voir danser avec la dernière reine de Pointe-Gatineau.
 
@@ -193,7 +193,7 @@ On trouve moins d’informations sur la 4e édition du Carnaval. On sait qu’i
 ### 5e édition : 14 au 22 février 1970
 {% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
 
-Le 5e Carnaval ouvra sur les terrains du magasin Steinberg avec arrivée du bonhomme et la remise des clefs de la ville par la Reine du carnaval.
+Le 5e Carnaval ouvra sur les terrains du magasin Steinberg avec arrivée du Bonhomme et la remise des clefs de la ville par la Reine du Carnaval.
 
 Du côté des sports : il y a un tournoi de poche, des courses en autoneige, une marche forcée d’un mille pour les dames, une marche de quatre milles pour les hommes, une parade aux flambeaux en autos-neige, un tournoi de crible et finalement un tournoi de ballon-balai.
 
@@ -254,7 +254,7 @@ D’autres activités sportives ont lieu, comme un tournoi de ballon-balai, du b
 
 Il y a aussi plusieurs événements, comme une réception pour le club d’âge d’or, plusieurs danses, un spectacle avec le chansonnier Maurice Chénier, une marche aux flambeaux, un souper de fèves au lard, une soirée du Bon Vieux Temps, un tricothon et une soirée vins et fromages.
 
-La parade a lieu le dimanche après la messe du carnaval à l’église Saint-Rosaire. Le Carnaval se termina le dimanche 17 février avec le dévoilement du bonhomme et des vainqueurs qui auraient deviné son identité.
+La parade a lieu le dimanche après la messe du Carnaval à l’église Saint-Rosaire. Le Carnaval se termina le dimanche 17 février avec le dévoilement du Bonhomme et des vainqueurs qui auraient deviné son identité.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_46_la_revue_de_gatineau_30_janvier_1974.png" figcaption="Source: La revue de Gatineau[^46]" %}
@@ -426,7 +426,7 @@ Puis, en 2022, il réapparaît sur la page Facebook Faux Bonhomme, mais sans men
 {% include figure.html filename="/ressources/pointe-gatineau/image_78_tete_de_faux_2022.jpg" figcaption="Source: Facebook[^78]" %}
 
 ## La renaissance du Carnaval de Pointe-Gatineau
-Depuis 2019, l’Association citoyenne de Pointe-Gatineau fait revivre le Carnaval. Sans bonhomme, le Carnaval est une succession d’activités hivernales familiales. Il y a même des tours de carrioles.
+Depuis 2019, l’Association citoyenne de Pointe-Gatineau fait revivre le Carnaval. Sans Bonhomme, le Carnaval est une succession d’activités hivernales familiales. Il y a même des tours de carrioles.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_79_association_citoyenne_de_pointe-gatineau.jpg" figcaption="Source : Association citoyenne de Pointe-Gatineau[^79]" %}
