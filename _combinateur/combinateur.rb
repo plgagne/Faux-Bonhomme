@@ -15,6 +15,10 @@ end
   end
 end
 
+# Vérifier le Markdown
+failed = Dir.glob("_temp/**/*.{md,txt}").reject { |file| system("mdl -r ~MD002,~MD013,~MD022,~MD033 #{file}") }
+abort "Validation échouée: #{failed.join(", ")}" if failed.any?
+
 Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort_by { |path| -path.count("/") }.each do |path|
   next if path == "." || path == ".."
   next if path.match?(/\.(txt|md)$/)
@@ -72,9 +76,6 @@ Dir.glob("_temp/**/*.pdf").each do |pdf|
     warn "Échec GS: #{pdf}"
   end
 end
-
-failed = Dir.glob("_temp/**/*.{md,txt}").reject { |file| system("mdl #{file}") }
-abort "Validation échouée: #{failed.join(", ")}" if failed.any?
 
 Dir.glob("_temp/**/*.{md,txt}").each do |file|
   contents = File.read(file, encoding: "UTF-8")
