@@ -3,12 +3,9 @@ Manquablement: "Ayoye s'il-vous-plaît"
 slug: brebeuf
 title: "Brébeuf"
 adresse:
+tags: québec; laurentides; palais; parade
 ---
 # Bonhomme Brébeuf
-Mi faux bonhomme, mi-clown, Bonhomme Brébeuf amène la joie dans son dynamique Carnaval depuis 1972 dans la municipalité de Brébeuf dans les Laurentides.
-
-{% include figure.html filename="/ressources/brebeuf/1_ski-doo_date_inconnue.jpg" figcaption="Date inconnue" %}
-
 - **Ville/Municipalité**: Brébeuf
 - **Population**: 1009 habitants (recensement de 2021)
 - **Région**: Laurentides
@@ -19,11 +16,15 @@ Mi faux bonhomme, mi-clown, Bonhomme Brébeuf amène la joie dans son dynamique 
 
 {% include figure.html filename="/ressources/brebeuf/2_carte_quebec_bonhomme.png" figcaption="Brébeuf est situé dans les Laurentides à 10 kilomètres de la ville de Mont-Tremblant" %}
 
+Mi faux Bonhomme, mi-clown, Bonhomme Brébeuf amène la joie dans son dynamique Carnaval depuis 1972 dans la municipalité de Brébeuf dans les Laurentides.
+
+{% include figure.html filename="/ressources/brebeuf/1_ski-doo_date_inconnue.jpg" figcaption="Date inconnue" %}
+
 ## Introduction
 Les sources historiques sont difficiles à trouver sur ce Carnaval et son faux Bonhomme. Le Carnaval a un site web très détaillé, mais dont les archives remontent seulement jusqu'en 2012. Mes recherches dans BAnQ numérique n'ont pas fait ressortir grand-chose dans les journaux de l'époque. Les seules photos historiques furent trouvées sur Facebook sans précisions sur les dates et une seule dans un journal.
 
 <div class="gallery">
-{% include figure.html filename="/ressources/brebeuf/3_la_presse_1_fevrier_1991_c_week-end.png" figcaption="Une annonce 1991 pour le 20e anniversaire du Carnaval. Source La Presse[^1]" %}
+{% include figure.html filename="/ressources/brebeuf/3_la_presse_1_fevrier_1991_c_week-end.png" figcaption="Une annonce de 1991 pour le 20e anniversaire du Carnaval. Source: La Presse[^1]" %}
 {% include figure.html filename="/ressources/brebeuf/4_2014.jpg" figcaption="Une des rares photos de 2014" %}
 {% include figure.html filename="/ressources/brebeuf/4_affichage_programmation_2014_.jpg" figcaption="La programmation en 2014" %}
 {% include figure.html filename="/ressources/brebeuf/5_2018_affiches.jpg" figcaption="Photo du Carnaval de 2018 qui montre les affiches d'éditions précédentes" %}
@@ -31,7 +32,7 @@ Les sources historiques sont difficiles à trouver sur ce Carnaval et son faux B
 
 Monsieur Ronald Provost a fondé le premier Carnaval en 1972. Deux ans avant, il fondait le premier comité des loisirs de Brébeuf.
 
-{% include figure.html filename="/ressources/brebeuf/6_ronald_provost_2014.jpg" figcaption="Ronald Provost en 2014 (au centre avec la chemise bleue. Source: MRC des Laurentides)" %}
+{% include figure.html filename="/ressources/brebeuf/6_ronald_provost_2014.jpg" figcaption="Ronald Provost en 2014 (au centre avec la chemise bleue) Source: MRC des Laurentides" %}
 
 Monsieur Provost est impliqué depuis longtemps dans sa communauté et a été le maire de la municipalité de 1999 à 2017 et préfet de la MRC des Laurentides de 2001 à 2013. Une salle a été nommée en son honneur en 2014 pour toutes ses contributions à Brébeuf. Pour la 50e édition du Carnaval, il revient à ses premiers amours et fut à la tête du comité organisateur en 2023.
 
@@ -43,7 +44,7 @@ Le Carnaval sert à faire des profits pour aider à financer les infrastructures
 
 Le Carnaval de Brébeuf est très dynamique et attire beaucoup de gens chaque année. Il est soutenu par des bénévoles dévouées dont certains restent sur le comité organisateur plusieurs années, ce qui assure une continuité.
 
-Avec une programmation très variée et un comité très impliqué, ce n'est pas surprenant que le Carnaval soit aussi populaire après 53 ans. Les thématiques et design de chaque édition sont toujours originaux et faits avec soin. On peut voir qu'ils ont fortement utilisé l'intelligence artificielle pour l'édition 2026, ce qui enlève beaucoup de charme à leurs communications. Surtout que l'apparence du bonhomme n'est pas la bonne et change selon les affiches.
+Avec une programmation très variée et un comité très impliqué, ce n'est pas surprenant que le Carnaval soit aussi populaire après 53 ans. Les thématiques et design de chaque édition sont toujours originaux et faits avec soin. On peut voir qu'ils ont fortement utilisé l'intelligence artificielle pour l'édition 2026, ce qui enlève beaucoup de charme à leurs communications. Surtout que l'apparence du Bonhomme n'est pas la bonne et change selon les affiches.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/brebeuf/9_2019_logo.jpg" figcaption="2019" %}
@@ -55,10 +56,10 @@ Avec une programmation très variée et un comité très impliqué, ce n'est pas
 </div>
 
 ## Le Bonhomme
-{% include figure.html class="float left" filename="/ressources/brebeuf/16_bonhomme_1_source_carnaval_de_brebeuf_sur_facebook.jpg" figcaption="Le premier Bonhomme trouvé. Date inconnue" %}
+{% include figure.html filename="/ressources/brebeuf/16_bonhomme_1_source_carnaval_de_brebeuf_sur_facebook.jpg" figcaption="Le premier Bonhomme trouvé. Date inconnue" %}
 Faux Bonhomme Brébeuf aurait eu trois costumes différents selon les époques. Les photos trouvées n'ont malheureusement pas de date. Le premier Bonhomme a une canne jaune, une tête avec des traits rouges très expressifs.
 
-Pour ce qui est du second Bonhomme, on peut très bien voir les yeux de la personne à l'intérieur. Ce bonhomme sera revu sur la bière du Carnaval en 2023.
+Pour ce qui est du second Bonhomme, on peut très bien voir les yeux de la personne à l'intérieur. Ce Bonhomme sera revu sur la bière du Carnaval en 2023.
 
 {% include figure.html filename="/ressources/brebeuf/17_bonhomme_2_source_carnaval_de_brebeuf_sur_facebook3.jpg" %}
 
@@ -73,7 +74,7 @@ En général, Bonhomme Brébeuf est caractérisé par un visage très expressif 
 ### La collerette, la ceinture fléchée, le couvre-chef et les pompons
 {% include figure.html filename="/ressources/brebeuf/21_banniere_des_collerettes.png" %}
 
-Les trois éditions de Bonhomme ont aussi une collerette de clown rouge, élément peu commun des faux bonhommes. Il porte aussi une ceinture fléchée sur le plus récent bonhomme, rayée sur la deuxième version et unie sur la première). Pour ce qui est du couvre-chef, la photo de Bonhomme 1 ne permet pas de voir le dessus de sa tête. Bonhomme 2 a une tuque rayée, assorti à sa ceinture. Bonhomme 3 a une tuque blanche avec un pompon et une bordure rouge. Bonhomme 1 et 2 ont trois boutons/pompons rouges sur le torse, les mains et les pieds. Bonhomme 3 semble avoir des difficultés avec ses pompons des fois et en perd un ou deux ou ceux qui sont remplacés par une version différente.
+Les trois éditions de Bonhomme ont aussi une collerette de clown rouge, élément peu commun des faux bonhommes. Il porte aussi une ceinture fléchée sur le plus récent Bonhomme, rayée sur la deuxième version et unie sur la première). Pour ce qui est du couvre-chef, la photo de Bonhomme 1 ne permet pas de voir le dessus de sa tête. Bonhomme 2 a une tuque rayée, assorti à sa ceinture. Bonhomme 3 a une tuque blanche avec un pompon et une bordure rouge. Bonhomme 1 et 2 ont trois boutons/pompons rouges sur le torse, les mains et les pieds. Bonhomme 3 semble avoir des difficultés avec ses pompons des fois et en perd un ou deux ou ceux qui sont remplacés par une version différente.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/brebeuf/22_2024_mains_differentes.jpg" figcaption="Bonhomme en 2024 qui a de nouveaux pompons aux mains" %}
@@ -222,9 +223,11 @@ Le Carnaval de Brébeuf tel celui de Québec a son propre chant. Composé en 197
 {% include object.html type="video" filename="/ressources/brebeuf/56_diane_lelievre_-_voici_un_petit_apercu_comment_on_samuse__facebook.mp4" %}
 
 ## Conclusion
-On souhaite un autre 50 éditions au Carnaval de Brébeuf. On peut sentir à travers les photos tout l'amour et l'enthousiasme de cette municipalité pour son Carnaval! Son bonhomme, fort sympathique, fait vraiment partie de la fête.
+On souhaite un autre 50 éditions au Carnaval de Brébeuf. On peut sentir à travers les photos tout l'amour et l'enthousiasme de cette municipalité pour son Carnaval! Son Bonhomme, fort sympathique, fait vraiment partie de la fête.
 
 {% include figure.html filename="/ressources/brebeuf/57_covid.jpg" %}
+
+{% include figure.html filename="/ressources/brebeuf/59_bonhomme_salue.jpg" %}
 
 ## Sources
 MRC des Laurentides, communiqué de presse, (mai 2024). [https://mrclaurentides.qc.ca/inauguration-salle-ronald-provost/](https://mrclaurentides.qc.ca/inauguration-salle-ronald-provost/)
@@ -243,8 +246,6 @@ Francoeur, P. (1 janvier 2026) Le Carnaval de Brébeuf, 53 ans de plaisir. *L’
 Houle, I. (22 février 2023). Les générations rassemblées depuis 50 ans. L’information du Nord.
 
 ## Source des photos
-[^1] La Presse, 1er février 1991, cahier Week-end
-[^2] L'information du Nord, 22 février 2023
+[^1]: La Presse, 1er février 1991, cahier Week-end
+[^2]: L'information du Nord, 22 février 2023
 Toutes les autres photos proviennent du Carnaval de Brébeuf, que ce soit de leurs médias sociaux ou de leur site web.
-
-{% include figure.html filename="/ressources/brebeuf/59_bonhomme_salue.jpg" %}

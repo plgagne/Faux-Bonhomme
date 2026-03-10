@@ -4,7 +4,7 @@ slug: pointe-gatineau
 title: "Pointe-Gatineau"
 publication: 2026-03-06
 ---
-# Pointe-Gatineau
+# Bonhomme Pointe-Gatineau
 
 - **Ville/Municipalité :** Pointe-Gatineau (fusionnée en 1975 à Gatineau, puis en 2002 à la grande ville de Gatineau)
 - **Population :** 15 640 en 1971

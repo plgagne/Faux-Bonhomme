@@ -5,7 +5,7 @@ title: "Contrecœur"
 adresse: "5000 Rte Marie-Victorin, Contrecoeur, QC J0L 1C0"
 publication: 2026-03-06
 ---
-# Contrecœur
+# Bonhomme Contrecœur
 
 - **Ville/Municipalité :** Contrecœur
 - **Population :** autour de 3000 en 1960, 9 480 habitants en 2021
@@ -18,13 +18,13 @@ publication: 2026-03-06
 {% include figure.html filename="/ressources/contrecoeur/1_carte_quebec_bonhomme.png" figcaption="Contrecœur est en Montérégie à mi-chemin entre Sorel et Verchères[^1]" %}
 Le Carnaval de Contrecœur se démarque dans les années soixante avec leur programmation remplie de vedettes. Cette petite ville d’à peine 3000 habitants mise sur son Carnaval avec des noms connus pour attirer les touristes. Les sources sont cependant peu nombreuses. On trouve quelques articles entre 1960 et 1968. Puis presque rien. Le Carnaval aurait disparu entre 1988 et 2018.
 
-## Le bonhomme
+## Le Bonhomme
 
 Entre 1960 et 1964, on trouve trois bonhommes différents associés au Carnaval de Contrecœur.
 
 {% include figure.html filename="/ressources/contrecoeur/2_contrecoeur_shps_p326_s5_ss9_sss1_d3.jpg" figcaption="Source: Société historique Pierre-de-Saurel[^2]" %}
 
-Le premier est un très étonnant Bonhomme… qui a plutôt l’air d’un singe. Par contre, il présente toutes les caractéristiques d’un faux. Une tuque, une ceinture fléchée, des pompons, une ressemblance avec le bonhomme de Québec. Est-ce que c’était tout simplement une personne déguisée parmi les participants ? Un vrai Faux Bonhomme qui a mis une tête de singe quelques instants le temps des photos ? Un projet de bricolage de tête de faux Bonhomme mal viré ? Difficile de savoir surtout que la photo n’est pas datée.
+Le premier est un très étonnant Bonhomme… qui a plutôt l’air d’un singe. Par contre, il présente toutes les caractéristiques d’un faux. Une tuque, une ceinture fléchée, des pompons, une ressemblance avec le Bonhomme de Québec. Est-ce que c’était tout simplement une personne déguisée parmi les participants ? Un vrai Faux Bonhomme qui a mis une tête de singe quelques instants le temps des photos ? Un projet de bricolage de tête de faux Bonhomme mal viré ? Difficile de savoir surtout que la photo n’est pas datée.
 
 Le premier Bonhomme Contrecœur confirmé est photographié pour la première fois pendant le Carnaval de 1960 avec la cour royale et nul autre que Michel Louvain. On le voit aussi en 1961. On mentionne Bonhomme en 1963, mais sans aucune photo.
 
@@ -55,7 +55,7 @@ Mais ce n’est pas notre Bonhomme de 1960 qui apparaît dans le journal quelque
 {% include figure.html filename="/ressources/contrecoeur/7_1964_contrecoeur_le_richelieu_13_fevrier_1964_page_26.pdf" figcaption="Source: le Richelieu[^6]" %}
 </div>
 
-## Le carnaval
+## Le Carnaval
 Dans les quelques sources trouvées, on peut voir la mention récurrente de duchesses et de reines. Le principe est simple à Contrecœur, la duchesse qui vend le plus de billets est celle qui devient reine du Carnaval. Une année, on mentionne des commanditaires, mais pas les autres. En 1968, les duchesses ont des mentions de duchés avec des pierres et métaux précieux. Plusieurs prix sont aussi tirés avec la vente de billets des duchesses. En 1963, le grand prix est un montant de 550 $ et une machine enregistreuse à quatre pistes de marque Electrohome.
 
 On trouve aussi une programmation typique pour le Carnaval de Contrecœur : des activités sportives, des randonnées en carrioles, des soupers aux fèves, des bals avec des orchestres et artistes. Mais ce qui marque à Contrecœur, c’est la présence de vedettes. Et pas juste une. Une programmation remplie sur plusieurs soirs de têtes d’affiche.
