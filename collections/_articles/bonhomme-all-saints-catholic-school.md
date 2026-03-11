@@ -12,8 +12,7 @@ tags:
 - **Dates:** Fin janvier ou début février 2026
 - **Nombre d’éditions connues:** 1 
 
-![L'École All Saints est située à Whitby à proximité de Toronto](01_Carte.png)
-{% include figure.html filename="/ressources/01_Carte.png" figcaption="L'École All Saints est située à Whitby à proximité de Toronto" class="float right" %}
+{% include figure.html filename="/ressources/01_Carte.png" figcaption="L'École All Saints est située à Whitby à proximité de Toronto" class="" %}
 Le Carnaval d'hiver de l'école catholique All Saints en Ontario est tenu dans le cadre de son programme d'immersion française. On trouve souvent des carnavals d'hiver avec de faux bonhommes dans ce genre de programme partout dans le pays. Le Carnaval de Québec offre d'ailleurs des ressources en anglais et en français. Ils suggèrent des activités intérieures et extérieures ainsi que des contes et coloriages pour créer une journée de célébrations carnavalesques dans leur école. Il n'est cependant pas mentionné de faire venir sa propre mascotte, même si ça arrive très souvent d'avoir la visite d'un faux. On encourage les écoles à demander une visite du «vrai» Bonhomme même si c'est très rare qu'il sorte de la région de Québec pour le faire. 
 
 ![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/Thumbs up.jpg)
@@ -24,7 +23,7 @@ Je n'ai pu trouver que des informations sur une édition 2026 qui aurait eu lieu
 
 Pendant une journée, les jeunes des niveaux 7 et 8 d'immersion français ont fait plusieurs activités soit de la souque à la corde, des sculptures de neige, du toboggan, une course à obstacles et du hockey. Ils ont aussi fait leur propre cornet de glace (snow cone) avec du sirop d'érable et mangé des Timbits. 
 
-## Le bonhomme
+## Le Bonhomme
 
 !gallerie
 ![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/Bonhomme complet.jpg)
