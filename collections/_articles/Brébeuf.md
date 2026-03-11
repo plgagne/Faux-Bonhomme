@@ -5,7 +5,7 @@ title: Brébeuf
 adresse: null
 tags: québec; laurentides; palais; parade
 ---
-# *Bonhomme* Brébeuf
+# Bonhomme Brébeuf
 
 * **Ville/Municipalité**: Brébeuf
 * **Population**: 1009 habitants (recensement de 2021)
