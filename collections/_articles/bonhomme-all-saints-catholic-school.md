@@ -12,7 +12,7 @@ tags:
 - **Dates:** Fin janvier ou début février 2026
 - **Nombre d’éditions connues:** 1 
 
-![L'École All Saints est située à Whitby à proximité de Toronto](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/01_Carte.png)
+![L'École All Saints est située à Whitby à proximité de Toronto](/ressources/01_Carte.png)
 
 Le Carnaval d'hiver de l'école catholique All Saints en Ontario est tenu dans le cadre de son programme d'immersion française. On trouve souvent des carnavals d'hiver avec de faux bonhommes dans ce genre de programme partout dans le pays. Le Carnaval de Québec offre d'ailleurs des ressources en anglais et en français. Ils suggèrent des activités intérieures et extérieures ainsi que des contes et coloriages pour créer une journée de célébrations carnavalesques dans leur école. Il n'est cependant pas mentionné de faire venir sa propre mascotte, même si ça arrive très souvent d'avoir la visite d'un faux. On encourage les écoles à demander une visite du «vrai» Bonhomme même si c'est très rare qu'il sorte de la région de Québec pour le faire. 
 
