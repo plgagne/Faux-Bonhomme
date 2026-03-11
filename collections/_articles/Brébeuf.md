@@ -1,18 +1,19 @@
 ---
-Manquablement: "Ayoye s'il-vous-plaît"
+Manquablement: Ayoye s'il-vous-plaît
 slug: brebeuf
-title: "Brébeuf"
-adresse:
+title: Brébeuf
+adresse: null
 tags: québec; laurentides; palais; parade
 ---
-# Bonhomme Brébeuf
-- **Ville/Municipalité**: Brébeuf
-- **Population**: 1009 habitants (recensement de 2021)
-- **Région**: Laurentides
-- **Province**: Québec
-- **Statut**: Actif
-- **Date de début**: 1972
-- **Nombre d’éditions**: 53e pour 2026
+# *Bonhomme* Brébeuf
+
+* **Ville/Municipalité**: Brébeuf
+* **Population**: 1009 habitants (recensement de 2021)
+* **Région**: Laurentides
+* **Province**: Québec
+* **Statut**: Actif
+* **Date de début**: 1972
+* **Nombre d’éditions**: 53e pour 2026
 
 {% include figure.html filename="/ressources/brebeuf/2_carte_quebec_bonhomme.png" figcaption="Brébeuf est situé dans les Laurentides à 10 kilomètres de la ville de Mont-Tremblant" %}
 
@@ -21,12 +22,13 @@ Mi faux Bonhomme, mi-clown, Bonhomme Brébeuf amène la joie dans son dynamique 
 {% include figure.html filename="/ressources/brebeuf/1_ski-doo_date_inconnue.jpg" figcaption="Date inconnue" %}
 
 ## Introduction
+
 Les sources historiques sont difficiles à trouver sur ce Carnaval et son faux Bonhomme. Le Carnaval a un site web très détaillé, mais dont les archives remontent seulement jusqu'en 2012. Mes recherches dans BAnQ numérique n'ont pas fait ressortir grand-chose dans les journaux de l'époque. Les seules photos historiques furent trouvées sur Facebook sans précisions sur les dates et une seule dans un journal.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/brebeuf/3_la_presse_1_fevrier_1991_c_week-end.png" figcaption="Une annonce de 1991 pour le 20e anniversaire du Carnaval. Source: La Presse[^1]" %}
 {% include figure.html filename="/ressources/brebeuf/4_2014.jpg" figcaption="Une des rares photos de 2014" %}
-{% include figure.html filename="/ressources/brebeuf/4_affichage_programmation_2014_.jpg" figcaption="La programmation en 2014" %}
+{% include figure.html filename="/ressources/brebeuf/4_affichage_programmation\_2014\_.jpg" figcaption="La programmation en 2014" %}
 {% include figure.html filename="/ressources/brebeuf/5_2018_affiches.jpg" figcaption="Photo du Carnaval de 2018 qui montre les affiches d'éditions précédentes" %}
 </div>
 
@@ -56,6 +58,7 @@ Avec une programmation très variée et un comité très impliqué, ce n'est pas
 </div>
 
 ## Le Bonhomme
+
 {% include figure.html filename="/ressources/brebeuf/16_bonhomme_1_source_carnaval_de_brebeuf_sur_facebook.jpg" figcaption="Le premier Bonhomme trouvé. Date inconnue" %}
 Faux Bonhomme Brébeuf aurait eu trois costumes différents selon les époques. Les photos trouvées n'ont malheureusement pas de date. Le premier Bonhomme a une canne jaune, une tête avec des traits rouges très expressifs.
 
@@ -72,6 +75,7 @@ En général, Bonhomme Brébeuf est caractérisé par un visage très expressif 
 {% include figure.html filename="/ressources/brebeuf/19_2023_grillage_mais_yeux.jpg" figcaption="Bonhomme 3 en 2023 avec sa reine et son grillage" %}
 
 ### La collerette, la ceinture fléchée, le couvre-chef et les pompons
+
 {% include figure.html filename="/ressources/brebeuf/21_banniere_des_collerettes.png" %}
 
 Les trois éditions de Bonhomme ont aussi une collerette de clown rouge, élément peu commun des faux bonhommes. Il porte aussi une ceinture fléchée sur le plus récent Bonhomme, rayée sur la deuxième version et unie sur la première). Pour ce qui est du couvre-chef, la photo de Bonhomme 1 ne permet pas de voir le dessus de sa tête. Bonhomme 2 a une tuque rayée, assorti à sa ceinture. Bonhomme 3 a une tuque blanche avec un pompon et une bordure rouge. Bonhomme 1 et 2 ont trois boutons/pompons rouges sur le torse, les mains et les pieds. Bonhomme 3 semble avoir des difficultés avec ses pompons des fois et en perd un ou deux ou ceux qui sont remplacés par une version différente.
@@ -83,14 +87,16 @@ Les trois éditions de Bonhomme ont aussi une collerette de clown rouge, éléme
 </div>
 
 ### La canne
+
 La canne de Bonhomme Brébeuf en est une du Carnaval de Québec à laquelle on a peint le nez rouge et mis du ruban adhésif noir. Ces cannes sont utilisées pour y mettre du caribou:  un mélange de porto, de xérès, de vodka et de brandy.
 
 <div class="gallery">
-{% include figure.html filename="/ressources/brebeuf/24_2023_canne_.jpg" figcaption="La canne de Bonhomme Brébeuf en 2023" %}
+{% include figure.html filename="/ressources/brebeuf/24_2023\_canne\_.jpg" figcaption="La canne de Bonhomme Brébeuf en 2023" %}
 {% include figure.html filename="/ressources/brebeuf/25_etsy.webp" figcaption="Des cannes du Carnaval de Québec. Source: Etsy" %}
 </div>
 
 ## La cour royale
+
 Selon les photos du site web du Carnaval de Brébeuf, on peut voir qu'il y aurait eu des duchesses et possiblement des ducs jusqu'à l'édition 2023. Il est aussi possible que le duc soit tout simplement l'accompagnateur de la reine. Les duchesses ne semblent pas être nommées pour un comité, un quartier, ou un commanditaire, mais à titre individuel comme le souligne leur «bannière» avec leur prénom. Les duchesses vendent des friandises dans toutes les entreprises locales.
 
 {% include figure.html filename="/ressources/brebeuf/26_carnaval_2013.jpg" figcaption="La reine en 2013" %}
@@ -106,6 +112,7 @@ Bonhomme accorde une danse à sa nouvelle reine lors de son couronnement. Les du
 </div>
 
 ## Le palais de glace
+
 Bonhomme Brébeuf a eu un palais de glace pour sa 50e édition en 2023. L’arche est faite en bois et elle est ornée d’un Bonhomme.
 
 <div class="gallery">
@@ -115,6 +122,7 @@ Bonhomme Brébeuf a eu un palais de glace pour sa 50e édition en 2023. L’arch
 </div>
 
 ## La programmation
+
 Tournoi de hockey, jeux gonflables, mini-putt sur neige, soirées musicales, défilé du Bonhomme Carnaval, tournoi de x-box, randonnée illuminée en VTT, rallye automobile, brunch du Bonhomme et tirage, la variété ne manque pas au Carnaval de Brébeuf. Certaines épreuves ont lieu toutes les années et d'autres seulement pour une édition selon la volonté du comité en place.
 
 > Programmes des dernières années, 2026, 2025, 2024, 2023, 2020
@@ -148,6 +156,7 @@ La programmation du Carnaval a certaines activités qui reviennent chaque année
 </div>
 
 ## La marchandise
+
 Je n'ai pas pu trouver de macarons ou d'effigie pour ce Carnaval. Par contre, pour leur 50e, ils ont vendu des tasses à l'image du Bonhomme moderne.
 
 {% include figure.html filename="/ressources/brebeuf/tasses.jpg" figcaption="Le rêve de toute collectionneuse d'objets de Faux" %}
@@ -161,6 +170,7 @@ Bonhomme a aussi eu une bière à son image en 2023 pour son 50e. On peut y voir
 </div>
 
 ## La chanson du Carnaval
+
 {% include figure.html filename="/ressources/brebeuf/58_annee_inconnue.jpg" %}
 
 Le Carnaval de Brébeuf tel celui de Québec a son propre chant. Composé en 1975 par Ronald Provost, le fondateur du Carnaval.
@@ -168,61 +178,63 @@ Le Carnaval de Brébeuf tel celui de Québec a son propre chant. Composé en 197
 {% include figure.html filename="/ressources/brebeuf/55_paroles_chanson.jpg" %}
 
 ### Paroles
->C’est l’Carnaval d’un p’tit village plein de fierté\
->Qui prend une semaine de l’année pour s’amuser\
->Viens danser, chanter, rigoler\
->Laisse de côté tes préjugés\
->À Brébeuf viens fêter et rire à volonté
->
->Bienvenue à toi qui nous visites\
->Notre amitié t’est déjà assurée\
->Ton séjour sera plus bénéfique\
->Si tu veux participer
->
->C’est l’Carnaval d’un p’tit village plein de fierté\
->Qui prend une semaine de l’année pour s’amuser\
->Viens danser, chanter, rigoler\
->Laisse de côté tes préjugés\
->À Brébeuf viens fêter et rire à volonté
->
->Ici le monde est ordinaire\
->Aussi, laiss’chez vous tes manières\
->Apporte ton sourire et ta gaieté\
->Ils seront ton visa d’entrée
->
->C’est l’Carnaval d’un p’tit village plein de fierté\
->Qui prend une semaine de l’année pour s’amuser\
->Viens danser, chanter, rigoler\
->Laisse de côté tes préjugés\
->À Brébeuf viens fêter et rire à volonté
->
->Pendant ces jours de festivités\
->Ne crains surtout pas de v’nir nous parler\
->Chacun de nous se fera le plaisir\
->De répondre à tous tes désirs
->
->C’est l’Carnaval d’un p’tit village plein de fierté\
->Qui prend une semaine de l’année pour s’amuser\
->Viens danser, chanter, rigoler\
->Laisse de côté tes préjugés\
->À Brébeuf viens fêter et rire à volonté
->
->Quand la semaine sera terminée\
->Et que tu te seras bien amusé\
->Tu partiras le coeur réjoui\
->Plein de souvenirs des gens d’ici
->
->C’est l’Carnaval d’un p’tit village plein de fierté\
->Qui prend une semaine de l’année pour s’amuser\
->Viens danser, chanter, rigoler\
->Laisse de côté tes préjugés\
->À Brébeuf viens fêter et rire à volonté
->
->(Bis)
 
-{% include object.html type="video" filename="/ressources/brebeuf/56_diane_lelievre_-_voici_un_petit_apercu_comment_on_samuse__facebook.mp4" %}
+> C’est l’Carnaval d’un p’tit village plein de fierté\
+> Qui prend une semaine de l’année pour s’amuser\
+> Viens danser, chanter, rigoler\
+> Laisse de côté tes préjugés\
+> À Brébeuf viens fêter et rire à volonté
+>
+> Bienvenue à toi qui nous visites\
+> Notre amitié t’est déjà assurée\
+> Ton séjour sera plus bénéfique\
+> Si tu veux participer
+>
+> C’est l’Carnaval d’un p’tit village plein de fierté\
+> Qui prend une semaine de l’année pour s’amuser\
+> Viens danser, chanter, rigoler\
+> Laisse de côté tes préjugés\
+> À Brébeuf viens fêter et rire à volonté
+>
+> Ici le monde est ordinaire\
+> Aussi, laiss’chez vous tes manières\
+> Apporte ton sourire et ta gaieté\
+> Ils seront ton visa d’entrée
+>
+> C’est l’Carnaval d’un p’tit village plein de fierté\
+> Qui prend une semaine de l’année pour s’amuser\
+> Viens danser, chanter, rigoler\
+> Laisse de côté tes préjugés\
+> À Brébeuf viens fêter et rire à volonté
+>
+> Pendant ces jours de festivités\
+> Ne crains surtout pas de v’nir nous parler\
+> Chacun de nous se fera le plaisir\
+> De répondre à tous tes désirs
+>
+> C’est l’Carnaval d’un p’tit village plein de fierté\
+> Qui prend une semaine de l’année pour s’amuser\
+> Viens danser, chanter, rigoler\
+> Laisse de côté tes préjugés\
+> À Brébeuf viens fêter et rire à volonté
+>
+> Quand la semaine sera terminée\
+> Et que tu te seras bien amusé\
+> Tu partiras le coeur réjoui\
+> Plein de souvenirs des gens d’ici
+>
+> C’est l’Carnaval d’un p’tit village plein de fierté\
+> Qui prend une semaine de l’année pour s’amuser\
+> Viens danser, chanter, rigoler\
+> Laisse de côté tes préjugés\
+> À Brébeuf viens fêter et rire à volonté
+>
+> (Bis)
+
+{% include object.html type="video" filename="/ressources/brebeuf/56*diane_lelievre*-_voici_un_petit_apercu_comment_on_samuse__facebook.mp4" %}
 
 ## Conclusion
+
 On souhaite un autre 50 éditions au Carnaval de Brébeuf. On peut sentir à travers les photos tout l'amour et l'enthousiasme de cette municipalité pour son Carnaval! Son Bonhomme, fort sympathique, fait vraiment partie de la fête.
 
 {% include figure.html filename="/ressources/brebeuf/57_covid.jpg" %}
@@ -230,22 +242,24 @@ On souhaite un autre 50 éditions au Carnaval de Brébeuf. On peut sentir à tra
 {% include figure.html filename="/ressources/brebeuf/59_bonhomme_salue.jpg" %}
 
 ## Sources
-MRC des Laurentides, communiqué de presse, (mai 2024). [https://mrclaurentides.qc.ca/inauguration-salle-ronald-provost/](https://mrclaurentides.qc.ca/inauguration-salle-ronald-provost/)
 
-(12 décembre 2008). Le préfet Ronald Provost à nouveau réélu par acclamation. *Journal Accès* [https://www.journalacces.ca/actualite/le-prefet-ronald-provost-a-nouveau-reelu-par-acclamation/](https://www.journalacces.ca/actualite/le-prefet-ronald-provost-a-nouveau-reelu-par-acclamation/)
+MRC des Laurentides, communiqué de presse, (mai 2024). <https://mrclaurentides.qc.ca/inauguration-salle-ronald-provost/>
+
+(12 décembre 2008). Le préfet Ronald Provost à nouveau réélu par acclamation. *Journal Accès* <https://www.journalacces.ca/actualite/le-prefet-ronald-provost-a-nouveau-reelu-par-acclamation/>
 
 Annonce classée. (1er février 1991). *La Presse, C. Week-end*
 
 Carnaval de Brébeuf
-[http://carnavaldebrebeuf.com](http://carnavaldebrebeuf.com)
+<http://carnavaldebrebeuf.com>
 
-Bergman, C. (31 janvier 2023). Fêtez l’hiver à Brébeuf. *Tremblant Express.*[https://tremblantexpress.com/fetez-lhiver-a-brebeuf/](https://tremblantexpress.com/fetez-lhiver-a-brebeuf/)
+Bergman, C. (31 janvier 2023). Fêtez l’hiver à Brébeuf. *Tremblant Express.*<https://tremblantexpress.com/fetez-lhiver-a-brebeuf/>
 
-Francoeur, P. (1 janvier 2026) Le Carnaval de Brébeuf, 53 ans de plaisir. *L’info du Nord.* [https://infodunordtremblant.ca/article/culture/le-carnaval-de-brebeuf-53-ans-de-plaisir/](https://infodunordtremblant.ca/article/culture/le-carnaval-de-brebeuf-53-ans-de-plaisir/)
+Francoeur, P. (1 janvier 2026) Le Carnaval de Brébeuf, 53 ans de plaisir. *L’info du Nord.* <https://infodunordtremblant.ca/article/culture/le-carnaval-de-brebeuf-53-ans-de-plaisir/>
 
 Houle, I. (22 février 2023). Les générations rassemblées depuis 50 ans. L’information du Nord.
 
 ## Source des photos
+
 [^1]: La Presse, 1er février 1991, cahier Week-end
 [^2]: L'information du Nord, 22 février 2023
 Toutes les autres photos proviennent du Carnaval de Brébeuf, que ce soit de leurs médias sociaux ou de leur site web.
