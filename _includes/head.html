@@ -13,7 +13,7 @@
   <link rel="canonical" href="{% if page.slug == 'index' %}{{ site.url }}{% else %}{{ site.url }}{{ page.url }}{% endif %}">
   <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS feed for {{ site.title }}">
   <link rel="alternate" type="application/json" href="/feed.json" title="JSON Feed for {{ site.title }}">
-  <link rel="stylesheet" href="/ressources/style.css">
+  <link rel="stylesheet" href="/ressources/tiroir/style.css">
   <title>{% if page.slug == 'index' %}{{ site.title }}{% else %}{{ page.title }} — {{ site.title }}{% endif %}</title>
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#4e4d4a">
@@ -69,6 +69,6 @@
   <meta property="og:image" content="{% if page.article %}{{ site.url }}/assets/{{ page.slug }}/{{ page.slug }}-00-social-share-card.png{% else %}{{ site.url }}/apple-touch-icon.png{% endif %}">
 
   <!--Carousel-->
-  <script src="/ressources/js.js" defer></script>
+  <script src="/ressources/tiroir/js.js" defer></script>
 
 </head>
