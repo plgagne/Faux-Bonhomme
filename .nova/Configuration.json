@@ -2,17 +2,15 @@
   "eablokker.tabsSidebar.config.customKindGroupsOrder" : [
     "markdown"
   ],
-  "eablokker.tabsSidebar.config.customTabOrder" : [
-    "\/Users\/plgagne\/Game Boy Essentials\/README.md"
-  ],
   "org.flyx.tex.context.enable" : false,
   "org.flyx.tex.latex.enable" : false,
   "workspace.art_style" : 1,
   "workspace.color" : 8,
   "workspace.name" : "Faux Bonhomme",
+  "workspace.preview_append_paths" : true,
   "workspace.preview_root" : "website\/_site-local",
   "workspace.preview_server_allow_external" : true,
-  "workspace.preview_server_port" : 4000,
+  "workspace.preview_server_port" : 5000,
   "workspace.preview_type" : "custom",
-  "workspace.preview_url" : "http:\/\/macbook-pro.local:5000"
+  "workspace.preview_url" : "http:\/\/macbook-air-annie.local:5000"
 }
