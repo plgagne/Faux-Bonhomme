@@ -10,7 +10,7 @@
     },
     "run" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\necho \"${RED}Removing _site-local\"\nrm -r _site-local\nJEKYLL_ENV=local_serve bundle exec jekyll serve --host $(scutil --get LocalHostName).local --port 5000 --incremental --livereload --force_polling --config _config.yml,_local.yml --trace --profile"
+      "script" : "#!\/bin\/zsh\necho \"${RED}Removing _site-local\"\nrm -r _site-local\nJEKYLL_ENV=local_serve bundle exec jekyll serve --host $(scutil --get LocalHostName).local --port 5000 --incremental --livereload --force_polling --config _config.yml,_local.yml"
     }
   },
   "openLogOnRun" : "start"
