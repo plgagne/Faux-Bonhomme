@@ -9,8 +9,15 @@ def convert_part(part)
       .gsub(/[^a-z0-9_\-]/, "") + ext
 end
 
-%w[gs qpdf magick mdl].each do |tool|
-  unless system("which #{tool} > /dev/null 2>&1")
+checks = {
+  'gs' => 'gs --version',
+  'qpdf' => 'qpdf --version',
+  'magick' => 'magick --version',
+  'mdl' => 'mdl --version'
+}
+
+checks.each do |tool, command|
+  unless system("#{command} > /dev/null 2>&1")
     abort "Dépendance manquante: #{tool}"
   end
 end
