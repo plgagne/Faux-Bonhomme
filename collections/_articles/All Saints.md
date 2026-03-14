@@ -1,46 +1,42 @@
 ---
 Manquablement: "Ayoye s'il-vous-plaît"
-slug: ststanislaus 
-title: "St. Stanislaus"
-adresse: 3855 114 St NW, Edmonton, AB T6J 1M3
-tags: alberta; scolaire
-publication: 2026-03-20
+slug: allsaints
+title: "All Saints Catholic School"
+adresse: "3001 Country Ln, Whitby, ON L1P 1M1"
+tags: ontario; scolaire
+publication: ""
 ---
-# Bonhomme Saint Stanislaus 
+# Bonhomme All Saints Catholic School
 
-- **École:** St. Stanislaus Catholic Elementary School 
--**Commission, centre scolaire:** Edmonton Catholic Schools
-- **Ville/Municipalité:** Edmonton
-- **Province:** Alberta
-- **Statut:** Inconnu
-- **Dates:** Février 2023
-- **Nombre d’éditions:** inconnu
+- **Commission scolaire:**  Durham Catholic District School Board (DCDSB)
+- **Ville/Municipalité:** Whitby
+- **Province:** Ontario
+- **Statut:** Actif
+- **Dates:** Fin janvier ou début février 2026
+- **Nombre d’éditions connues:** 1 
 
+![L'École All Saints est située à Whitby à proximité de Toronto](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/01_Carte.png)
 
-![L'école catholique élémentaire St. Stanislaus est située à Edmonton en Alberta](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/01_Prairies.png)
+Le Carnaval d'hiver de l'école catholique All Saints en Ontario est tenu dans le cadre de son programme d'immersion française. On trouve souvent des carnavals d'hiver avec de faux bonhommes dans ce genre de programme partout dans le pays. Le Carnaval de Québec offre d'ailleurs des ressources en anglais et en français. Ils suggèrent des activités intérieures et extérieures ainsi que des contes et coloriages pour créer une journée de célébrations carnavalesques dans leur école. Il n'est cependant pas mentionné de faire venir sa propre mascotte, même si ça arrive très souvent d'avoir la visite d'un faux. On encourage les écoles à demander une visite du «vrai» Bonhomme même si c'est très rare qu'il sorte de la région de Québec pour le faire. 
 
+![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/Thumbs up.jpg)
 
-On trouve très peu de détails sur le Carnaval d'hiver de l'école catholique St. Stanislaus en Alberta. L'école a un programme d'immersion française donc il est possible de croire que cette journée d'activité eut lieu dans le cadre de celui-ci. Je n'ai aussi pu trouver que des informations sur une édition pour une journée d'activités en 2023.
+Je n'ai pu trouver que des informations sur une édition 2026 qui aurait eu lieu en janvier ou février 2026 pour l'école All Saints. 
 
+![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/Hockey.jpg) 
 
-Les jeunes de l'école ont eu droit à une journée d'activités hivernales avec du hockey, de la raquette, des promenades en traîneau avec un cheval, un atelier de cuillère et une cabane à sucre. Le tout semble avoir été fait avec plusieurs éléments du patrimoine métis. On voit aussi une sculpture sur glace du fleurdelisé.
-
-<!-- carrousel -->
-![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/2023 sculpture.jpg)
-![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/Cabane.jpg)
-![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/Cheval.jpg)
-![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/Cuillère.jpg)
-![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/Voyageur.jpg)
-<!-- fin-carrousel -->
+Pendant une journée, les jeunes des niveaux 7 et 8 d'immersion français ont fait plusieurs activités soit de la souque à la corde, des sculptures de neige, du toboggan, une course à obstacles et du hockey. Ils ont aussi fait leur propre cornet de glace (snow cone) avec du sirop d'érable et mangé des Timbits. 
 
 ## Le Bonhomme
 
-Bonhomme St. Stanislaus est fait entièrement de tissu. Sa tête n'est pas faite de papier mâché ou de mousse. 
+!gallerie
+![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/Bonhomme complet.jpg)
+![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/All Saints Catholic School Durham Catholic District School Board/Bonhomme proche.jpg)
+!fin-gallerie
 
-Il a une tuque rouge, une ceinture fléchée et un seul bouton sur son torse. Le costume n'a aucun rembourrage et Bonhomme n'a pas d'embonpoint. Les yeux et la bouche semblent très opaques sur les deux seules photos trouvées donc il est difficile de dire où la personne à l'intérieur regarde. 
+Bonhomme All Saints a un visage sculpté et non fait de papier maché contrairement à ce qu'on voit pour la majorité des faux. On voit bien qu'il a été conçu pour ressembler le plus possible à Bonhomme Carnaval de Québec et il a été créé avec soin. Sa tuque rouge est même tricotée à la main. Son corps est cependant un costume très de base, blanc avec cinq pompons noirs. Il ne porte pas de ceinture fléchée et il n'a pas d'embonpoint. 
 
+**Sources des photos**
 
-![](/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Faux bonhomme/Faux bonhommes/St. Stanislaus 2023/St. Stanislaus 2023.jpg)
+Médias sociaux du Durham Catholic District School Board 
 
-## Source des photos
-Facebook
