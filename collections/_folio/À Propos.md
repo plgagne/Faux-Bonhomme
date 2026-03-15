@@ -6,7 +6,7 @@ weight: 1
 #  À Propos
 Ce site se veut un répertoire aucunement sérieux des carnavals d'hiver, mais plus précisément de ceux qui ont leur «faux bonhomme» Carnaval.
 
-Si vous avez une liseuse RSS et que vous souhaitez recevoir chaque nouvel article, vous pouvez trouver le lien ici[fil RSS qui se trouve ici](/rss.xml).
+Si vous avez une liseuse RSS et que vous souhaitez recevoir chaque nouvel article, vous pouvez [vous abonner à l'aide du fil RSS](/rss.xml).
 
 **Pour toute question, commentaire, témoignage, ou pour suggérez un faux bonhomme pour mon prochain article, écrivez-moi à fauxbonhommecarnaval@gmail.com**
 
