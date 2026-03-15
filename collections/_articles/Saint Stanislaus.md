@@ -34,7 +34,7 @@ Les jeunes de l'école ont eu droit à une journée d'activités hivernales avec
 
 Bonhomme St. Stanislaus est fait entièrement de tissu. Sa tête n'est pas faite de papier mâché ou de mousse. Il a une tuque rouge, une ceinture fléchée et un seul bouton sur son torse. Le costume n'a aucun rembourrage et Bonhomme n'a pas d'embonpoint. Les yeux et la bouche semblent très opaques sur les deux seules photos trouvées donc il est difficile de dire où la personne à l'intérieur regarde.
 
-{% include figure.html filename="/ressources/st-stanislaus/st-stanislaus_2023.jpg" figcaption="" %}
+{% include figure.html filename="/ressources/st-stanislaus/bonhomme_2023.jpg" figcaption="" %}
 
 ## Source des photos
 Facebook
