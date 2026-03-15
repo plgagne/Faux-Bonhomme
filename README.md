@@ -2,7 +2,7 @@
 ## Tâches
 - Insérer un article test
 - intégrer leaflet pour la carte
-- régler le fond blanc manquant des bonhommes de bas de page
+- insérer une façon de réduire la taille des images dans les dossiers
 
 ## Liste de vérification pour publication d'un article
 - [] Vérifier que toutes les dates sont bien incluses
