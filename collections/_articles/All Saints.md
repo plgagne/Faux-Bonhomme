@@ -1,7 +1,7 @@
 ---
 Manquablement: "Ayoye s'il-vous-plaît"
 slug: all-saints
-title: "All Saints Catholic School"
+title: "All Saints"
 adresse: "3001 Country Ln, Whitby, ON L1P 1M1"
 tags: ontario; scolaire
 publication: 2026-03-20
