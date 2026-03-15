@@ -8,24 +8,24 @@ publication: 2026-03-20
 ---
 # Bonhomme All Saints Catholic School
 
-- **Commission scolaire:**  Durham Catholic District School Board (DCDSB)
-- **Ville/Municipalité:** Whitby
+- **Commission scolaire :** Durham Catholic District School Board (DCDSB)
+- **Ville/Municipalité :** Whitby
 - **Province:** Ontario
-- **Statut:** Actif
-- **Dates:** Fin janvier ou début février 2026
-- **Nombre d’éditions connues:** 1
+- **Statut :** Actif
+- **Dates :** Fin janvier ou début février 2026
+- **Nombre d’éditions connues :** 1
 
 {% include figure.html filename="/ressources/all-saints/01_carte.png" figcaption="L'École All Saints est située à Whitby à proximité de Toronto" %}
 
-Le Carnaval d'hiver de l'école catholique All Saints en Ontario est tenu dans le cadre de son programme d'immersion française. On trouve souvent des carnavals d'hiver avec de faux bonhommes dans ce genre de programme partout dans le pays. Le Carnaval de Québec offre d'ailleurs des ressources en anglais et en français. Ils suggèrent des activités intérieures et extérieures ainsi que des contes et coloriages pour créer une journée de célébrations carnavalesques dans leur école. Il n'est cependant pas mentionné de faire venir sa propre mascotte, même si ça arrive très souvent d'avoir la visite d'un faux. On encourage les écoles à demander une visite du «vrai» Bonhomme même si c'est très rare qu'il sorte de la région de Québec pour le faire.
+Le Carnaval d’hiver de l’école catholique All Saints en Ontario est tenu dans le cadre de son programme d’immersion française. On trouve souvent des carnavals d’hiver avec de faux bonhommes dans ce genre de programme partout dans le pays. Le Carnaval de Québec offre d’ailleurs des ressources en anglais et en français. Ils suggèrent des activités intérieures et extérieures ainsi que des contes et coloriages pour créer une journée de célébrations carnavalesques dans leur école. Il n’est cependant pas mentionné de faire venir sa propre mascotte, même si ça arrive très souvent d’avoir la visite d’un faux. On encourage les écoles à demander une visite du *vrai* Bonhomme, même si c’est très rare qu’il sorte de la région de Québec pour le faire.
 
 {% include figure.html filename="/ressources/all-saints/thumbs_up.jpg" figcaption="" %}
 
-Je n'ai pu trouver que des informations sur une édition 2026 qui aurait eu lieu en janvier ou février 2026 pour l'école All Saints.
+Je n’ai pu trouver que des informations sur une édition 2026 qui aurait eu lieu en janvier ou février 2026 pour l’école All Saints.
 
 {% include figure.html filename="/ressources/all-saints/hockey.jpg" figcaption="" %}
 
-Pendant une journée, les jeunes des niveaux 7 et 8 d'immersion français ont fait plusieurs activités soit de la souque à la corde, des sculptures de neige, du toboggan, une course à obstacles et du hockey. Ils ont aussi fait leur propre cornet de glace (snow cone) avec du sirop d'érable et mangé des Timbits.
+Pendant une journée, les jeunes des niveaux 7 et 8 d’immersion français ont fait plusieurs activités, soit de la souque à la corde, des sculptures de neige, du toboggan, une course à obstacles et du hockey. Ils ont aussi fait leur propre cornet de glace (snow cone) avec du sirop d’érable et mangé des Timbits.
 
 ## Le Bonhomme
 
@@ -34,7 +34,7 @@ Pendant une journée, les jeunes des niveaux 7 et 8 d'immersion français ont fa
 {% include figure.html filename="/ressources/all-saints/bonhomme_proche.jpg" figcaption="" %}
 </div>
 
-Bonhomme All Saints a un visage sculpté et non fait de papier maché contrairement à ce qu'on voit pour la majorité des faux. On voit bien qu'il a été conçu pour ressembler le plus possible à Bonhomme Carnaval de Québec et il a été créé avec soin. Sa tuque rouge est même tricotée à la main. Son corps est cependant un costume très de base, blanc avec cinq pompons noirs. Il ne porte pas de ceinture fléchée et il n'a pas d'embonpoint.
+Bonhomme All Saints a un visage sculpté et non fait de papier maché, contrairement à ce qu’on voit pour la majorité des faux. On voit bien qu’il a été conçu pour ressembler le plus possible à Bonhomme Carnaval de Québec et il a été créé avec soin. Sa tuque rouge est même tricotée à la main. Son corps est cependant un costume très de base, blanc avec cinq pompons noirs. Il ne porte pas de ceinture fléchée et il n’a pas d’embonpoint.
 
 ## Sources des photos
 
