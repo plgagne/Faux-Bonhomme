@@ -22,13 +22,13 @@ On trouve très peu de détails sur le Carnaval d'hiver de l'école catholique S
 
 Les jeunes de l'école ont eu droit à une journée d'activités hivernales avec du hockey, de la raquette, des promenades en traîneau avec un cheval, un atelier de cuillère et une cabane à sucre. Le tout semble avoir été fait avec plusieurs éléments du patrimoine métis. On voit aussi une sculpture sur glace du fleurdelisé.
 
-<!-- carrousel -->
+<div class="gallery">
 {% include figure.html filename="/ressources/st-stanislaus/2023_sculpture.jpg" figcaption="" %}
-{% include figure.html filename="/ressources/st-stanislaus/cabane.jpg" figcaption="" %}
 {% include figure.html filename="/ressources/st-stanislaus/cheval.jpg" figcaption="" %}
+{% include figure.html filename="/ressources/st-stanislaus/cabane.jpg" figcaption="" %}
 {% include figure.html filename="/ressources/st-stanislaus/cuillere.jpg" figcaption="" %}
 {% include figure.html filename="/ressources/st-stanislaus/voyageur.jpg" figcaption="" %}
-<!-- fin-carrousel -->
+</div>
 
 ## Le Bonhomme
 
