@@ -232,7 +232,7 @@ Le Carnaval de Brébeuf tel celui de Québec a son propre chant. Composé en 197
 >
 > (Bis)
 
-{% include object.html type="video" filename="/ressources/brebeuf/56*diane_lelievre*-_voici_un_petit_apercu_comment_on_samuse__facebook.mp4" %}
+{% include object.html type="video" filename="/ressources/brebeuf/56_diane_lelievre_-_voici_un_petit_apercu_comment_on_samuse__facebook.mp4" %}
 
 ## Conclusion
 
