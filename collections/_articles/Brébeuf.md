@@ -29,7 +29,7 @@ Les sources historiques sont difficiles à trouver sur ce Carnaval et son faux B
 <div class="gallery">
 {% include figure.html filename="/ressources/brebeuf/3_la_presse_1_fevrier_1991_c_week-end.png" figcaption="Une annonce de 1991 pour le 20e anniversaire du Carnaval. Source: La Presse[^1]" %}
 {% include figure.html filename="/ressources/brebeuf/4_2014.jpg" figcaption="Une des rares photos de 2014" %}
-{% include figure.html filename="/ressources/brebeuf/4_affichage_programmation\_2014\_.jpg" figcaption="La programmation en 2014" %}
+{% include figure.html filename="/ressources/brebeuf/4_affichage_programmation_2014_.jpg" figcaption="La programmation en 2014" %}
 {% include figure.html filename="/ressources/brebeuf/5_2018_affiches.jpg" figcaption="Photo du Carnaval de 2018 qui montre les affiches d'éditions précédentes" %}
 </div>
 
@@ -92,7 +92,7 @@ Les trois éditions de Bonhomme ont aussi une collerette de clown rouge, éléme
 La canne de Bonhomme Brébeuf en est une du Carnaval de Québec à laquelle on a peint le nez rouge et mis du ruban adhésif noir. Ces cannes sont utilisées pour y mettre du caribou:  un mélange de porto, de xérès, de vodka et de brandy.
 
 <div class="gallery">
-{% include figure.html filename="/ressources/brebeuf/24_2023\_canne\_.jpg" figcaption="La canne de Bonhomme Brébeuf en 2023" %}
+{% include figure.html filename="/ressources/brebeuf/24_2023_canne.jpg" figcaption="La canne de Bonhomme Brébeuf en 2023" %}
 {% include figure.html filename="/ressources/brebeuf/25_etsy.webp" figcaption="Des cannes du Carnaval de Québec. Source: Etsy" %}
 </div>
 
