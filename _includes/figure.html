@@ -1,4 +1,4 @@
 <figure class="figure{% if include.class %} {{ include.class }}{% endif %}" markdown="0">
 <img class="figure_img" src="{{ include.filename }}" alt="{{ include.figcaption | split: '[^' | first | strip_html }}">
-{% if include.figcaption %}<figcaption class="figure_figcaption" markdown="span">{{ include.figcaption }}</figcaption>{% endif %}
+{% if include.figcaption.size > 0 %}<figcaption class="figure_figcaption" markdown="span">{{ include.figcaption }}</figcaption>{% endif %}
 </figure>
