@@ -5,6 +5,7 @@ def convert_part(part)
   ext = ".jpg" if ext == ".jpeg"
   base = File.basename(part, ext)
   base.downcase
+      .tr("àáâãäåèéêëìíîïòóôõöùúûüýÿçñ", "aaaaaaeeeeiiiioooooouuuuyyçn")
       .tr(" ", "_")
       .gsub(/[^a-z0-9_\-]/, "") + ext
 end
@@ -23,7 +24,9 @@ checks.each do |tool, command|
 end
 
 # Vérifier le Markdown
-failed = Dir.glob("_temp/**/*.{md,txt}").reject { |file| system("bundle exec mdl", "-r", "~MD002,~MD013,~MD022,~MD033", file) }
+failed = Dir.glob("_temp/**/*.{md,txt}").reject do |file|
+  system("bundle exec mdl -r '~MD002,~MD013,~MD022,~MD033' #{file}")
+end
 abort "Validation échouée: #{failed.join(", ")}" if failed.any?
 
 Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort_by { |path| path.count("/") }.each do |path|
