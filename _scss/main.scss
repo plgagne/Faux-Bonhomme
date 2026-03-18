@@ -170,22 +170,22 @@ input#rel:checked ~ .list_release {
 }
 .bonhomme img {
   vertical-align: bottom;
-  margin-bottom: $spacing-game-box;
+  margin-bottom: $spacing-box;
   width: 17rem;
 }
 .bonhomme_title {
-  margin-bottom: $spacing-game-box;
+  margin-bottom: $spacing-box;
 }
 .bonhomme_developers {
   font-size: $font_small;
   text-align: left;
-  margin-left: $spacing-game-box;
-  margin-bottom: $spacing-game-box;
+  margin-left: $spacing-box;
+  margin-bottom: $spacing-box;
 }
 .bonhomme_release {
   font-size: $font_small;
   text-align: right;
-  margin-right: $spacing-game-box;
+  margin-right: $spacing-box;
 }
 
 // Articles & Pages Container
@@ -253,8 +253,8 @@ object {
 }
 .figure_figcaption {
   background: light-dark($light-info-box, $dark-info-box);
-  padding-top: $spacing-game-box;
-  padding-bottom: $spacing-game-box;
+  padding-top: $spacing-box;
+  padding-bottom: $spacing-box;
   text-align: center;
 }
 .gallery {
