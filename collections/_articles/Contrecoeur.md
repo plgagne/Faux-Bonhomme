@@ -4,6 +4,7 @@ slug: contrecoeur
 title: "Contrecœur"
 adresse: "5000 Rte Marie-Victorin, Contrecoeur, QC J0L 1C0"
 publication: 2026-03-06
+published: true
 ---
 # Bonhomme Contrecœur
 

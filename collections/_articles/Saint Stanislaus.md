@@ -5,6 +5,7 @@ title: "Saint Stanislaus"
 adresse: "3855 114 St NW, Edmonton, AB T6J 1M3"
 tags: alberta; scolaire
 publication: 2026-03-20
+published: true
 ---
 # Bonhomme Saint Stanislaus
 

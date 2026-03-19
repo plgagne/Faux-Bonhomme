@@ -3,6 +3,7 @@ Manquablement: "Ayoye s'il-vous-plaît"
 slug: pointe-gatineau
 title: "Pointe-Gatineau"
 publication: 2026-03-06
+published: true
 ---
 # Bonhomme Pointe-Gatineau
 
