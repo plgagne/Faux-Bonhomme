@@ -6,7 +6,7 @@
   <div class="footer_copyright">© 2025 - {{ 'now' | date: '%Y' }}</div>
   <img id="bonhomme-bas" onclick="this.style.display='none'">
   <script>
-    const maxImages = 19;
+    const maxImages = 21;
     const randomNum = Math.floor(Math.random() * maxImages) + 1;
     document.getElementById('bonhomme-bas').src = `/ressources/bonhomme-bas/bonhomme-bas${randomNum}.webp`;
   </script>
