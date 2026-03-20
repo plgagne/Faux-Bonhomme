@@ -4,11 +4,12 @@ slug: all-saints
 title: "All Saints"
 adresse: "3001 Country Ln, Whitby, ON L1P 1M1"
 tags: ontario; scolaire
-publication: 2026-03-20
+publication: 2026-03-19
 published: true
 ---
-# Bonhomme All Saints Catholic School
+# Bonhomme All Saints
 
+- **École** All Saints Catholic School
 - **Commission scolaire :** Durham Catholic District School Board (DCDSB)
 - **Ville/Municipalité :** Whitby
 - **Province:** Ontario
@@ -22,11 +23,11 @@ Le Carnaval d’hiver de l’école catholique All Saints en Ontario est tenu da
 
 {% include figure.html filename="/ressources/all-saints/thumbs_up.jpg" figcaption="" %}
 
-Je n’ai pu trouver que des informations sur une édition 2026 qui aurait eu lieu en janvier ou février 2026 pour l’école All Saints.
+Je n’ai pu trouver que des informations sur une édition 2026 qui aurait eu lieu en janvier ou février pour l’école All Saints.
 
 {% include figure.html filename="/ressources/all-saints/hockey.jpg" figcaption="" %}
 
-Pendant une journée, les jeunes des niveaux 7 et 8 d’immersion français ont fait plusieurs activités, soit de la souque à la corde, des sculptures de neige, du toboggan, une course à obstacles et du hockey. Ils ont aussi fait leur propre cornet de glace (snow cone) avec du sirop d’érable et mangé des Timbits.
+Pendant une journée, les jeunes des niveaux 7 et 8 d’immersion français ont fait plusieurs activités, soit de la souque à la corde, des sculptures de neige, du toboggan, une course à obstacles et du hockey. Ils ont aussi fait leur propre cornet de glace (snow cone) avec du sirop d’érable et ils ont mangé des Timbits.
 
 ## Le Bonhomme
 
