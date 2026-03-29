@@ -5,7 +5,7 @@ title: "Bonhomme Donnacona"
 adresse:  138 Av. Pleau, Donnacona, QC G3M 1A1
 tag: québec; capitale-nationale
 publication: 2026-04-02
-published: false
+published: true
 ---
 # Bonhomme Donnacona
 
