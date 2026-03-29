@@ -149,16 +149,16 @@ De nos jours, le Carnaval de Québec ne tient plus d’épreuves à Donnacona. O
 [^6]: Portneuf Presse, 16 février 1956
 [^7]: O.T.J. de Donnacona : hockey, 1956-02-05, Archives nationales à Québec, Fonds Paul-Émile Duplain, (03Q,P322,S6,D5-11), Photographe non identifié.
 [^8]: Carnaval de Donnacona, 1956-02-14, Archives nationales à Québec, Fonds Paul-Émile Duplain, (03Q,P322,S3,D4-8), Photographe non identifié.
-[^9]: Le Nouvelliste, 20 février 1965, Édition partielle page 3
+[^9]: Le Nouvelliste, 20 février 1965, Édition partielle, page 3
 [^10]: 1958 - Le Bonhomme Carnaval couronne Brigitte Desrochers en tant que reine du Carnaval de Québec. Archives nationales du Québec, à Québec Fonds E6, S7, 521-58.
 [^11]: Club FADOQ Portneuf https://www.facebook.com/groups/509005797733168/
-[^12]: Portneuf Presse 9 février 1956
-[^13]: Portneuf Presse 23 février 1956
-[^14]: Portneuf-Presse - 15 mars 1956
-[^15]: Portneuf Presse 15 février 1962
-[^16]: Portneuf Presse 23 janvier 1964
-[^17]: L'Action quotidien catholique, 16 janvier 1964 page 12
-[^18]: L'Action quotidien catholique, 20 janvier 1964 page 12
+[^12]: Portneuf Presse, 9 février 1956
+[^13]: Portneuf Presse, 23 février 1956
+[^14]: Portneuf Presse, 15 mars 1956
+[^15]: Portneuf Presse, 15 février 1962
+[^16]: Portneuf Presse, 23 janvier 1964
+[^17]: L'Action quotidien catholique, 16 janvier 1964, page 12
+[^18]: L'Action quotidien catholique, 20 janvier 1964, page 12
 [^19]: La Presse, 4 janvier 1964, page 10
-[^20]: Portneuf Presse 16 janvier 1964
-[^21]: Le Nouvelliste, 25 janvier 1967 page 5
+[^20]: Portneuf Presse, 16 janvier 1964
+[^21]: Le Nouvelliste, 25 janvier 1967, page 5
