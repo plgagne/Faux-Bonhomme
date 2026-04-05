@@ -23,6 +23,9 @@ collections:
   articles:
     output: true
     permalink: /articles/:slug
+  brouillons:
+    output: true
+    permalink: /brouillons/:slug
   folio:
     output: true
     permalink: /:slug
@@ -39,6 +42,13 @@ defaults:
     values:
       layout: article
       article: true
+  -
+    scope:
+      path: ""
+      type: brouillons
+    values:
+      layout: article
+      article: false
   -
     scope:
       path: ""

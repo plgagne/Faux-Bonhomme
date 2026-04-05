@@ -1,4 +1,4 @@
-<a class="bonhomme" href="/articles/{{ article.slug }}">
+<a class="bonhomme" href="{{ article.url }}">
 {% capture image-variable %}/ressources/{{ article.slug }}/00.jpg{% endcapture %}
   <img class="bonhomme_img" src="{{ image-variable }}" alt="{{ article.title }}">
   <div class="bonhomme_title">{{ article.title }}</div>
