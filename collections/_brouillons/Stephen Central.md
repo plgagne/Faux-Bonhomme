@@ -33,6 +33,15 @@ Le premier Bonhomme est fait entièrement de tissu, même sa tête. Ses yeux et 
 
 Le second ressemble à beaucoup d'autres faux bonhommes qu'on peut voir en Ontario. Une compagnie de location de mascottes du Québec en a aussi un similaire avec la même ceinture, dans des couleurs un peu hors norme pour les Faux. Ça semble être un modèle couramment vendu et fabriqué. Certains ont une seule oreille, d'autres deux.
 
+<div class="gallery">
+{% include figure.html filename="/ressources/stephencentral/sachidun_carnival.jpg" figcaption="Sachidun Carnival" class="" %}
+{% include figure.html filename="/ressources/stephencentral/st-albert.png" figcaption="St-Albert" class="" %}
+{% include figure.html filename="/ressources/stephencentral/sos_halloween.png" figcaption="Mascotte à vendre ou à louer de l'entreprise SOS Halloween" class="" %}
+{% include figure.html filename="/ressources/stephencentral/fort_mcmurray_catholic_school.png" figcaption="Fort McMurray catholic school" class="" %}
+{% include figure.html filename="/ressources/stephencentral/pelmorex.jpg" figcaption="Pelmorex" class="" %}
+</div>
+
+
 Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costume est en tissu avec 6 pompons. Il est légèrement rembourré. Il a un seul sourcil et une seule oreille.
 
 <div class="gallery">
@@ -42,13 +51,7 @@ Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costu
 {% include figure.html filename="/ressources/stephencentral/output4.jpg" %}
 </div>
 
-<div class="gallery">
-{% include figure.html filename="/ressources/stephencentral/sachidun_carnival.jpg" figcaption="Sachidun Carnival" class="" %}
-{% include figure.html filename="/ressources/stephencentral/sos_halloween.png" figcaption="Mascotte à vendre ou à louer de l'entreprise SOS Halloween" class="" %}
-{% include figure.html filename="/ressources/stephencentral/st-albert.png" figcaption="St-Albert" class="" %}
-{% include figure.html filename="/ressources/stephencentral/fort_mcmurray_catholic_school.png" figcaption="Fort McMurray catholic school" class="" %}
-{% include figure.html filename="/ressources/stephencentral/pelmorex.jpg" figcaption="Pelmorex" class="" %}
-</div>
+
 
 Le troisième Bonhomme trouvé en 2026 ressemble au premier de 2014. Il est possible que ce soit le même costume, mais vieilli et sans aucun rembourrage. Le costume et surtout la tête ont l'air dégonflé et les traits du visage affaissé. Sa ceinture est en laine tricotée et est agencée à son pompon de tuque.
 
