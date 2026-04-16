@@ -18,11 +18,7 @@ publication: 2026-04-17
 
 {% include figure.html filename="/ressources/stephencentral/01_carte.png" figcaption="Dashwood est situé au sud-ouest de l'Ontario à 50 kilomètres de London aux abords du Lac Huron" class="" %}
 
-<<<<<<< HEAD
 L’école Stephen Central est une école primaire qui comprend les niveaux de la maternelle à la sixième année. Comme bien des écoles en Ontario, on trouve des carnavals d’hiver souvent grâce aux efforts des enseignantes et enseignants de français seconde ou en immersion.
-=======
-L’école Stephen Central est une école primaire qui comprend les niveaux maternelle à 6e année. Comme bien des écoles en Ontario, on trouve des carnavals d’hiver souvent grâce aux efforts des enseignantes et enseignants de français langue seconde ou en immersion.
->>>>>>> main
 
 Le Carnaval de l’école a habituellement lieu pour une journée en février. Les jeunes font des activités extérieures comme du toboggan, de la glissade en traîneau et de la souque à la corde. Il y a aussi des activités intérieures comme du curling, du hockey, des jeux de parachute et des activités de bricolage. Il y a des Timbits et du chocolat chaud.
 
