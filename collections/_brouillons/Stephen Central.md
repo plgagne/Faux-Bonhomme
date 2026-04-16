@@ -4,7 +4,7 @@ slug: stephencentral
 title: "Stephen Central"
 adresse: 70042 Goshen Line RR 3 Dashwood, N0M 1N0
 tags: scolaire, ontario
-publication: 2026-05-17
+publication: 2026-04-17
 ---
 # Bonhomme Stephen Central
 
@@ -18,9 +18,9 @@ publication: 2026-05-17
 
 {% include figure.html filename="/ressources/stephencentral/01_carte.png" figcaption="Dashwood est situé au sud-ouest de l'Ontario à 50 kilomètres de London aux abords du Lac Huron" class="" %}
 
-L’école Stephen Central est une école primaire qui comprend les niveaux maternelle à 6e année. Comme bien des écoles en Ontario, on trouve des carnavals d’hiver souvent grace aux efforts des enseignantes et enseignants de français langue seconde ou en immersion.
+L’école Stephen Central est une école primaire qui comprend les niveaux de la maternelle à la sixième année. Comme bien des écoles en Ontario, on trouve des carnavals d’hiver souvent grâce aux efforts des enseignantes et enseignants de français seconde ou en immersion.
 
-Le Carnaval de l’école a habituellement lieu pour une journée en février. Les jeunes font des activités extérieures comme du tobogan, de la glissade en traineau et de la souque à la corde. Il y aussi des activités intérieures comme du curling, du hockey, des jeux de parachute et des activités de bricolage. Il y a des Timbits et du chocolat chaud.
+Le Carnaval de l’école a habituellement lieu pour une journée en février. Les jeunes font des activités extérieures comme du toboggan, de la glissade en traîneau et de la souque à la corde. Il y a aussi des activités intérieures comme du curling, du hockey, des jeux de parachute et des activités de bricolage. Il y a des Timbits et du chocolat chaud.
 
 {% include figure.html filename="/ressources/stephencentral/2021.jpg" figcaption="La programmation en 2021" class="" %}
 
