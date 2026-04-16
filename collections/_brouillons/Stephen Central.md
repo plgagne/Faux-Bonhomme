@@ -36,6 +36,13 @@ Le second ressemble à beaucoup d'autres faux bonhommes qu'on peut voir en Ontar
 Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costume est en tissu avec 6 pompons. Il est légèrement rembouré. Il a un seul sourcil et une seule oreille.
 
 <div class="gallery">
+{% include figure.html filename="/ressources/stephencentral/output.jpg" %}
+{% include figure.html filename="/ressources/stephencentral/output2.jpg" %}
+{% include figure.html filename="/ressources/stephencentral/output3.jpg" %}
+{% include figure.html filename="/ressources/stephencentral/output4.jpg" %}
+</div>
+
+<div class="gallery">
 {% include figure.html filename="/ressources/stephencentral/sachidun_carnival.jpg" figcaption="Sachidun Carnival" class="" %}
 {% include figure.html filename="/ressources/stephencentral/sos_halloween.png" figcaption="Mascotte à vendre ou à louer de l'entreprise SOS Halloween" class="" %}
 {% include figure.html filename="/ressources/stephencentral/st-albert.png" figcaption="St-Albert" class="" %}
