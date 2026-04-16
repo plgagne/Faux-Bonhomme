@@ -1,110 +1,123 @@
 #!/usr/bin/ruby
+require 'fileutils'
 
-def convert_part(part)
-  ext = File.extname(part)
-  ext = ".jpg" if ext == ".jpeg"
-  base = File.basename(part, ext)
-  base.downcase
-      .tr("àáâãäåèéêëìíîïòóôõöùúûüýÿçñ", "aaaaaaeeeeiiiioooooouuuuyyçn")
-      .tr(" ", "_")
-      .gsub(/[^a-z0-9_\-]/, "") + ext
-end
+class MediaProcessor
+  TEMP_DIR = "_temp"
+  RESOURCES_BASE = "/ressources"
 
-checks = {
-  'gs' => 'gs --version',
-  'qpdf' => 'qpdf --version',
-  'magick' => 'magick --version',
-  'mdl' => 'mdl --version'
-}
-
-checks.each do |tool, command|
-  unless system("#{command} > /dev/null 2>&1")
-    abort "Dépendance manquante: #{tool}"
+  def log(action, message)
+    puts "[#{action.upcase.ljust(10)}] #{message}"
   end
-end
 
-# Vérifier le Markdown
-failed = Dir.glob("_temp/**/*.{md,txt}").reject do |file|
-  system("bundle exec mdl -r '~MD002,~MD013,~MD022,~MD033' #{file}")
-end
-abort "Validation échouée: #{failed.join(", ")}" if failed.any?
+  def slugify_filename(part)
+    return part if part =~ /^\.\.?$/ || part.nil? || part.empty?
+    ext = File.extname(part).downcase
+    ext = ".jpg" if ext == ".jpeg"
+    base = File.basename(part, File.extname(part))
 
-Dir.glob("_temp/**/*", File::FNM_DOTMATCH).sort_by { |path| path.count("/") }.each do |path|
-  next if path == "." || path == ".."
-  next if path.match?(/\.(txt|md)$/)
-  next if path.split("/").any? { |part| part.start_with?(".") }
-  next unless File.exist?(path)
-
-  new_path = path.split("/").map { |part| convert_part(part) }.join("/")
-  next if path == new_path
-
-  begin
-    File.rename(path, new_path)
-    puts "Renommé: #{path} -> #{new_path}"
-  rescue => e
-    warn "A échoué: #{path}: #{e}"
+    clean_base = base.unicode_normalize(:nfkd)
+                     .gsub(/\p{Mn}/, '')
+                     .downcase
+                     .gsub(/[^\w\s-]/, '')
+                     .gsub(/\s+/, '_')
+                     .gsub(/-+/, '-')
+    "#{clean_base}#{ext}"
   end
-end
 
-Dir.glob("_temp/**/*.{jpg,jpeg,png}").each do |img|
-  original_size = File.size(img)
-  system("magick", img, "-quality", "85", "-strip", img)
-  new_size = File.size(img)
-  saved = ((1 - new_size.to_f / original_size) * 100).round(1)
-  puts "Optimisé: #{img} (#{saved}% réduit)"
-end
-
-GS_SETTINGS = "/screen"
-Dir.glob("_temp/**/*.pdf").each do |pdf|
-  tmp_cropped    = "#{pdf}.cropped.pdf"
-  tmp_compressed = "#{pdf}.tmp.pdf"
-  original_size  = File.size(pdf)
-
-  system("qpdf", pdf, tmp_cropped)
-  success = system(
-    "gs", "-sDEVICE=pdfwrite",
-          "-dCompatibilityLevel=1.4",
-          "-dPDFSETTINGS=#{GS_SETTINGS}",
-          "-dNOPAUSE", "-dQUIET", "-dBATCH",
-          "-sOutputFile=#{tmp_compressed}",
-          tmp_cropped
-  )
-  File.delete(tmp_cropped) if File.exist?(tmp_cropped)
-
-  if success && File.exist?(tmp_compressed)
-    new_size = File.size(tmp_compressed)
-    if new_size < original_size
-      File.rename(tmp_compressed, pdf)
-      saved = ((1 - new_size.to_f / original_size) * 100).round(1)
-      puts "Optimisé: #{pdf} (#{saved}% réduit)"
-    else
-      File.delete(tmp_compressed)
-      puts "Ignoré: #{pdf} (déjà optimisé)"
+  def process_files!
+    puts "\n--- STEP 1: PHYSICAL FILE RENAMING ---"
+    items = Dir.glob("#{TEMP_DIR}/**/*", File::FNM_DOTMATCH).reject do |p|
+      is_hidden = File.basename(p).start_with?('.') || p =~ %r{/\.\.?$}
+      log("skip", "Hidden file: #{p}") if is_hidden && p != "#{TEMP_DIR}/."
+      is_hidden
     end
-  else
-    File.delete(tmp_compressed) if File.exist?(tmp_compressed)
-    warn "Échec GS: #{pdf}"
+
+    items.sort_by { |p| -p.length }.each do |old_path|
+      next if old_path =~ /\.(md|txt)$/
+      next unless File.exist?(old_path)
+
+      dir = File.dirname(old_path)
+      base = File.basename(old_path)
+      new_name = slugify_filename(base)
+      new_path = File.join(dir, new_name)
+
+      if old_path != new_path
+        File.rename(old_path, new_path)
+        log("rename", "#{base} -> #{new_name}")
+      else
+        log("info", "Filename already clean: #{base}")
+      end
+    end
+  end
+
+  def update_markdown!
+    puts "\n--- STEP 2: MARKDOWN LINK TRANSFORMATIONS ---"
+
+    Dir.glob("#{TEMP_DIR}/**/*.{md,txt}").each do |file|
+      next if File.basename(file).start_with?('.')
+
+      log("reading", file)
+      content = File.read(file, encoding: "UTF-8")
+
+      # Extract slug
+      if content =~ /^slug:\s*(.+)$/
+        doc_slug = $1.strip
+        log("slug", "Found '#{doc_slug}' in frontmatter")
+      else
+        log("warning", "No 'slug:' key in #{file}. Skipping links.")
+        next
+      end
+
+      original_content = content.dup
+
+      # Update Liquid tags
+      content.gsub!(/(\{%\s+include\s+(?:figure|object)\.html\s+.*?filename=")([^"]+)(".*?%\})/) do |match|
+        prefix, raw_path, suffix = $1, $2, $3
+        filename = File.basename(raw_path)
+        clean_name = slugify_filename(filename)
+        new_link = "#{RESOURCES_BASE}/#{doc_slug}/#{clean_name}"
+
+        log("liquid", "Path: ...#{filename} -> #{new_link}")
+        "#{prefix}#{new_link}#{suffix}"
+      end
+
+      # Update standard Markdown links
+      content.gsub!(/(!?\[.*?\])\((.*?)\)/) do |match|
+        tag_part, path_part = $1, $2
+
+        if path_part.start_with?('http', '{%', '/')
+          log("ignore", "External/Absolute link: #{path_part}")
+          match
+        else
+          filename = File.basename(path_part)
+          clean_name = slugify_filename(filename)
+          new_link = "#{RESOURCES_BASE}/#{doc_slug}/#{clean_name}"
+
+          log("markdown", "Link: #{filename} -> #{new_link}")
+
+          if tag_part.start_with?('!')
+            "{% include figure.html filename=\"#{new_link}\" figcaption=\"#{tag_part[2..-2]}\" %}"
+          else
+            "#{tag_part}(#{new_link})"
+          end
+        end
+      end
+
+      if content != original_content
+        File.write(file, content)
+        log("success", "Saved changes to #{file}")
+      else
+        log("info", "No links needed updating in #{file}")
+      end
+    end
+  end
+
+  def run!
+    log("start", "Processing directory: #{TEMP_DIR}")
+    process_files!
+    update_markdown!
+    log("finish", "All tasks complete.")
   end
 end
 
-Dir.glob("_temp/**/*.{md,txt}").each do |file|
-  contents = File.read(file, encoding: "UTF-8")
-  original = contents.dup
-
-  # Convertir les liens PDF (une seule fois)
-  contents.gsub!(/!?\[(.*?)\]\(([^)]*\.pdf)\)/) do
-    path = Regexp.last_match(2).split("/").map { |part| convert_part(part) }.join("/")
-    "{% include object.html type=\"pdf\" filename=\"/ressources/#{path}\" %}"
-  end
-
-  # Convertir les images
-  contents.gsub!(/!\[(.*?)\]\(([^)]*)\)/) do
-    alt  = Regexp.last_match(1)
-    path = Regexp.last_match(2).split("/").map { |part| convert_part(part) }.join("/")
-    "{% include figure.html filename=\"/ressources/#{path}\" figcaption=\"#{alt}\" %}"
-  end
-
-  File.write(file, contents) if contents != original
-end
-
-puts "Terminé"
+MediaProcessor.new.run!
