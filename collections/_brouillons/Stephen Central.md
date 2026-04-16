@@ -13,27 +13,27 @@ publication: 2026-05-17
 - **Ville/Municipalité:** Dashwood
 - **Province:** Ontario
 - **Statut:** Actif
-- **Dates:** 2014 à aujourd'hui (je n'ai pas trouvé de détails d'une édition en 2020, 2023 et 2024) L'édition de 2017 fut cancellé du à la météo douce et au manque de neige)
+- **Dates:** 2014 à aujourd'hui (je n'ai pas trouvé de détails d'une édition en 2020, 2023 et 2024. L'édition de 2017 fut cancellée dû à la météo douce et au manque de neige)
 - **Nombre d’éditions:** inconnu
 
 {% include figure.html filename="/ressources/stephencentral/01_carte.png" figcaption="Dashwood est situé au sud-ouest de l'Ontario à 50 kilomètres de London aux abords du Lac Huron" class="" %}
 
-L'école Stephen Central est une école primaire qui comprend les niveaux maternelle à 6e année. Comme bien des écoles en Ontario, on trouve des carnavals d'hiver souvent grace aux efforts des enseignantes et enseignants de français langue seconde ou en immersion.
+L’école Stephen Central est une école primaire qui comprend les niveaux maternelle à 6e année. Comme bien des écoles en Ontario, on trouve des carnavals d’hiver souvent grace aux efforts des enseignantes et enseignants de français langue seconde ou en immersion.
 
-Le Carnaval de l'école a habituellement lieu pour une journée en février. Les jeunes font des activités extérieures comme du tobogan, de la glissade en traineau, de la souque à la corde. Il y aussi des activités intérieures comme du curling, du hockey, des jeux de parachute et des activités de bricolage. Il y a des Timbits et du chocolat chaud.
+Le Carnaval de l’école a habituellement lieu pour une journée en février. Les jeunes font des activités extérieures comme du tobogan, de la glissade en traineau et de la souque à la corde. Il y aussi des activités intérieures comme du curling, du hockey, des jeux de parachute et des activités de bricolage. Il y a des Timbits et du chocolat chaud.
 
 {% include figure.html filename="/ressources/stephencentral/2021.jpg" figcaption="La programmation en 2021" class="" %}
 
 ## Le Bonhomme
 J'ai pu trouver des photos de deux (ou trois?) versions du Bonhomme de l'école Stephen central. Un en 2014, un en 2022 et un en 2026.
 
-Le premier Bonhomme est fait entièrement de tissu, même sa tête. Ses yeux et sa bouche sont cousu directement ce qui laisse croire que la personnes regarde par les deux trous de yeux. Sa tuque a un pompon multicolore. On peut entrevoir une ceinture fléché. Le Bonhomme a l'air très rembourée, autant la tête que le corps.
+Le premier Bonhomme est fait entièrement de tissu, même sa tête. Ses yeux et sa bouche sont cousus directement ce qui laisse croire que la personne regarde par les deux trous de yeux. Sa tuque a un pompon multicolore. On peut entrevoir une ceinture fléchée. Le Bonhomme a l'air rembourré, autant la tête que le corps.
 
 {% include figure.html filename="/ressources/stephencentral/02_bonhomme_2014.jpg" figcaption="Le Bonhomme en 2014" class="" %}
 
-Le second ressemble à beaucoup d'autres faux bonhommes qu'on peut voir en Ontario. Une compagnie de location de mascottes du Québec en a aussi un similaire avec la même ceinture, dans des couleurs un peu hors norme pour les Faux. Ça semble être un modèle courrament vendu et fabriqué. Certains ont une seule oreille, d'autres deux.
+Le second ressemble à beaucoup d'autres faux bonhommes qu'on peut voir en Ontario. Une compagnie de location de mascottes du Québec en a aussi un similaire avec la même ceinture, dans des couleurs un peu hors norme pour les Faux. Ça semble être un modèle couramment vendu et fabriqué. Certains ont une seule oreille, d'autres deux.
 
-Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costume est en tissu avec 6 pompons. Il est légèrement rembouré. Il a un seul sourcil et une seule oreille.
+Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costume est en tissu avec 6 pompons. Il est légèrement rembourré. Il a un seul sourcil et une seule oreille.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/stephencentral/sachidun_carnival.jpg" figcaption="Sachidun Carnival" class="" %}
@@ -43,9 +43,9 @@ Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costu
 {% include figure.html filename="/ressources/stephencentral/pelmorex.jpg" figcaption="Pelmorex" class="" %}
 </div>
 
-Le troisième Bonhomme trouvé en 2026 ressemble au premier de 2014. Il est possible que ce soit le même costume mais vieilli et sans aucune rembourure. Le costume et surtout la tête ont l'air dégonflé et les traits du visage affaissée. Sa ceinture est en laine tricotté et est agencé à son pompon de tuque.
+Le troisième Bonhomme trouvé en 2026 ressemble au premier de 2014. Il est possible que ce soit le même costume, mais vieilli et sans aucun rembourrage. Le costume et surtout la tête ont l'air dégonflé et les traits du visage affaissé. Sa ceinture est en laine tricotée et est agencée à son pompon de tuque.
 
-{% include figure.html filename="/ressources/stephencentral/01_bonhomme_2026.jpg" figcaption="Légende" class="" %}
+{% include figure.html filename="/ressources/stephencentral/01_bonhomme_2026.jpg" figcaption="" class="" %}
 
 ## Sources des photos
 [Médias sociaux de Stephen Central School](https://www.facebook.com/StephenCentralSchool)
