@@ -5,6 +5,7 @@ title: "Stephen Central"
 adresse: 70042 Goshen Line RR 3 Dashwood, N0M 1N0
 tags: scolaire, ontario
 publication: 2026-04-17
+published: true
 ---
 # Bonhomme Stephen Central
 
