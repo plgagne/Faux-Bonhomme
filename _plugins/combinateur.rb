@@ -20,7 +20,7 @@ end
 class MediaProcessor
   def initialize(site)
     @site_source = site.source
-    @docs_dir = File.join(@site_source, "collections", "brouillons")
+    @docs_dir = File.join(@site_source, "collections", "_brouillons")
     @media_dir = File.join(@site_source, "ressources")
     # Cache file now located in _plugins
     @cache_file = File.join(@site_source, "_plugins", ".jekyll-media-cache.yml")
