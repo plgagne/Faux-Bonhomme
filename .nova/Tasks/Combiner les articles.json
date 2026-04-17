@@ -1,9 +1,0 @@
-{
-  "actions" : {
-    "build" : {
-      "enabled" : true,
-      "script" : "#!\/bin\/zsh\ncd _combinateur\nruby combinateur.rb"
-    }
-  },
-  "openLogOnRun" : "start"
-}
