@@ -7,7 +7,7 @@ weight: 2
 # Qu'est-ce qu'un faux?
 Les faux bonhommes semblent souvent inspirés sur Bonhomme Carnaval de la Ville de Québec. Au moment de rédiger ces lignes, ma recherche ne m'indique pas une origine précise de ce phénomène avant les années 70-80. Pourquoi créer un faux Bonhomme pour sa fête d’hiver? Pourquoi pas une mascotte originale avec une autre forme?  Pourquoi ce mouvement national vers les faux bonhommes presque tous similaires dans le monde francophone?  Y a-t-il eu un concours à une certaine époque sur le sujet? Pourquoi n'ai-je pas (encore?) trouvé de réelles recherches sur ce phénomène très répandu au pays? Qui a été le premier faux à apparaître et quand?
 
-{% include figure.html filename="/ressources/qu-est-ce-qu-un-faux/image_1_saint-raymond.jpg.avif" figcaption="Faux Bonhomme Saint-Raymond de Portneuf vers 1955. Le premier faux? Source: BAnQ, Fonds Paul-Émile Duplain[^1]" %}
+{% include figure.html filename="/ressources/qu-est-ce-qu-un-faux/image_1_saint-raymondjpg.avif" figcaption="Faux Bonhomme Saint-Raymond de Portneuf vers 1955. Le premier faux? Source: BAnQ, Fonds Paul-Émile Duplain[^1]" %}
 
 En 2026, beaucoup de carnavals ont laissé leurs faux bonhommes pour des personnages d'animaux plus enfantins ou de traditionnels bonhommes de neige. Mais certains perdurent avec leur «faux». Dans certains carnavals, c'est un même Bonhomme avec le même costume depuis des décennies. Dans d'autres, le Bonhomme change d'apparence à travers les années, sûrement due au costume qui s'use.
 
