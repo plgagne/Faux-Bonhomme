@@ -1,3 +1,7 @@
 # Site Settings Override When Using Serve
 host: macbook-pro.local
 destination: "_site-local"
+collections:
+  brouillons:
+    output: true
+    permalink: /brouillons/:slug

@@ -23,9 +23,6 @@ collections:
   articles:
     output: true
     permalink: /articles/:slug
-  brouillons:
-    output: true
-    permalink: /brouillons/:slug
   folio:
     output: true
     permalink: /:slug
