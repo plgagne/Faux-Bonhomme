@@ -17,7 +17,6 @@ layout: null
   {% if object.extname == ".pdf" %}
     <url>
       <loc>{{ site.url }}{{ object.path }}</loc>
-      <lastmod>{{ object.modified_time | date: '%Y-%m-%d' }}</lastmod>
     </url>
   {% endif %}
 {% endfor %}
