@@ -5,7 +5,7 @@ slug: qu-est-ce-qu-un-faux
 weight: 2
 ---
 # Qu'est-ce qu'un faux?
-Les faux bonhommes semblent souvent inspirés par le fameux Bonhomme Carnaval de la Ville de Québec. Au moment de rédiger ces lignes, ma recherche ne m'indique pas une origine précise de ce phénomène avant les années 70-80. Pourquoi créer un faux Bonhomme pour sa fête d’hiver? Pourquoi pas une mascotte originale avec une autre forme?  Pourquoi ce mouvement national vers les faux bonhommes presque tous similaires dans le monde francophone?  Y a-t-il eu un concours à une certaine époque sur le sujet? Pourquoi n'ai-je pas (encore?) trouvé de réelles recherches sur ce phénomène très répandu au pays? Qui a été le premier faux à apparaître et quand?
+Les faux bonhommes semblent souvent inspirés par le fameux Bonhomme Carnaval de Québec. Au moment de rédiger ces lignes, ma recherche ne m'indique pas une origine précise de ce phénomène avant les années 70-80. Pourquoi créer un faux Bonhomme pour sa fête d’hiver? Pourquoi pas une mascotte originale avec une autre forme?  Pourquoi ce mouvement national vers les faux bonhommes presque tous similaires dans le monde francophone?  Y a-t-il eu un concours à une certaine époque sur le sujet? Pourquoi n'ai-je pas (encore?) trouvé de réelles recherches sur ce phénomène très répandu au pays? Qui a été le premier faux à apparaître et quand?
 
 {% include figure.html filename="/ressources/qu-est-ce-qu-un-faux/image_1_saint-raymondjpg.avif" figcaption="Faux Bonhomme Saint-Raymond de Portneuf vers 1955. Le premier faux? Source: BAnQ, Fonds Paul-Émile Duplain[^1]" %}
 
