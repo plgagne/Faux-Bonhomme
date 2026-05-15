@@ -5,7 +5,7 @@ title: "Hanover Heights"
 adresse: 524 13th Street, Hanover, ON N4N 1Y4
 tags: scolaire; ontario
 ---
-# Bonhomme Hanover Heights Community School
+# Bonhomme Hanover Heights
 - **École :** Hanover Heights Community School
 - **Commission/conseil scolaire :** Bluewater District School Board
 - **Nombre d’étudiants dans l’école :** 400 élèves
@@ -23,7 +23,7 @@ Le Carnaval comme dans beaucoup d’autres écoles anglophones est une initiativ
 {% include figure.html filename="/ressources/hanoverheights/02_2026_poches.jpg" %}
 {% include figure.html filename="/ressources/hanoverheights/03_2024_maple_taffy.jpg" %}
 {% include figure.html filename="/ressources/hanoverheights/04_2024_snowtoss.jpg" %}
-
+</div>
 La première mention d’un Carnaval pour l’école fut en 2021 où les jeunes firent des activités à la maison en distanciation sociale. Le Carnaval de cette école se tient sur une journée, mais les activités préparatoires durent plusieurs semaines avant. Les jeunes sont impliqués entièrement dans l’organisation de la journée. Ils créent des activités, des jeux de foires et ils préparent des collations qu’ils vendent dans le gymnase de l’école. En 2023, on trouvait plus de quarante jeux tous créés par les élèves.
 
 L’imagerie du Carnaval de Québec est présente un peu partout. On voit des photos du Bonhomme Carnaval de Québec, mais aussi des créations artistiques sur les jeux, des banderoles et une bannière.
@@ -51,7 +51,6 @@ Il porte deux costumes différents. Le premier est un ensemble de judo avec une 
 Le second est un costume typique en tissus blanc en fausse fourrure. Il a trois pompons noirs sur le torse. Il a une ceinture tricotée et non pas fléchée avec une base rouge et des lignes d’accent blanches, jaunes et bleu.
 
 {% include figure.html filename="/ressources/hanoverheights/20_2026_suit.jpg" %}
-
 ## Conclusion
 Le Carnaval de cette école m’a impressionnée par tout l’effort mis par le personnel scolaire, mais aussi les jeunes impliqués. Le Carnaval est un prétexte incroyable pour faire des exercices et du bricolage sur plusieurs semaines et en apprendre plus sur la francophonie. Les jeux créés sont ingénieux et ont chacun leur touche personnelle.
 
