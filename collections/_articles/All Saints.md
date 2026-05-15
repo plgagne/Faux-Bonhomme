@@ -33,7 +33,6 @@ Pendant une journée, les jeunes des niveaux 7 et 8 d’immersion français ont
 
 <div class="gallery">
 {% include figure.html filename="/ressources/all-saints/bonhomme_complet.jpg" figcaption="" %}
-{% include figure.html filename="/ressources/all-saints/bonhomme_proche.jpg" figcaption="" %}
 </div>
 
 Bonhomme All Saints a un visage sculpté et non fait de papier maché, contrairement à ce qu’on voit pour la majorité des faux. On voit bien qu’il a été conçu pour ressembler le plus possible à Bonhomme Carnaval de Québec et il a été créé avec soin. Sa tuque rouge est même tricotée à la main. Son corps est cependant un costume très de base, blanc avec cinq pompons noirs. Il ne porte pas de ceinture fléchée et il n’a pas d’embonpoint.
