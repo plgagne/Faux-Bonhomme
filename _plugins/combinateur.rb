@@ -101,7 +101,7 @@ class MediaProcessor
     all_dirs = Dir.glob(File.join(@media_dir, "**/")).sort_by(&:length).reverse
 
     all_dirs.each do |dir|
-      dir_rel_path = dir.sub(@site_source, "")
+      dir_rel_path = dir.sub(@site_source, "").downcase
       current_hash = compute_folder_hash(dir)
 
       next if current_hash.nil?
