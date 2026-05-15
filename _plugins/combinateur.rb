@@ -42,7 +42,6 @@ class MediaProcessor
     end.join("-")
 
     Digest::MD5.hexdigest(fingerprint)
-    Digest::MD5.file(f).hexdigest
   end
 
   def slugify_filename(part)

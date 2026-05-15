@@ -10,7 +10,7 @@
     },
     "run" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\n# Check for uncommitted changes first (no fetch needed)\nif ! git diff --quiet || ! git diff --cached --quiet; then\n  echo \"Error: you have uncommitted changes. Commit or stash before building.\"\n  exit 1\nfi\n\n# Then check against remote\ngit fetch origin\n\nLOCAL=$(git rev-parse HEAD)\nREMOTE=$(git rev-parse origin\/main)\n\nif [ \"$LOCAL\" != \"$REMOTE\" ]; then\n  echo \"Error: local branch is not up to date with origin\/main. Aborting.\"\n  exit 1\nfi\necho \"${RED}Removing _site-local\"\nrm -r _site-local\nJEKYLL_ENV=local_serve bundle exec jekyll serve --host $(scutil --get LocalHostName).local --port 5000 --incremental --livereload --force_polling --config _config.yml,_local.yml"
+      "script" : "#!\/bin\/zsh\nif [ \"$LOCAL\" != \"$REMOTE\" ]; then\n  echo \"Error: local branch is not up to date with origin\/main. Aborting.\"\n  exit 1\nfi\necho \"${RED}Removing _site-local\"\nrm -r _site-local\nJEKYLL_ENV=local_serve bundle exec jekyll serve --host $(scutil --get LocalHostName).local --port 5000 --incremental --livereload --force_polling --config _config.yml,_local.yml"
     }
   },
   "openLogOnRun" : "start"
