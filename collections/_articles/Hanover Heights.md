@@ -4,6 +4,7 @@ slug: hanoverheights
 title: "Hanover Heights"
 adresse: 524 13th Street, Hanover, ON N4N 1Y4
 tags: scolaire; ontario
+published: true
 ---
 # Bonhomme Hanover Heights
 - **École :** Hanover Heights Community School
