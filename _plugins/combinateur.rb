@@ -38,10 +38,11 @@ class MediaProcessor
     return nil if files.empty?
 
     fingerprint = files.map do |f|
-      "#{File.basename(f)}|#{File.size(f)}|#{File.mtime(f).to_i}"
+      "#{File.basename(f)}|#{Digest::MD5.file(f).hexdigest}"
     end.join("-")
 
     Digest::MD5.hexdigest(fingerprint)
+    Digest::MD5.file(f).hexdigest
   end
 
   def slugify_filename(part)
