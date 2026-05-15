@@ -49,11 +49,12 @@ Bonhomme a une tuque unie qui pend sur le côté qui laisse paraître le tiers d
 
 En janvier 1964, Bonhomme est à la une du journal Le Richelieu pour parler du Carnaval qui aura lieu à la fin du mois. On mentionne qu’il sera de retour au Carnaval pour la sixième année consécutive. Cela confirme qu’un Bonhomme a été présent dès la première année du Carnaval en 1959.
 
-{% include figure.html filename="/ressources/contrecoeur/7_1964_contrecoeur_le_richelieu_13_fevrier_1964_page_26.pdf" figcaption="Source: le Richelieu[^6]" %}
+{% include figure.html filename="/ressources/contrecoeur/7_1964_contrecoeur_le_richelieu_13_fevrier_1964_page_26.jpg" figcaption="Source: le Richelieu[^6]" %}
+
 
 Mais ce n’est pas notre Bonhomme de 1960 qui apparaît dans le journal quelques semaines plus tard, mais un nouveau. Celui-ci a un visage tout à fait différent. Il ressemble plus à un homme qu’à un joyeux bonhomme de neige. La seule photo trouvée lui donne un couvre-chef particulier très gros et pâle. Il a toujours une ceinture fléchée et aucun pompon. Il semble aussi avoir des bottes foncées très hautes. C’est la dernière photo que j’ai pu trouver d’un Bonhomme à Contrecœur.
 
-{% include figure.html filename="/ressources/contrecoeur/6_1964_contrecoeur_le_richelieu_9_janvier_1964_page_20.pdf" figcaption="Source: le Richelieu[^5]" %}
+{% include figure.html filename="/ressources/contrecoeur/6_1964_contrecoeur_le_richelieu_9_janvier_1964_page_20.jpg" figcaption="Source: le Richelieu[^5]" %}
 
 ## Le Carnaval
 Dans les quelques sources trouvées, on peut voir la mention récurrente de duchesses et de reines. Le principe est simple à Contrecœur, la duchesse qui vend le plus de billets est celle qui devient reine du Carnaval. Une année, on mentionne des commanditaires, mais pas les autres. En 1968, les duchesses ont des mentions de duchés avec des pierres et métaux précieux. Plusieurs prix sont aussi tirés avec la vente de billets des duchesses. En 1963, le grand prix est un montant de 550 $ et une machine enregistreuse à quatre pistes de marque Electrohome.
