@@ -168,7 +168,7 @@ Bonhomme a aussi eu une bière à son image en 2023 pour son 50e. On peut y voir
 <div class="gallery">
 {% include figure.html filename="/ressources/brebeuf/44_biere.jpg" %}
 {% include figure.html filename="/ressources/brebeuf/45_biere.jpg" %}
-{% include figure.html filename="/ressources/brebeuf/46_biere_2026.PNG" %}
+{% include figure.html filename="/ressources/brebeuf/46_biere_2026.png" %}
 </div>
 
 ## La chanson du Carnaval
