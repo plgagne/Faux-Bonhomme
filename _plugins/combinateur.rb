@@ -167,9 +167,20 @@ class MediaProcessor
     end
   end
 
+  def validate_markdown!
+    puts "\n--- STEP 0: VALIDATING MARKDOWN (Target: #{@docs_dir}) ---"
+    result = system("mdl", @docs_dir)
+    unless result
+      log("error", "Markdown validation failed. Fix errors above before building.")
+      exit 1
+    end
+    log("ok", "All Markdown files passed validation.")
+  end
+
   def run!
     log("start", "Booting MediaProcessor (Cache in _plugins)...")
-    process_files!
+    validate_markdown!
+    rocess_files!
     update_markdown!
     log("finish", "All tasks complete.")
   end
