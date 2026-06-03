@@ -24,6 +24,7 @@ Le Carnaval de Donnacona aurait eu une courte existence. Les sources, très rare
 {% include figure.html filename="/ressources/donnacona/02_date_inconnue_sculpture_neige.jpg" figcaption="Date inconnue. Source : Centre d'archives régional de Portneuf [^2]" %}
 
 ## Le premier Faux
+
 La série de photos intitulée Jacqueline Tremblay sur Bibliothèque et Archives nationales du Québec fut un mystère pour plusieurs semaines comme aucune ville n'était indiqué. Ces magnifiques photos de jeunes femmes habillées pour une soirée mondaine, d’un Bonhomme étrange et d’une mascarade avec l’année 1956 d’inscrite me laissaient perplexe. Dans ma recherche du premier Faux Bonhomme, j’avais déjà appris à être méfiante des dates indiquées dans ces fonds d’archives. Bonhomme Saint-Raymond, daté de 1955, s’étant avéré beaucoup plus tardif. Aussi, j’ai pu confirmer que ces photos étaient de Donnacona avec un autre fonds d’archives avec le même Bonhomme. En l’absence de journaux pouvant confirmer l’année des photos, j’ai dû changer de stratégie et faire appel à la mémoire de gens sur le groupe Facebook Retour dans le temps — Comté de Portneuf. Ceux-ci ont eu la générosité de me faire parvenir des images numérisées de la Portneuf Presse qui confirmait que ce lot datait bel et bien de 1956.
 
 <div class="gallery">
@@ -33,7 +34,6 @@ La série de photos intitulée Jacqueline Tremblay sur Bibliothèque et Archives
 {% include figure.html filename="/ressources/donnacona/06_1956_portneuf_presse_2_fevrier_1956.jpg" figcaption="La campagne de la reine du commerce qui continue. Source : Portneuf Presse  [^5]" %}
 {% include figure.html filename="/ressources/donnacona/03_1956_03q_p322_s3_d04-33_p008.jpg" figcaption="La mascarade. Source : BAnQ [^3]" %}
 </div>
-
 
 Après tous ces efforts, je suis face à ce que je crois être le premier Faux Bonhomme!
 
@@ -45,6 +45,7 @@ Bonhomme Carnaval de la ville de Québec a fait sa première apparition le 9 ja
 </div>
 
 ## Le Bonhomme
+
 Bonhomme Donnacona est… de construction très de base. Son costume semble largement inspiré d’un costume de Pierrot ou de clown avec sa large collerette ainsi que ses pantalons plus serrés à la cheville qui s’évase sur le pied.
 
 {% include figure.html filename="/ressources/donnacona/09_1956_03_1956_03q_p322_s3_d04-33_p002.jpg" figcaption="Source : BAnQ[^3]" %}
@@ -60,9 +61,7 @@ Il a une ceinture à la taille (impossible de confirmer si elle est fléchée). 
 
 En 1965, on voit un autre bonhomme, beaucoup plus élaboré pour le Carnaval des filles d’Isabelle. Il est très similaire au Bonhomme de Québec avec un costume qui est presque pareil. Sa tête est cependant plus petite, ses yeux sont différents et il a des sourcils minces peints. Ce serait le Bonhomme Festival d’hiver du comté de Portneuf. On peut l'apercevoir à quelques autres occasions dont à des tournois de hockey.
 
-
 {% include figure.html filename="/ressources/donnacona/16_bonhommes_compares.jpg" figcaption="Bonhomme Carnaval en 1958 à gauche versus notre nouveau Bonhomme Festival[^9][^10]" %}
-
 
 Dans les dernières années, la FADOQ de Portneuf fait un Carnaval d’hiver où on peut voir un nouveau Faux. Sa tête semble faite de matériel soufflé plutôt que de papier maché. Il ressemble beaucoup au Bonhomme de Québec de 1958 outre sa tuque qui est de l'autre sens.
 
@@ -73,6 +72,7 @@ Dans les dernières années, la FADOQ de Portneuf fait un Carnaval d’hiver où
 </div>
 
 ## La (seule?) cour royale
+
 {% include figure.html filename="/ressources/donnacona/19_1956_portneuf_presse_9_fevrier_1956.png" figcaption="La reine du commerce, Jacqueline Tremblay, la reine du hockey, Hélène 1re et la reine des quilleurs, Paulette 1er. Source : Portneuf Presse[^12]" %}
 Dans cet unique Carnaval à Donnacona de 1956, ce ne sont pas trois duchesses qui se battaient pour le titre de reine, mais bien trois reines : la reine du commerce, Jacqueline Tremblay, la reine du hockey, Hélène 1re et la reine des quilleurs, Paulette 1er. Jacqueline 1er a mis tous les efforts pour remporter le titre de reine. Elle a une cour royale assurée par les princesses Denise Rousseau, Claudette Dussault, Lilian Rousseau, Thérèse Richard, Jocelyne Piché et Raymonde Tremblay. Le but de ce Carnaval était pour «recueillir les argents nécessaires à l’acquisition de jeux divers et l’amélioration des terrains de jeux actuels pour nos enfants.[^6]»
 
@@ -83,6 +83,7 @@ Dans cet unique Carnaval à Donnacona de 1956, ce ne sont pas trois duchesses qu
 </div>
 
 ## 1957—1964 Le Carnaval de Québec à Donnacona
+
 Dès 1957, le Carnaval de Québec divise la région de Québec en sept duchés. Ainsi, le territoire de Portneuf et de Donnacona se voit intégré dans Sainte-Foy-Sillery-Cap-Rouge. On ne trouve alors que des traces du Carnaval de Québec et plus celui de Donnacona.
 
 {% include figure.html filename="/ressources/donnacona/22_source_carnaval_de_quebec.jpg" figcaption="Les duchés en 2016. Source: Carnaval de Quebec" %}
@@ -91,11 +92,11 @@ Dès 1962, on peut lire que le tournoi de ballon-balai du Carnaval de Québec av
 
 {% include figure.html filename="/ressources/donnacona/23_1962_journal_portneufpresse_15_fevr_1962.jpg" figcaption="Source : Portneuf Presse [^15]" %}
 
- Même chose en 1963, plusieurs épreuves ont lieu à Donnacona dont le tournoi de ballon balai, la course de 30 milles à pied (de Québec à Donnacona) et une danse populaire le 12 février. 
- 
- {% include figure.html filename="/ressources/donnacona/23_1964_journal_portneuf_presse_23_janv_1964.jpg" figcaption="Source : Portneuf Presse [^16]" %}
- 
- Le 1er février 1964 a lieu le 2e marathon à relais Québec-Donnaconna. Deux hommes par équipe doivent se rendre le plus rapidement possible au point d’arrivée avec comme seul relais un point à Saint-Augustin. Au moins 14 équipes auraient fait l’épreuve. La même année, on parle encore du tournoi de ballon-balai du Carnaval de Québec qui a lieu à Donnacona avec une assistance de 1064 personnes et 5000 participants. Le match entre les deux favoris, Ottawa et Dolbeau, s’est déroulé à 2 h 30 du matin avec 700 personnes qui y assista. Bonhomme Carnaval de la ville de Québec ouvrit la deuxième journée du tournoi avec la Duchesse de Montcalm. Le 23 janvier de cette même année eut lieu une course de ski doo ainsi qu’une grande danse qui eut lieu a l’Hôtel de ville de Donnacona avec la reine du Carnaval, les duchesses et le Bonhomme. En 1974, on trouve encore des mentions du tournoi de balai du Carnaval de Québec qui avait lieu à Donnacona.
+Même chose en 1963, plusieurs épreuves ont lieu à Donnacona dont le tournoi de ballon balai, la course de 30 milles à pied (de Québec à Donnacona) et une danse populaire le 12 février.
+
+{% include figure.html filename="/ressources/donnacona/23_1964_journal_portneuf_presse_23_janv_1964.jpg" figcaption="Source : Portneuf Presse [^16]" %}
+
+Le 1er février 1964 a lieu le 2e marathon à relais Québec-Donnaconna. Deux hommes par équipe doivent se rendre le plus rapidement possible au point d’arrivée avec comme seul relais un point à Saint-Augustin. Au moins 14 équipes auraient fait l’épreuve. La même année, on parle encore du tournoi de ballon-balai du Carnaval de Québec qui a lieu à Donnacona avec une assistance de 1064 personnes et 5000 participants. Le match entre les deux favoris, Ottawa et Dolbeau, s’est déroulé à 2 h 30 du matin avec 700 personnes qui y assista. Bonhomme Carnaval de la ville de Québec ouvrit la deuxième journée du tournoi avec la Duchesse de Montcalm. Le 23 janvier de cette même année eut lieu une course de ski doo ainsi qu’une grande danse qui eut lieu a l’Hôtel de ville de Donnacona avec la reine du Carnaval, les duchesses et le Bonhomme. En 1974, on trouve encore des mentions du tournoi de balai du Carnaval de Québec qui avait lieu à Donnacona.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/donnacona/24_1964_donnacona_laction_quotidien_catholique_16_janvier_1964_page_12.jpg" figcaption="Le marathon en 1964. Source : L'Action quotidien catholique [^17]" %}
@@ -104,6 +105,7 @@ Dès 1962, on peut lire que le tournoi de ballon-balai du Carnaval de Québec av
 </div>
 
 ## 1964 Le retour des carnavals locaux
+
 {% include figure.html filename="/ressources/donnacona/27_portneuf-presse_16_janvier_1964.jpg" figcaption="Source : Portneuf Presse[^20]" %}
 
 Le premier Carnaval des étudiants de Donnacona a eu lieu sous l’initiative de l’Atelier des Jeunes de Donnacona en 1964. Il y eut un tournoi de hockey, un gala avec des artistes de renom, une course de tacots, une course de ski doo, une grande mascarade sur la patinoire. On couronna aussi la Reine Lena 1er lors d’une danse.
@@ -118,7 +120,7 @@ Dès 1966, on parle plutôt du Carnaval régional du comté de Portneuf. Celui-c
 
 {% include figure.html filename="/ressources/donnacona/29_1966.jpg" figcaption="Les duchesses de 1966. Source: Nicole Fiset, duchesse de 1966" %}
 
-La deuxième et dernière édition du Festival d’hiver du comté de Portneuf a eu lieu en 1967. Danielle Langlais (Portneuf), Nicole Fiset (Les Écureuils), Jacqueline Robitaille (Donnacona), Diane Richard (Cap-Santé) et Thérèse Delisle (Deschambault). Les duchesses avaient des intendants qui les accompagnaient au bal de coton à l’Auberge de La Chevrotière. Celle-ci fut détruite par un incendie le 18 janvier 1988. 
+La deuxième et dernière édition du Festival d’hiver du comté de Portneuf a eu lieu en 1967. Danielle Langlais (Portneuf), Nicole Fiset (Les Écureuils), Jacqueline Robitaille (Donnacona), Diane Richard (Cap-Santé) et Thérèse Delisle (Deschambault). Les duchesses avaient des intendants qui les accompagnaient au bal de coton à l’Auberge de La Chevrotière. Celle-ci fut détruite par un incendie le 18 janvier 1988.
 
 {% include figure.html filename="/ressources/donnacona/33_auberge_de_la_chevrotiere.jpg" figcaption="L'auberge de la Chevrotière. Source : Facebook" %}
 
@@ -141,6 +143,7 @@ De nos jours, le Carnaval de Québec ne tient plus d’épreuves à Donnacona. O
 </div>
 
 ## Sources
+
 [^1]: Annuaire statistique /, 1951, Collections de BAnQ.
 [^2]: Centre d'archives régional de Portneuf. PB03 - Collection Clothilde Genest  - Donnacona - sans date - Carnaval famille Evearts Pierre Jacques Jacques Guy Marc E 09  006
 [^3]: Carnaval : Jacqueline Tremblay, 1956, Archives nationales à Québec, Fonds Paul-Émile Duplain, (03Q,P322,S3,D4-33), Photographe non identifié.

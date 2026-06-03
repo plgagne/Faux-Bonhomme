@@ -24,6 +24,7 @@ Jadis, beaucoup des anciennes villes, des villages, des paroisses, des écoles e
 Mais les carnavals et les faux bonhommes furent très populaires dans les années soixante et soixante-dix. Pour dix années, la ville de Pointe-Gatineau a tenu un Carnaval dynamique et a eu un des bonhommes les plus mémorables. Son visage hante encore les enfants qui l’ont côtoyé durant ces années.
 
 ## Le secteur de Pointe-Gatineau
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_2_gatineau_point_carte_postale.jpg" figcaption="Pointe-Gatineau en 190?. Source: BAnQ[^2]" class="float right" %}
 
 Pointe-Gatineau a connu beaucoup de changements dans les dernières décennies et il m’a été difficile (sans une recherche plus approfondie) de trouver certains lieux mentionnés dans les sources. Ce secteur est situé à la jonction de la rivière Gatineau et de la rivière des Outaouais et a subi de nombreuses inondations. La plus récente en 2019. Ainsi, les emplacements mentionnés dans les articles ont beaucoup changé, surtout le secteur de la paroisse Saint-Jean-de-Brébeuf, qui est presque méconnaissable.
@@ -34,16 +35,19 @@ Pointe-Gatineau a connu beaucoup de changements dans les dernières décennies e
 </div>
 
 ## Avant 1966
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_5_carte_des_secteurs.png" class="float left" figcaption="Emplacements approximatifs des trois églises des paroisses concernées. En jaune, Saint-Jean-de-Brébeuf. En orange, Saint-Rosaire. En rouge, Saint-François. Source de la carte: Société historique de la vallée de la Gatineau[^5]" %}
 Avant 1966, j’ai pu trouver trois carnavals dans trois paroisses de la ville de Pointe-Gatineau : la paroisse Saint-Jean-de-Brébeuf, la paroisse Saint-François et la paroisse Saint-Rosaire.
 
 Un seul d’entre eux a une trace d’un faux bonhomme dans ces carnavals : Saint-Rosaire, mais on ne trouve pas de photo ou description. Je crois qu’il importe quand même de donner le contexte de ces trois carnavals pour en faire une histoire plus complète. Petit bémol, certains articles de journaux de l’époque ne mentionnent pas la paroisse concernée et disent tout simplement, carnaval de Pointe-Gatineau. Il est donc difficile de savoir à quel carnaval l’attribuer.
 
 ## Carnaval de la paroisse Saint-François
+
 {% include figure.html class="float right" filename="/ressources/pointe-gatineau/image_6_saint-francois_le_droit_16_fevrier_1946.png" figcaption="Source: Le Droit[^6]" %}
 J’ai pu trouver une seule source du Carnaval de cette paroisse. Celle-ci date de 1946, ce qui en fait la plus vieille trace que j’ai trouvée pour tout Pointe-Gatineau. On parle ici d’un grand Carnaval, d’une finale de hockey, des jeunes costumés pour une soirée et de magnifiques prix.
 
 ## Carnaval de la paroisse Saint-Jean-de-Brébeuf
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_7_brebeuf.jpg" figcaption="L’ancienne église de Saint-Jean-de-Brébeuf dans Pointe-Gatineau au 1367 rue Saint-Louis. Source: Les églises du Québec[^7]" class="float left" %}
 
 En 1964, l’Abbé Jean-Paul Cousineau chapeaute le projet de construction d’un centre communautaire avec chapelle, bureaux, salles et résidence à partir d’un
@@ -62,6 +66,7 @@ L’autre Carnaval eut lieu au printemps en mars 1965. Il y eut des courses de c
 <!-- fin-carrousel -->
 
 ## Carnaval de la paroisse Saint-Rosaire
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_11_notre_dame_du_rosaire.jpg" figcaption="Église Notre-Dame-du-Très-Saint-Rosaire au 5, rue Saint-Arthur. Elle est toujours ouverte en 2026. Source: Églises du Québec[^11]" class="float left" %}
 
 J’ai seulement pu trouver des traces du Carnaval de la paroisse Saint-Rosaire après 1964. Ainsi, j’ignore s’il y a eu des éditions précédentes comme il n’y a aucune mention de carnavals avant ces années. Il y a eu deux éditions avant la fusion des trois carnavals, soit 1964 et 1965.
@@ -96,7 +101,8 @@ En novembre de cette même année, le président de l’Association des loisirs 
 {% include figure.html filename="/ressources/pointe-gatineau/image_17_le_droit_24_novembre_1966.png" figcaption="Le Droit[^17]" %}
 <!-- fin-carrousel -->
 
-# Section 5 le Bonhomme
+## Section 5 le Bonhomme
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_18_1974_bonhomme_pointe-gatineau.jpg" figcaption="Bonhomme Pointe-Gatineau dans toute sa splendeur dans cette photo couleur. Source: Ville de Gatineau[^18]" %}
 
 {% include figure.html class="float left" filename="/ressources/pointe-gatineau/image_19_le_droit_11_fevrier_1966.png" figcaption="Source: Le Droit, 11 février 1966[^19]" %}
@@ -149,6 +155,7 @@ Sa dernière apparition officielle pour le Carnaval a lieu lors de la dernière 
 </div>
 
 ## La programmation des Carnavals
+
 ### 1re édition : 12 au 20 février 1966
 
 {% include figure.html class="float left" filename="/ressources/pointe-gatineau/image_34_le_droit_11_fevrier_1966.png" figcaption="[^34]" %}
@@ -161,6 +168,7 @@ Il y a aussi des promenades en traîneau, un grand souper de fèves au lard, une
 {% include figure.html filename="/ressources/pointe-gatineau/image_35_le_droit_21_fevrier_1966.pdf" figcaption="Le populaire artiste Jean Raffa remit le prix du concours de tricotage à Gilberte Laflamme. Source: Le Droit[^35]" %}
 
 ### 2e édition : 14 au 22 janvier 1967
+
 <div class="gallery">
 {% include figure.html filename="/ressources/pointe-gatineau/image_37_la_revue_de_gatineau_19_janvier_1967.png" figcaption="Source: la revue de Gatineau[^37]" %}
 {% include figure.html filename="/ressources/pointe-gatineau/image_36_le_droit_14_janvier_1967.pdf" figcaption="Source: le Droit[^36]" %}
@@ -179,6 +187,7 @@ On assiste aussi à une soirée artistique genre amateur, une mascarade, un gran
 Le 21 février, on a le couronnement de la reine suivi d’une danse en costumes d’époque. Pour la dernière journée, il y eut une messe à laquelle devait assister le gouverneur général du Canada, Georges Vanier. Durant celle-ci on présenta le plus vieux couple de la ville. On fit tirer un grand prix, un téléviseur couleur.
 
 ### 3e édition : 3 au 10 février 1968
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_38_la_revue_de_gatineau_31_janvier_1968.jpg" figcaption="Source : La revue de Gatineau[^38]" %}
 
 Le Carnaval début en force le samedi 3 février 1968 avec l’ouverture officielle et une promenade avec Bonhomme Carnaval. On lui remit aussi les clefs de la ville. On couronna la reine dès la première journée et il y eut une grande parade.
@@ -187,11 +196,13 @@ Il y eut des parties de hockey entre les trois paroisses, des courses à obstacl
 Le carnaval fini avec un bal costumé masqué avec orchestre. Cette année-là, ils firent le tirage d’un ski-doo.
 
 ### 4e édition : Du 1 au 9 février 1969
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_39_le_droit_10_fevrier_1969.pdf" figcaption="Source: Le Droit[^39]" %}
 
 On trouve moins d’informations sur la 4e édition du Carnaval. On sait qu’il y a eu un tournoi de ballon sur glace, un concours de fers à cheval, un jeu de poche, un tricothon, des promenades en motoneiges pour les enfants, un tournoi de quilles, une marche forcée de dix milles et un souper de fèves au lard. Le tout fini avec un grand Bal masqué.
 
 ### 5e édition : 14 au 22 février 1970
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_40_la_revue_de_gatineau_18_fevrier_1970.jpg" figcaption="Source: La revue de Gatineau[^40]" %}
 
 Le 5e Carnaval ouvra sur les terrains du magasin Steinberg avec arrivée du Bonhomme et la remise des clefs de la ville par la Reine du Carnaval.
@@ -205,6 +216,7 @@ Les événements festifs et soupers étaient aussi nombreux : une soirée du bo
 La dernière journée se passait majoritairement avec la Légion canadienne avec une parade, un dîner, un souper pour ensuite finir avec une danse. À 11 heures du soir, le Carnaval se termine avec une réception à l’Hôtel de Ville.
 
 ### 6e édition : 6 au 14 février 1971
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_41_la_revue_de_gatineau_10_fevrier_1971.jpg" figcaption="Source: La revue de Gatineau[^41]" %}
 
 Le Carnaval ouvre avec une soirée de couronnement de la reine au restaurant l’Étoile du Nord. On trouve encore beaucoup d’épreuves sportives dans la programmation : un tournoi de ballon-balai, une parade aux flambeaux en autoneige, un tournoi de crible, un tournoi de 500, un tournoi de quilles, des courses de chien, une joute de balle-molle en raquette, un tournoi de poche et des courses en autoneige.
@@ -214,6 +226,7 @@ La parade de mode de cette année est organisée par « La Boutique pour vous 
 On trouve encore le traditionnel souper de fèves au lard, une soirée du bon vieux temps, un tricothon, une dégustation de vins et fromages, la messe de la reine et un déjeuner de crêpes. Le tout se termine le dimanche avec une réception à l’Hôtel de Ville.
 
 ### 7e édition : 5 au 13 février 1972
+
 Le Carnaval ouvrit avec le départ de la parade sur les terrains du magasin Steinberg. Le soir avait lieu le couronnement de la reine à L’Étoile du Nord.
 
 La programmation de ce Carnaval détonne avec celle des deux années précédentes. On voit plus d’audace avec une démonstration de plongée sous-marine sur la rivière des Outaouais par le club des plongeurs de Hull. Il y a eu une journée bavaroise avec un orchestre, un buffet froid, un spectacle bavarois de Teutonia Society et une danse.
@@ -227,6 +240,7 @@ Le tout se termina le dimanche avec une soirée dansante avec discothèque et ma
 {% include figure.html filename="/ressources/pointe-gatineau/image_42_la_revue_de_gatineau_2_fevrier_1972.jpg" figcaption="Source: La revue de Gatineau[^42]" %}
 
 ### 8e édition : 9 au 18 février 1973
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_43_la_revue_de_gatineau_7_fevrier_1973.jpg" figcaption="Source: La revue de Gatineau[^43]" %}
 
 Le Carnaval de 1973 commença le vendredi 9 février avec une soirée d’orchestre bavaroise. La reine fut couronnée le lendemain à l’étoile du Nord. Bonhomme fit une visite des marchands avec son « cavalier servant », Guy Séguin, à bord d’une décapotable.
@@ -276,9 +290,11 @@ Une nouveauté : un concours d’épluchage de patates frites a eu lieu le seco
 </div>
 
 ## La cour royale
+
 La cour de Bonhomme est composée de duchesses attitrées soit à des secteurs de la ville, des entreprises ou des établissements, selon les éditions. Certaines ont des commanditaires, des parrains ou même des duchés. Les articles de journaux donnent des fois des informations très détaillées sur les duchesses, comme leurs intérêts et ambitions, mais aussi le nom de leurs parents, leur profession, leur employeur et même leur adresse dans certains cas.
 
 ### 1966 : La première reine
+
 En 1966, pour sa première édition, trois duchesses sont en lice. Symbole de la fusion de ces trois carnavals, on trouve une candidate pour les paroisses Saint-Rosaire et Saint-François. La troisième duchesse l’est pour le parc Lafrenière (qui n’existe plus, mais la rue à ce nom, oui). Il est donc fort possible que ce soit dans le même secteur que l’ancienne paroisse Saint-Jean-de-Brébeuf.
 
 <div class="gallery">
@@ -302,11 +318,13 @@ En 1967, cinq candidates sont en lice pour devenir la reine. Le bal des duchesse
 {% include figure.html filename="/ressources/pointe-gatineau/image_54_la_revue_de_gatineau_19_janvier_1967.png" figcaption="Source : La revue de Gatineau[^54]" %}
 
 ### 1968
+
 Les duchesses de cette année-là étaient Patricia Boudreault, Huguette Lahaie et Lucie Legault. Lucie Legault, représentante de l’Association de la Jeunesse de Saint-Rosaire, est élue reine du Carnaval de 1968.
 
 {% include figure.html filename="/ressources/pointe-gatineau/image_55_le_droit_5_fevrier_1968.png" figcaption="Source: Le Droit[^55]" %}
 
 ### 1969
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_56_la_revue_de_gatineau_22_janvier_1969.png" figcaption="Source: le Droit[^56]" %}
 
 En 1969, une nouvelle méthode pour choisir une reine est essayée avec un système de points accordés pour la personnalité, le maintien et les connaissances. Le jury est composé de personnalités du monde artistique provenant de l’extérieur de Pointe-Gatineau. Au lieu de nommer la reine dès la première journée du Carnaval, celle-ci l’aura été le 1er février, soit quelques jours après le début du 25 janvier. Il y aurait eu six duchesses lors de cette édition, Huguette Lahaie, Constance Desjardins, Lucie Trudel, Michèle Ethier, Christine Paradis et Nora Touloff. Elles représentent des quartiers numérotés de un à six. Huguette Lahaie est élue reine.
@@ -317,18 +335,21 @@ En 1969, une nouvelle méthode pour choisir une reine est essayée avec un syst�
 </div>
 
 ### 1970
+
 En 1970, le jury pour choisir la reine était composé de M. Lemieux, journaliste à l’Ottawa journal, M. Patry, gérant de la mercerie François Martin, et Mlle Fée des Glaces 1970, Reina Cousineau. La fête des glaces était une autre fête d’hiver qui avait lieu en janvier dans Gatineau.
 
 {% include figure.html filename="/ressources/pointe-gatineau/image_59_la_revue_de_gatineau_18_fevrier_1970.png" figcaption="Source: La revue de Gatineau[^59]" %}
 
 Louise Charbonneau, 17 ans, est élue reine. Elle était étudiante en première année à la faculté des arts de l’Université d’Ottawa. Elle fut choisie après avoir subi quatre séries de questions, « toutes ou à peu près toutes des moins difficiles ». Les deux autres duchesses étaient Ginette Stressez et Doris Toutloff (parenté avec la duchesse Nora Toutloff de l’année précédente ?).
 
-## 1971
+### 1971
+
 En 1971, on trouve trois duchesses, Gisèle Malette (du Duché Marcel Saint-Jean assurances), Nicole Ladouceur (du Duché Pharmacie Audette) et Madeleine Fournier (du Duché Bonanza Construction). Madelaine Fournier devint reine.
 
 {% include figure.html filename="/ressources/pointe-gatineau/image_60_la_revue_de_gatineau_10_fevrier_1971.png" figcaption="Source: La revue de Gatineau[^60]" %}
 
 ### 1972
+
 1972, trois candidates en lice : Hélène Lamoureux, Diane Plouffe et Carole Séguin. Diane Plouffe remporta le titre de reine.
 
 <div class="gallery">
@@ -339,6 +360,7 @@ En 1971, on trouve trois duchesses, Gisèle Malette (du Duché Marcel Saint-Jean
 </div>
 
 ### 1973
+
 En 1973, on a des biographies très détaillées des trois duchesses : Lyne Allen (commanditaire : les placements Gatco Ltee), Manon Domingue (commanditaire : restaurant l’Étoile du Nord) et Rachel Plouffe (commanditaire : les pharmacies Audette). La reine de 1973 choisis fut Rachel Plouffe, étudiante au cégep de Hull et commanditée par les Pharmacies Audette).
 
 <div class="gallery">
@@ -348,6 +370,7 @@ En 1973, on a des biographies très détaillées des trois duchesses : Lyne All
 </div>
 
 ### 1974
+
 {% include figure.html filename="/ressources/pointe-gatineau/image_68_la_revue_de_gatineau_6_fevrier_1974.png" figcaption="Source: La revue de Gatineau[^68]" %}
 En 1974, on trouve cinq duchesses, Danielle Peterson (Le Baron), Diane Caron (Le Côteau), Diane Charette (Lafrenière), Ginette Lamoureux (Saint-François) et Michèle Desloges (Saint-Rosaire).
 
@@ -359,6 +382,7 @@ Michèle Desloges a été choisie comme reine en 1974 au restaurant de l’Étoi
 </div>
 
 ### 1975 : le dernier Carnaval
+
 Pour la dernière édition, quatre jeunes filles du secteur étaient en lice : Francine Béland, Danielle Potvin, Johanne Séguin et Diane Charette. Francine Béland fut choisie comme dernière reine du Carnaval de Pointe-Gatineau.
 
 <div class="gallery">
@@ -427,6 +451,7 @@ Puis, en 2022, il réapparaît sur la page Facebook Faux Bonhomme, mais sans men
 {% include figure.html filename="/ressources/pointe-gatineau/image_78_tete_de_faux_2022.jpg" figcaption="Source: Facebook[^78]" %}
 
 ## La renaissance du Carnaval de Pointe-Gatineau
+
 Depuis 2019, l’Association citoyenne de Pointe-Gatineau fait revivre le Carnaval. Sans Bonhomme, le Carnaval est une succession d’activités hivernales familiales. Il y a même des tours de carrioles.
 
 <div class="gallery">
@@ -435,6 +460,7 @@ Depuis 2019, l’Association citoyenne de Pointe-Gatineau fait revivre le Carnav
 </div>
 
 ## Sources
+
 [Ville de Gatineau. Ville de Pointe-Gatineau (1876-1974) — Historique.](https://www.gatineau.ca/docs/guichet_municipal/archives/docs/pg_hist.htm)
 
 ### Sources des images

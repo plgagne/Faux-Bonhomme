@@ -4,6 +4,8 @@ slug: "index"
 layout: "main"
 weight: 1
 ---
+# Articles
+
 {% if jekyll.environment == 'local_serve' %}
 <section class="list_publication">
   <h3>Brouillons</h3>

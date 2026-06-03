@@ -8,6 +8,7 @@ publication: 2026-05-15
 published: true
 ---
 # Bonhomme Hanover Heights
+
 - **École :** Hanover Heights Community School
 - **Commission/conseil scolaire :** Bluewater District School Board
 - **Nombre d’étudiants dans l’école :** 400 élèves
@@ -15,7 +16,8 @@ published: true
 - **Province :** Ontario
 - **Statut :** Actif
 - **Dates :** 2023 à 2026
-- **Nombre d’éditions :**  4
+- **Nombre d’éditions :** 4
+
 {% include figure.html filename="/ressources/hanoverheights/01_carte.png" figcaption="Hanover est en Ontario dans le comté de Grey. On y trouve moins de 8000 habitants. La ville de Hanover en Ontario a une proportion minime de francophones, soit seulement 0,6 %" class="" %}
 L’école Hanover Heights est une école avec les niveaux de la maternelle à la sixième année. Sans être une école d’immersion, les jeunes de la quatrième à la sixième année se réunissent chaque vendredi entre janvier et mars pour le «French club». C’est une autre école de la ville qui offre le programme d’immersion, soit la Danview public school, qui fête aussi son propre Carnaval.
 
@@ -38,6 +40,7 @@ L’imagerie du Carnaval de Québec est présente un peu partout. On voit des ph
 </div>
 
 ## Le Bonhomme
+
 On trouve la mention d’un Bonhomme dès 2023. L’année suivante, on peut voir des photos du Bonhomme de l’école d’immersion française voisine, Danview. Il sera abordé dans le prochain article.
 
 En 2025, les jeunes de la 4e année ont confectionné eux-mêmes la tête d’un nouveau Bonhomme qu’ils nomment Bonhomie. Ce «mini Bonhomme» est fait pour être animé par un jeune de l’école.
@@ -53,7 +56,9 @@ Il porte deux costumes différents. Le premier est un ensemble de judo avec une 
 Le second est un costume typique en tissus blanc en fausse fourrure. Il a trois pompons noirs sur le torse. Il a une ceinture tricotée et non pas fléchée avec une base rouge et des lignes d’accent blanches, jaunes et bleu.
 
 {% include figure.html filename="/ressources/hanoverheights/20_2026_suit.jpg" %}
+
 ## Conclusion
+
 Le Carnaval de cette école m’a impressionnée par tout l’effort mis par le personnel scolaire, mais aussi les jeunes impliqués. Le Carnaval est un prétexte incroyable pour faire des exercices et du bricolage sur plusieurs semaines et en apprendre plus sur la francophonie. Les jeux créés sont ingénieux et ont chacun leur touche personnelle.
 
 ## Sources des photos

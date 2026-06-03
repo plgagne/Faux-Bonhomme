@@ -51,22 +51,24 @@ En janvier 1964, Bonhomme est à la une du journal Le Richelieu pour parler du C
 
 {% include figure.html filename="/ressources/contrecoeur/7_1964_contrecoeur_le_richelieu_13_fevrier_1964_page_26.jpg" figcaption="Source: le Richelieu[^6]" %}
 
-
 Mais ce n’est pas notre Bonhomme de 1960 qui apparaît dans le journal quelques semaines plus tard, mais un nouveau. Celui-ci a un visage tout à fait différent. Il ressemble plus à un homme qu’à un joyeux bonhomme de neige. La seule photo trouvée lui donne un couvre-chef particulier très gros et pâle. Il a toujours une ceinture fléchée et aucun pompon. Il semble aussi avoir des bottes foncées très hautes. C’est la dernière photo que j’ai pu trouver d’un Bonhomme à Contrecœur.
 
 {% include figure.html filename="/ressources/contrecoeur/6_1964_contrecoeur_le_richelieu_9_janvier_1964_page_20.jpg" figcaption="Source: le Richelieu[^5]" %}
 
 ## Le Carnaval
+
 Dans les quelques sources trouvées, on peut voir la mention récurrente de duchesses et de reines. Le principe est simple à Contrecœur, la duchesse qui vend le plus de billets est celle qui devient reine du Carnaval. Une année, on mentionne des commanditaires, mais pas les autres. En 1968, les duchesses ont des mentions de duchés avec des pierres et métaux précieux. Plusieurs prix sont aussi tirés avec la vente de billets des duchesses. En 1963, le grand prix est un montant de 550 $ et une machine enregistreuse à quatre pistes de marque Electrohome.
 
 On trouve aussi une programmation typique pour le Carnaval de Contrecœur : des activités sportives, des randonnées en carrioles, des soupers aux fèves, des bals avec des orchestres et artistes. Mais ce qui marque à Contrecœur, c’est la présence de vedettes. Et pas juste une. Une programmation remplie sur plusieurs soirs de têtes d’affiche.
 
 ## 1960
+
 Bien que le Carnaval ait débuté en 1959, ce n’est que l’année suivante que j’ai pu trouver des traces dans un journal. Trois duchesses sont en lice, Nicole Vanselmont (supportée par la Banque Canadienne Nationale), Monique Clément (supportée par le magasin V. Gosselin et Fils) et Agnès Giard (supportée par la maison Astor Furniture).
 
 La reine fut décidée par celle qui vend le plus de billets. La vente de ceux-ci servait à ramasser des fonds pour les Loisirs de la ville pour « amuser et divertir la jeunesse ». Aucun détail sur la programmation ou les activités.
 
 ## 1961
+
 Le Carnaval dura dix jours en 1961 et on y parle de plusieurs activités : hockey, artistes de renom, ballon-balai et course. On trouve encore trois duchesses : Lise Giard (parenté avec Agnès Giard de l’année précédente ?), Céline Gendon et Elienne (ou Elyane, et même Eliane, selon les sources) Chagnon.
 
 Pour le Carnaval, il y a une randonnée en carrioles, une danse avec orchestre et un souper canadien avec danse, orchestre et artistes invités. Au cours de cette même soirée, on élira la reine.
@@ -79,6 +81,7 @@ Pour le Carnaval, il y a une randonnée en carrioles, une danse avec orchestre e
 C’est Elyane Chagnon qui devint reine, couronnée par le député de Verchères, Guy Lechasseur. Elle remporta la 1re place avec 972 points, soit 25 de plus que Céline Gendron. On n’explique pas ce que veulent dire ces points ou si c’est plutôt le nombre de billets vendus. Après sa proclamation, la nouvelle reine fut mise en vedette dans un luxueux défilé royal. Le Carnaval fini au Mardi-gras avec une grande mascarade.
 
 ## 1963
+
 Pas de traces pour 1962. L’édition 1963 a eu lieu entre le 17 et le 26 février. Lors de cette dernière soirée, « tous regrettaient de départ subit du sympathique Bonhomme ».
 
 {% include figure.html filename="/ressources/contrecoeur/10_1963_contrecoeur_le_richelieu_7_mars_1963_page_34.pdf" figcaption="Source: le Richelieu[^8]" %}
@@ -86,6 +89,7 @@ Pas de traces pour 1962. L’édition 1963 a eu lieu entre le 17 et le 26 fév
 Trois duchesses sont en lice, Vivianne Gatineau, Denise Moses et Danielle Boily. Plus de deux mille billets furent vendus cette année-là. Vivianne Gatineau devint reine.
 
 ## 1964
+
 Le Carnaval de 1964 fut préalablement annoncé du 26 janvier au 11 février. Puis, deux semaines plus tard, on parle du 8 (ou même 9) au 23 février.
 
 Encore une fois, il y a une solide liste d’invités avec des artistes réputés de music-hall et des soirées de théâtre.
@@ -103,6 +107,7 @@ La première journée du Carnaval s’ouvrit avec un voyage organisé à Québec
 On trouve aussi une mascarade, du ballon-balai, une grande « barn dance », un souper aux « beans » suivi du bal des duchesses. Le samedi 22 février, on élit et couronne « Miss Caraval 64 ».
 
 ## 1966
+
 Aucun détail pour 1965. Mais pour 1966, la 8e édition du Carnaval dura dix jours, soit du 12 au 22 février. Il y avait deux duchesses, Colette Desrosiers et Micheline Lacroix.
 
 La programmation était encore une fois très complète avec des activités en simultané : du hockey, du ballon-balai, une projection de film et un bal des reines de l’année précédente avec *une artiste invitée que tout le monde connaît, nul autre que Jenny Rock, artiste de la télévision et de la Radio*. Le dimanche eut lieu une parade dans les rues avec Bonhomme. Le soir même eut lieu le bal des duchesses « avec l’orchestre de Geo Ouellette et son orgue et un invité de la comédie “I'Oncle Thimothée” l’ex-Pére Zédéon ». En même temps, dans un autre endroit, les jeunes avaient « une soirée yé-yé avec *un orchestre dans le vent « Les Mercenaires » et des artistes invités, dont Richard Drouin, jeune chanteur dans le vent, et un groupe du disque et de la radio, Monique Jetté et ses copains ainsi que deux jolies demoiselles GO GO.*
@@ -117,6 +122,7 @@ Une nouvelle activité pour cette édition, une dégustation de vins et fromages
 Le Carnaval se termine avec une mascarade du Mardi gras sous la musique du « grand orchestre de Frank et la fameuse vedette de la télévision, Ginette Sage. »
 
 ## 1968
+
 Encore une fois, pas de sources trouvées pour 1967. En 1968, le Carnaval eut lieu du 17 au 27 février.
 
 {% include figure.html filename="/ressources/contrecoeur/15_1968_contrecoeur_le_nouvelliste_18_mars_1968_page_5.pdf" figcaption="Source: Le nouvelliste[^13]" %}
@@ -126,6 +132,7 @@ On trouve cinq duchesses, Pauline Lajeunesse, duchesse du diamant ; Nicole Ber
 Il y a aussi un Bal avec un artiste invité, Michel Coma. En plus ont lieu un souper aux fèves, une promenade de ski-doo, le bal des duchesses, des eux de dames, du billard, du tennis sur table, du judo, une « barn dance » et une soirée jeunesse. La reine Nicole Bertrand fut couronnée le dimanche lors d’un bal. Puis, le lundi soir, a eu lieu un gala artistique local avec 15 vedettes. Et finalement, pour la dernière soirée, ce fut une grande mascarade du Mardi gras.
 
 ## 1972
+
 Aucune source ne fut trouvée pour 1969, 1970 et 1971. En 1972, le Carnaval dura trois semaines, soit du 19 février au 4 mars. Pour la dernière soirée, la reine fut couronnée entre trois duchesses : Linda Boutin, Suzie Handfield et Monique Lacombe.
 
 {% include figure.html filename="/ressources/contrecoeur/16_1972_contrecoeur_le_nouvelliste_7_fevrier_1972_page_6.pdf" figcaption="Source: Le nouvelliste[^14]" %}
@@ -133,17 +140,21 @@ Aucune source ne fut trouvée pour 1969, 1970 et 1971. En 1972, le Carnaval dura
 En plus de nombreuses activités sportives, on trouve une soirée bavaroise, un grand « surprise party » organisé dans les rues de la ville en après-midi et le bal de la reine de l’année précédente, la majesté Gisèle.
 
 ## 1988
+
 Entre 1973 et 1988, je n’ai rien trouvé sur le Carnaval. En 1988, c’est aussi la dernière mention du Carnaval, le tout sans grand détail.
 
 {% include figure.html filename="/ressources/contrecoeur/17_1988_contrecoeur_la_presse_19_janvier_1988_page_6.pdf" figcaption="Source: La Presse[^15]" %}
 
 ## Aujourd’hui
+
 Depuis au moins 2018, la ville de Contrecœur a une journée de célébrations hivernale appelée les Plaisirs d’Hiver. On y trouve des activités similaires à celle d’un Carnaval : Tours de calèche, glissades, patinoires. Aucune mascotte, sauf la visite d’une de la Pat Patrouille de temps à autre.
 
 ## Conclusion
+
 Il est certain qu’il me manque des informations sur le Carnaval de Contrecœur, mais c’est ce que j’ai pu trouver dans les sources disponibles en ligne. Cependant, avec le peu que j’ai pu trouver, j’ai pu voir un dynamisme incroyable pour ce Carnaval d’une petite ville. Si jamais vous détenez plus d’informations, communiquez avec moi. Je suis convaincue que les gens en parlaient beaucoup dans les villages et villes environnantes.
 
 ## Sources
+
 [^1]: Google Maps
 [^2]: Société historique Pierre-de-Saurel, SHPS, P326, S5, SS9, SSS1, D3
 [^3]: Société historique Pierre-de-Saurel SHPS, P326, S5, SS9, SSS2. 1960]

@@ -38,4 +38,5 @@ Bonhomme Saint Stanislaus est fait entièrement de tissu. Sa tête n’est pas f
 {% include figure.html filename="/ressources/st-stanislaus/bonhomme_2023.jpg" figcaption="" %}
 
 ## Source des photos
+
 Facebook

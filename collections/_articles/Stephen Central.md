@@ -26,6 +26,7 @@ Le Carnaval de l’école a habituellement lieu pour une journée en février. L
 {% include figure.html filename="/ressources/stephencentral/2021.jpg" figcaption="La programmation en 2021" class="" %}
 
 ## Le Bonhomme
+
 J'ai pu trouver des photos de deux (ou trois?) versions du Bonhomme de l'école Stephen central. Un en 2014, un en 2022 et un en 2026.
 
 Le premier Bonhomme est fait entièrement de tissu, même sa tête. Ses yeux et sa bouche sont cousus directement ce qui laisse croire que la personne regarde par les deux trous de yeux. Sa tuque a un pompon multicolore. On peut entrevoir une ceinture fléchée. Le Bonhomme a l'air rembourré, autant la tête que le corps.
@@ -42,7 +43,6 @@ Le second ressemble à beaucoup d'autres faux bonhommes qu'on peut voir en Ontar
 {% include figure.html filename="/ressources/stephencentral/pelmorex.jpg" figcaption="Pelmorex" class="" %}
 </div>
 
-
 Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costume est en tissu avec 6 pompons. Il est légèrement rembourré. Il a un seul sourcil et une seule oreille.
 
 <div class="gallery">
@@ -52,11 +52,10 @@ Le second Bonhomme de Stephen Central a une tête en matériel solide. Son costu
 {% include figure.html filename="/ressources/stephencentral/output4.jpg" %}
 </div>
 
-
-
 Le troisième Bonhomme trouvé en 2026 ressemble au premier de 2014. Il est possible que ce soit le même costume, mais vieilli et sans aucun rembourrage. Le costume et surtout la tête ont l'air dégonflé et les traits du visage affaissé. Sa ceinture est en laine tricotée et est agencée à son pompon de tuque.
 
 {% include figure.html filename="/ressources/stephencentral/01_bonhomme_2026.jpg" figcaption="" class="" %}
 
 ## Sources des photos
+
 [Médias sociaux de Stephen Central School](https://www.facebook.com/StephenCentralSchool)
