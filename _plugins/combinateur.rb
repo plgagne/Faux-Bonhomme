@@ -2,6 +2,7 @@ require 'fileutils'
 require 'jekyll'
 require 'digest'
 require 'yaml'
+require 'mdl'
 
 module Jekyll
   class MediaProcessorHook
@@ -168,19 +169,27 @@ class MediaProcessor
   end
 
   def validate_markdown!
-    puts "\n--- STEP 0: VALIDATING MARKDOWN (Target: #{@docs_dir}) ---"
-    result = system("mdl", @docs_dir)
-    unless result
-      log("error", "Markdown validation failed. Fix errors above before building.")
-      exit 1
+    puts "\n--- STEP 0: VALIDATING MARKDOWN (Target: #{@site_source}) ---"
+    style = File.join(@site_source, "_plugins", ".mdl-style.rb")
+
+    files = `git -C #{@site_source} ls-files --cached --others --exclude-standard`.split("\n")
+              .select { |f| f.end_with?(".md") }
+              .map { |f| File.join(@site_source, f).unicode_normalize(:nfc) }
+
+    failed = files.reject { |f| system("mdl", "--ignore-front-matter", "-s", style, f) }
+
+    unless failed.empty?
+      failed.each { |f| log("error", "Failed: #{File.basename(f)}") }
+      raise Jekyll::Errors::FatalException, "Markdown validation failed. Fix errors above before building."
     end
+
     log("ok", "All Markdown files passed validation.")
   end
 
   def run!
     log("start", "Booting MediaProcessor (Cache in _plugins)...")
     validate_markdown!
-    rocess_files!
+    process_files!
     update_markdown!
     log("finish", "All tasks complete.")
   end
