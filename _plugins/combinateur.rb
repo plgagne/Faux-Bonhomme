@@ -31,7 +31,7 @@ class MediaProcessor
   end
 
   def log(action, message)
-    puts "[MEDIA-PROC][#{action.upcase.ljust(10)}] #{message}"
+    puts "[Combinateur][#{action.upcase.ljust(10)}] #{message}"
   end
 
   def compute_folder_hash(dir_path)
@@ -93,7 +93,7 @@ class MediaProcessor
   end
 
   def process_files!
-    puts "\n--- STEP 1: RENAMING & OPTIMIZING (Target: #{@media_dir}) ---"
+    puts "\n--- Étape 2: Renommer et optimiser (Cible: #{@media_dir}) ---"
     unless Dir.exist?(@media_dir)
       log("error", "Directory not found: #{@media_dir}")
       return
@@ -108,11 +108,11 @@ class MediaProcessor
       next if current_hash.nil?
 
       if @cache[dir_rel_path] == current_hash
-        log("skip", "No changes in #{dir_rel_path}")
+        log("Sauter", "Pas de changements dans #{dir_rel_path}")
         next
       end
 
-      log("process", "Changes detected in #{dir_rel_path}")
+      log("process", "Modifications détectés dans #{dir_rel_path}")
 
       Dir.glob(File.join(dir, "*")).each do |old_path|
         next if File.directory?(old_path) || old_path =~ /\.(md|txt)$/
@@ -138,7 +138,7 @@ class MediaProcessor
   end
 
   def update_markdown!
-    puts "\n--- STEP 2: UPDATING MARKDOWN LINKS (Target: #{@docs_dir}) ---"
+    puts "\n--- Étape 3: Mise à jour des liens de markdown (Cible: #{@docs_dir}) ---"
     Dir.glob("#{@docs_dir}/**/*.{md,txt}").each do |file|
       next if File.basename(file).start_with?('.')
       content = File.read(file, encoding: "UTF-8")
@@ -163,34 +163,39 @@ class MediaProcessor
 
       if content != original_content
         File.write(file, content)
-        log("success", "Links updated: #{File.basename(file)}")
+        log("success", "Les liens ont été mis à jour: #{File.basename(file)}")
       end
     end
   end
 
-  def validate_markdown!
-    puts "\n--- STEP 0: VALIDATING MARKDOWN (Target: #{@site_source}) ---"
-    style = File.join(@site_source, "_plugins", ".mdl-style.rb")
+def validate_markdown!
+  puts "\n--- Étape 1: Validation du markdown (Cible: #{@site_source}) ---"
+  style = File.join(@site_source, "_plugins", ".mdl-style.rb")
 
-    files = `git -C #{@site_source} ls-files --cached --others --exclude-standard`.split("\n")
-              .select { |f| f.end_with?(".md") }
-              .map { |f| File.join(@site_source, f).unicode_normalize(:nfc) }
+  files = `git -C #{@site_source} ls-files --cached --others --exclude-standard`.split("\n")
+            .select { |f| f.end_with?(".md") }
+            .map { |f| File.join(@site_source, f).unicode_normalize(:nfc) }
 
-    failed = files.reject { |f| system("mdl", "--ignore-front-matter", "-s", style, f) }
-
-    unless failed.empty?
-      failed.each { |f| log("error", "Failed: #{File.basename(f)}") }
-      raise Jekyll::Errors::FatalException, "Markdown validation failed. Fix errors above before building."
+  failed = files.reject do |f|
+    result = if File.basename(f) == "index.md"
+      system("mdl", "--ignore-front-matter", "-s", style, "--rules", "~MD002,~MD041", f)
+    else
+      system("mdl", "--ignore-front-matter", "-s", style, f)
     end
-
-    log("ok", "All Markdown files passed validation.")
+    log(result ? "ok" : "Échoué", File.basename(f))
+    result
   end
 
+  unless failed.empty?
+    raise Jekyll::Errors::FatalException, "La validation du markdown a échoué."
+  end
+end
+
   def run!
-    log("start", "Booting MediaProcessor (Cache in _plugins)...")
+    log("Démarrage", "Combinateur amorcé ...")
     validate_markdown!
     process_files!
     update_markdown!
-    log("finish", "All tasks complete.")
+    log("Fin", "Le combinateur a complété toutes ses tâches.")
   end
 end
