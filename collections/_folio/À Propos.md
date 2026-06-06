@@ -3,12 +3,9 @@ title: À Propos
 slug: a-propos
 weight: 1
 ---
-#  À Propos
-Ce site se veut un répertoire aucunement sérieux des carnavals d'hiver, mais plus précisément de ceux qui ont leur «faux bonhomme» Carnaval.
+# À Propos
 
-Si vous avez une liseuse RSS et que vous souhaitez recevoir chaque nouvel article, vous pouvez [vous abonner à l'aide du fil RSS](/rss.xml).
-
-**Pour toute question, commentaire, témoignage, ou pour suggérez un faux bonhomme pour mon prochain article, écrivez-moi à fauxbonhommecarnaval@gmail.com**
+Ce site se veut un répertoire aucunement sérieux des carnavals d'hiver, mais plus précisément de ceux qui ont leur «faux bonhomme» Carnaval. Si vous avez une liseuse RSS et que vous souhaitez recevoir chaque nouvel article, vous pouvez [vous abonner à l'aide du fil RSS](/rss.xml). **Pour toute question, commentaire, témoignage, ou pour suggérez un faux bonhomme pour mon prochain article, écrivez-moi à fauxbonhommecarnaval@gmail.com**.
 
 Depuis que je suis petite, la voix caverneuse de Bonhomme a marqué mon imaginaire. Que ce soit dans les Bleu Poudre avec leur Bonhomme assommé à coups de poêlon ou au défilé quand j'étais enfant, Bonhomme représente de la magie dans un moment de l'année froid et dur. Chanter à tue-tête «Carnaval Mardi Gras» au défilé de la 3e avenue est un symbole tellement fort de ce qu'on est capable de créer pour affronter le mois le plus rude.
 
@@ -32,5 +29,6 @@ Et bon Carnaval à tout le monde!
 
 <video src="/ressources/404/404.mp4" autoplay loop></video>
 
-## Source des images:
+## Source des images
+
 [^1]: [Carnaval de Brébeuf](http://carnavaldebrebeuf.com).
