@@ -168,23 +168,21 @@ class MediaProcessor
     end
   end
 
-def validate_markdown!
-  puts "\n--- Étape 1: Validation du markdown (Cible: #{@site_source}) ---"
-  style = File.join(@site_source, "_plugins", ".mdl-style.rb")
-
-  files = `git -C #{@site_source} ls-files --cached --others --exclude-standard`.split("\n")
-            .select { |f| f.end_with?(".md") }
-            .map { |f| File.join(@site_source, f).unicode_normalize(:nfc) }
-
-  failed = files.reject do |f|
-    result = if File.basename(f) == "index.md"
-      system("mdl", "--ignore-front-matter", "-s", style, "--rules", "~MD002,~MD041", f)
-    else
-      system("mdl", "--ignore-front-matter", "-s", style, f)
+  def validate_markdown!
+    puts "\n--- Étape 1: Validation du markdown (Cible: #{@site_source}) ---"
+    style = File.join(@site_source, "_plugins", ".mdl-style.rb")
+    files = `git -C #{@site_source} ls-files -z --cached --others --exclude-standard`.split("\0")
+              .select { |f| f.end_with?(".md") }
+              .map { |f| File.join(@site_source, f) }
+    failed = files.reject do |f|
+      result = if File.basename(f) == "index.md"
+        system("mdl", "--ignore-front-matter", "-s", style, "--rules", "~MD002,~MD041", f)
+      else
+        system("mdl", "--ignore-front-matter", "-s", style, f)
+      end
+      log(result ? "ok" : "Échoué", File.basename(f))
+      result
     end
-    log(result ? "ok" : "Échoué", File.basename(f))
-    result
-  end
 
   unless failed.empty?
     raise Jekyll::Errors::FatalException, "La validation du markdown a échoué."
