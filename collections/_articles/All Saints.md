@@ -4,7 +4,7 @@ slug: all-saints
 title: "All Saints"
 adresse: "3001 Country Ln, Whitby, ON L1P 1M1"
 tags: ontario; scolaire
-publication: 2026-03-19s
+publication: 2026-03-19
 published: true
 ---
 # Bonhomme All Saints
