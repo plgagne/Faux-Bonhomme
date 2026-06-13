@@ -10,6 +10,14 @@ collections_dir: collections
 lang: fr_CA
 locale: fr_CA
 
+## Réglages du combinateur
+media_processor:
+  docs_dir: collections/_brouillons
+  media_dir: ressources
+  cache_file: _plugins/.jekyll-media-cache.yml
+  resources_base: /ressources
+  gs_settings: /screen
+
 ## Exclusions
 exclude:
   - /_site-local

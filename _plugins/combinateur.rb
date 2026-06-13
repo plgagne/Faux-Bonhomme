@@ -21,13 +21,13 @@ end
 class MediaProcessor
   def initialize(site)
     @site_source = site.source
-    @docs_dir = File.join(@site_source, "collections", "_brouillons")
-    @media_dir = File.join(@site_source, "ressources")
-    @cache_file = File.join(@site_source, "_plugins", ".jekyll-media-cache.yml")
-    @resources_base = "/ressources"
-    @gs_settings = "/screen"
+    config = site.config.dig("media_processor")
 
-    @cache = File.exist?(@cache_file) ? YAML.load_file(@cache_file) : {}
+    @docs_dir       = File.join(@site_source, config["docs_dir"])
+    @media_dir      = File.join(@site_source, config["media_dir"])
+    @cache_file     = File.join(@site_source, config["cache_file"])
+    @resources_base = config["resources_base"]
+    @gs_settings    = config["gs_settings"]
   end
 
   def log(action, message)
