@@ -28,6 +28,7 @@ class MediaProcessor
     @cache_file     = File.join(@site_source, config["cache_file"])
     @resources_base = config["resources_base"]
     @gs_settings    = config["gs_settings"]
+    @cache          = YAML.load_file(@cache_file)
   end
 
   def log(action, message)
