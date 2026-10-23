@@ -6,7 +6,7 @@
     },
     "clean" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\nwhich ruby\ngit gc\nrbenv install $(rbenv install -l | grep -v - | tail -1)\nrbenv global $(rbenv install -l | grep -v - | tail -1)\ngem install bundler\nnpm update -g npm\nrm gemfile.lock\nbundle install\nbundle exec jekyll clean"
+      "script" : "#!\/bin\/zsh\nsource ~\/.zshrc\nset -e\n\nwhich ruby\ngit gc\nbrew update\nbrew upgrade ruby || brew install ruby\nhash -r\ngem update --system\ngem install bundler\nwhich npm\nnpm root -g\nnpm update -g npm\nrm -f Gemfile.lock\nbundle install\nbundle exec jekyll clean"
     },
     "run" : {
       "enabled" : true,
