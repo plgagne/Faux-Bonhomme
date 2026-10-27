@@ -2,13 +2,15 @@
 Manquablement: "Ayoye s'il-vous-plaît"
 slug: jonquiere-kenogami-arvida
 title: "Jonquière, Kénogami et Arvida"
-adresse:
+adresse: 3865 rue Du Roy-Georges, Jonquière, Québec, G7X 1S8
 tags: Saguenay
+publication: 2026-10-26
+published: true
 ---
 # Bonhomme Jonquière, Kénogami et Arvida
 
 - **Ville/Municipalité:** Jonquière, Kénogami et Arvida
-- **Population:** Environ 15 000 (1921), Environ 60 000 (1966) 60 230 (2019) [^1]
+- **Population:** Environ 15 000 (1921), Environ 60 000 (1966) 60 230 (2019)[^1]
 - **Région:** Saguenay-Lac-St-Jean
 - **Province:** Québec
 - **Statut:** non-actif
@@ -17,7 +19,7 @@ tags: Saguenay
 
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/01_carte.png" figcaption="Jonquière, Kénogami et Arvida sont trois anciennes villes qui ont fusionnés en 1975 pour former la grande ville de Jonquière. Une autre fusion eu lieu 2002 pour créer la ville de Saguenay" class="" %}
 
-On trouve plusieurs carnavals inactifs dans la région du Saguenay–Lac-Saint-Jean, et quelques-uns encore actifs dont celui de Métabetchouan qui méritera mon attention éventuellement. J'ai décidé de commencer mes recherches dans cette région avec l'ancienne ville de Kénogami. C'est là que je suis née et où ma famille s'est établie dans les années 1920. Mon arrière-grand-père a aussi été conseiller municipal de cette ville pendant plus de vingt ans et pendant des années où eut lieu ce Carnaval (1954 à 1975). Et pourtant, je ne me rappelle pas avoir jamais entendu parler du Carnaval de Kénogami, JAK, Kiwanis, Saguenay inc. ou des Élans par ma famille, mes proches ou même dans mes études en histoire à l'UQAC. On entendait parler que du Carnaval de Chicoutimi. Mes recherches m'ont donc amené à rédiger l'histoire de trois Carnavals qui se fusionnèrent pendant quelques années: celui de Jonquière, Kénogami, et Arvida. Ainsi, il sera question de ces trois carnavals dans un seul et même (énorme) article afin de dresser un portrait plus clair et complet et aussi éviter des répétitions. Jonquière-Nord dont le Carnaval est encore actif sera abordé dans un article séparé.
+On trouve plusieurs carnavals inactifs dans la région du Saguenay–Lac-Saint-Jean, et quelques-uns encore actifs dont celui de Métabetchouan. J'ai décidé de commencer mes recherches dans cette région avec l'ancienne ville de Kénogami. C'est là que je suis née et où ma famille s'est établie dans les années 1920. Mon arrière-grand-père a aussi été conseiller municipal de cette ville pendant plus de vingt ans et pendant des années où eut lieu ce Carnaval (1954 à 1975). Et pourtant, je ne me rappelle pas avoir jamais entendu parler du Carnaval de Kénogami, JAK, Kiwanis, Saguenay inc. ou des Élans par ma famille, mes proches ou même dans mes études en histoire à l'UQAC. On entendait parler que du Carnaval de Chicoutimi. Mes recherches m'ont donc amené à rédiger l'histoire de trois Carnavals qui se fusionnèrent pendant quelques années: celui de Jonquière, Kénogami, et Arvida. Ainsi, il sera question de ces trois carnavals dans un seul et même (énorme) article afin de dresser un portrait plus clair et complet et aussi éviter des répétitions. Jonquière-Nord dont le Carnaval est encore actif sera abordé dans un article séparé.
 
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/evolution-des-frontieres-municipales-au-saguenay-1ppm.png" figcaption="Les limites municipales des anciennes villes de Saguenay[^origine1]" class="" %}
 
@@ -29,65 +31,37 @@ En 1929, on parle d'une autre édition du Carnaval avec des parties de hockey, d
 
 En 1933, le Carnaval a eu lieu le 2 février à l'aréna de Kénogami-Jonquière. On trouve plusieurs activités sportives comme du hockey féminin, des courses en ski et des courses en patins. Il y eut une parade de patineuses parmi lesquelles fut choisie une Reine du Carnaval. Elle fut couronnée lors de la mascarade du Mardi gras, le 28 février 1933. [^4]
 
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1933_progres_du_saguenay_26_janvier_1933_page_4.jpg" figcaption="Le Progrès du Saguenay, 26 janvier 1933, page 4[^4]" class="" %}
-
 L'année suivante, on parle d'une grande mascarade qui eut lieu le 12 février 1934. Des prix furent remis aux meilleurs costumes pour une somme totale de 75$. L'entrée coûtait 25 sous, mais 15 sous pour les personnes costumées. La reine du Carnaval était Diane Simard qui était mademoiselle Coca-Cola (?). [^5]
 
 On fait un bond dans le temps de vingt ans avant de trouver la prochaine source d'un Carnaval à Jonquière ou Kénogami. En 1954, on parle de la Marquise qui sera votée par le vote populaire à Jonquière [^0]. La reine des sports de l'année précédente, Maude Boily couronna la Marquise lors d'une grande mascarade au Palais des sports de Jonquière (toujours ouvert de nos jours). En même temps à Kénogami, les candidates au titre de reine des quilles vendent des billets. Le concours est organisé par l'association des quilleurs du Memorial Hall de Kénogami. La reine fut dévoilée lors d'une grande soirée au «Luxueuse Mémorial» de Kénogami, aussi appelé le Centre Commémoratif Price.  [^6] [^7]
 
+<div class="gallery">
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1933_progres_du_saguenay_26_janvier_1933_page_4.jpg" figcaption="Le Progrès du Saguenay, 26 janvier 1933, page 4[^4]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1954_progres_du_saguenay_22_fevrier_1954_page_7.jpg" figcaption="Le Progrès du Saguenay, 22 février 1954, page 7[^6]" class="" %}
+</div>
 
 ## Le Carnaval d'Arvida
 
 J'ai pu trouver une première source qui parle d'un Carnaval à Arvida le 27 février 1942. On y mentionne que des activités sportives, mais aucune mascarade ou soirée. On note l'aide financière de l'Aluminium Company of Canada Limited (Alcan) à l'Association Athlétique d'Arvida qui organise les épreuves. [^8] En 1952, on peut trouver dans le journal de l'ALCAN, le Lingo, une série de photos sur le Carnaval d'Arvida. L'équipe de hockey féminin, les tigresses d'Arvida sont défaites par l'équipe de Kénogami-Shipshaw. On trouve des photos d'une mascarade et les gagnants du concours des plus beaux costumes. 2000 personnes ont assisté à cette mascarade dans l'aréna du centre de récréation qui fut construit par l'Alcan et inauguré en 1943. Il changea de nom en 1977 pour Le Foyer des loisirs d'Arvida et est toujours ouvert au public. [^9]
 
-<div class="gallery">
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1942_progres_du_saguenay_26_fevrier_1942_page_4.jpg" figcaption="Le Progrès du Saguenay, 26 février 1942, page 4[8]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1952_le_lingot_un_journal_du_saguenay_1_mars_1952_page_15.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er mars 1952, page 15[^9]" class="" %}
-</div>
 
 ## 1961 Le Carnaval JAK
 
 C'est dès la fin de 1960 qu'on commence à trouver des articles sur le Carnaval Jonquière, Kénogami, Arvida appelé à ce moment JAK. On annonce en grande pompe ce Carnaval qui est planifié pour le 7 janvier au Mardi gras 1961 (le 14 février).[^10]  On annonce même les duchesses tôt en décembre.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_la_presse_5_decembre_1960_page_30_copie.jpg" figcaption="La Presse, 5 décembre 1960, page 30[^11]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_la_presse_28_decembre_1960_page_28_copie.jpg" figcaption="La Presse, 28 décembre 1960, page 27-28[^12]" class="" %}
-</div>
-
 Les réelles dates de l'événement changeront par la suite. Ce Carnaval conjoint aurait eu comme but de détruire l'esprit de clocher qui existait entre les trois villes voisines, mais aussi pour aider au commerce en général et combattre le marasme durant l'hiver. [^12] Ce concept revient très souvent quand on fait des recherches sur les Carnavals. Le Carnaval était des fois utilisé comme outil politique et idéologique pour réunir (ou même obliger) des paroisses, villages, villes et secteurs de la ville en un seul festival centralisé.
 
 Le 30 décembre 1960 eut lieu le premier événement de ce Carnaval une grande soirée carnavalesque à l'Hôtel de Ville de Jonquière pour accueillir la nouvelle année en présence des 4 duchesses et leurs intendants. On annonce aussi une grande parade pour le 15 janvier avec différents corps musicaux et militaires qui défileront dans les principales artères des deux villes sœurs.  [^12] Le même soir eut lieu un souper canadien organisé par la garde de Sacré-Cœur de Kénogami. On annonce alors une bonne variété d'épreuves sportives pendant les jours du Carnaval répartis dans les trois villes: excursion de raquettes et courses pour les hommes et femmes à Arvida, une joute de hockey junior à Jonquière et Arvida et une course de 21 milles en raquette partant de Port-Alfred jusqu'à Jonquière.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_le_lingot_un_journal_du_saguenay_7_decembre_1960_page_8.jpg" figcaption="Le Lingot, un journal du Saguenay, 7 décembre 1960, page 8[^14]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_la_presse_5_decembre_1960_page_30_copie.jpg" figcaption="La Presse, 5 décembre 1960, page 30[^15]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_la_presse_28_decembre_1960_page_27.jpg" figcaption="La Presse, 28 décembre 1960, page 27-28[^12]" class="" %}
-</div>
-
 Le Carnaval débute finalement le samedi 21 janvier au Palais des Sports de Jonquière avec un spectacle sous l'animation du comédien Marcel Guindon, la diseuse Lucielle Vigneault, les duettistes Gaby et Claudette Tremblay, la chanteuse Lisette Maltais, le quatuor Les Compagnons du Rocher et la clique harmonisée du Plateau. On précise qu'à toutes les activités, le Bonhomme et les duchesses du Carnaval seront présents. La programmation énonce quatre soirées de bingo à Kénogami, une promenade en traîneau monstre, un bal «travesti» au Memorial Hall de Kénogami, une nuit au flambeau au Mont Jacob organisé par le club de ski Es-Ski-Mo et un concours de monuments de glace avec des prix pour deux catégories: étudiant et public. Le couronnement de la reine du Carnaval est prévu pour le 5 février 1961.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_la_presse_21_janvier_1961_page_14-15-0.jpg" figcaption="La Presse, 21 janvier 1961, pages 14-15[^16]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_la_presse_28_decembre_1960_page_28_copie.jpg" figcaption="La Presse, 28 décembre 1960, page 28[^17]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_le_lingot_un_journal_du_saguenay_1_janvier_1961_page_18.jpg" figcaption="Le Lingot, un journal du Saguenay, 1 janvier 1961, page 18[^22]" class="" %}
-</div>
 
 On ajoute à tous ces événements la vente de la chandelle. Celles-ci sont sont blanches, mais cinq couleront jaune pour marquer les gagnants. À l'intérieur, on trouvait toutes les indications nécessaires pour clamer son prix, les cinq prix totalisant 1000$[^19]. Madame Albert Voyer d'Arvida, Jean-Georges Gagnon de Kénogami et François Rondeau de Jonquière remportèrent chacun un montant de 200$. Comme ce ne sont pas toutes les chandelles qui furent vendues, deux prix ne furent pas attribués. Au total, la vente de la bougie récolta 2500$ pour le comité[^18]. En plus de cela, les duchesses vendaient des billets pour un grand prix d'une voiture de marque Pontiac[^23].
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_la_presse_19_janvier_1961_page_22.jpg" figcaption="La Presse, 19 janvier 1961, page 22[^18]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_la_presse_13_janvier_1961_page_25.jpg
-" figcaption="La Presse, 13 janvier 1961, page 25[^19]" class="" %}
-</div>
-
 Le Carnaval se termine le 11 février lors d'un grand bal de la régence au Saguenay Inn d'Arvida. Le Bonhomme y fit ses adieux. À la fin de cette première édition du Carnaval JAK, il est mentionné qu'il y aurait eu des problèmes d'organisation et de nombreux changements mal communiqués au public. C'est quelque chose que j'ai pu remarquer aussi à travers mes lectures des sources de cette année-là. Beaucoup d'articles de journaux viennent changer les événements, dates, détails et endroits à plusieurs reprises et c'est difficile de valider les informations.
-
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_la_presse_3_fevrier_1961_page_26.jpg" figcaption="La Presse, 3 février 1961, page 26[^20]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_progres_du_saguenay_14_fevrier_1961_page_9.jpg
-" figcaption="Le Progrès du Saguenay, 14 février 1961, page 9[^21]" class="" %}
-</div>
 
 Malgré les efforts conjoints des trois villes de réunir leurs Carnavals, on trouve tout de même une édition séparée du Carnaval d'Arvida à la mi-février, soit après le Carnaval JAK. Celui-ci avait sa propre reine, Marcelle Flamand et une duchesse, Laurence Bérubé. Ce Carnaval était organisé par l'Œuvre des Terrains de Jeux (O.T.J.) St-Mathias et Saint-Jacques. La soirée de couronnement a eu lieu au centre récréatif d'Arvida et la reine fut couronnée par la femme du maire (ici appelée mairesse), Madame George Hébert. Près de 400 personnes assistèrent à la soirée.
 
@@ -99,17 +73,11 @@ En novembre 1961, on annonce la nouvelle édition du Carnaval JAK qui était pr�
 
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_fevrier_1962_page_8.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er février 1962, page 8[^25]" class="" %}
 
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_1961_le_lac-st-jean_20_decembre_1961_page_45.jpg" figcaption="Le Lac-St-Jean, 20 décembre 1961, page 45[^27]" class="" %}
-
 Le Carnaval  du Saguenay inc. eut lieu entre le 17 février et le 6 mars 1962. Le Bonhomme arriva pour cette première journée et visita les trois villes pour en recevoir les clés. Le lendemain eut lieu la parade d'ouverture dans les rues des trois villes avec le Bonhomme, les duchesses, les autorités civiles, les délégués des différentes associations et les autres corps publics. Plus de 20 000 personnes y assistèrent.
 
 Des activités sont de retour comme la course en raquettes de 21 milles entre Port-Alfred et Jonquière, le concours de portage, un tournoi de hockey et les danses en plein air. Mais on promet aussi de nouvelles activités uniques. On trouve un spectacle d'un sauteur de baril par le champion international Yvon Coollier et un concours de sciage afin de choisir la personne qui allait représenter la région au Canaval de Québec. L'acteur Jean-Pierre Masson célèbre pour son rôle de Séraphin Poudrier dans la série Les Belles Histoires des pays d'en haut anima la première soirée du Carnaval. La bougie fut de nouveau vendue par les duchesses et douze prix de 100$ étaient annoncés. On parle aussi de la folie collective du twist et on se demande si des personnes ont du être amenées à l'hôpital.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_1961_le_lac-st-jean_8_novembre_1961_page_19.jpg" figcaption="Le Lac-St-Jean, 8 novembre 1961, page 19[^26]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_fevrier_1962_page_23-8.jpg" figcaption="Le Lingot un journal du Saguenay, 1 février 1962, page 23[^28]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_progres_du_saguenay_1_mars_1962_page_2_twist.png" figcaption="Le Progrès du Saguenay, 1 mars 1962, page 2[^29]" class="" %}
-</div>
 
 Dès ce second Carnaval, on peut sentir un meilleur contrôle des communications par le comité. Les informations données ne changent pas dans les nombreux articles concernant l'événement de décembre à mars. Par contre, l'événement n'est pas sans scandale. Les gardes paroissiales ne participèrent pas à la parade d'ouverture alors qu'ils avaient été annoncés. Le comité organisateur s'est défendu d'être en cause comme la rumeur disait qu'ils avaient oublié de les inviter. La véritable raison semble être que l'aumônier diocésain Monseigneur Henri Fortier, curé de Sainte-Famille de Kénogami n'apprécia pas la présence de majorettes au défilé et aurait demandé aux gardes paroissiales de ne pas participer. Cela aurait été selon les désirs de l'Évêque du diocèse, Monseigneur Marius Parés.
 
@@ -117,11 +85,7 @@ Dès ce second Carnaval, on peut sentir un meilleur contrôle des communications
 
 Dès 1963, on parle maintenant du Carnaval Kiwanis Saguenay de Jonquière et Kénogami. Il est présenté par l'association des marchands de Jonquière et Kénogami et les présidents des chambres de commerce des deux villes. Il a eu lieu entre les 11 janvier et 8 février sous la présidence de Paul Paradis. Cependant, on parle aussi d'activités jusqu'au 24 février, selon les sources. Le 10 février eut lieu un buffet-mode organisé par les dames de la Légion canadienne. On parle d'un bal pour le 23 février à la salle Grenada à Arvida. Le 24 février, eu lieu un bal populaire à l'hôtel Jonquière avec les chanteurs et instrumentistes espagnols, les Trumako ainsi que l'ensemble mexicain Angelipos Megros. Le tout fut clos par une parade le 24 février avec une caravane de voitures. Le grand prix de cette année, un voyage de 8 jours aux Bermudes, est gagné par Jeanne Rathé de Kénogami.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1963_le_lingot_un_journal_du_saguenay_1_decembre_1963_page_12_copie.jpg" figcaption="Le Lingot, un journal du Saguenay, 1 décembre 1963, page 1[^30]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1963_le_lingot_un_journal_du_saguenay_1_fevrier_1963_page_12.jpg" figcaption="Le Lingot, un journal du Saguenay, 1 février 1963, page 1[^31]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1963_progres_du_saguenay_10_janvier_1963_page_8.jpg" figcaption="Le Progrès du Saguenay, 10 janvier 1963, page 8[^32]" class="" %}
-</div>
 
 ### 1964 Carnaval Kiwanis Saguenay
 
@@ -150,11 +114,6 @@ En 1988, on trouve aussi un article qui mentionne le Carnaval du Club des Élans
 
 En 2018, j'ai pu trouver les traces d'un Bonhomme Carnaval pour le secteur de Jonquière-Nord. Celui-ci sera abordé dans un article séparé.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1988_kenogami_le_quotidien_29_fevrier_1988_page_12.jpg" figcaption="Le Quotidien, 29 février 1988, page 12[^Apres1]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/2018_jonquiere-nord.jpg" figcaption="Médias sociaux du Carnaval de Jonquière-Nord[^Apres2]" class="" %}
-</div>
-
 ## Le Bonhomme
 
 On mentionne pour la première fois un Bonhomme Carnaval en 1960, mais la première photo trouvée date de 1961. Celui-ci est décrit avec un costume aux couleurs du drapeau du Saguenay: rouge, gris, jaune et vert dans «le but de lui conférer un aspect régional». Dans cette première édition, il ouvre les festivités du Carnaval en se déplaçant en carriole dans chacune des trois villes et en apposant sa signature au livre d'or de chacune d'elles. Malgré des recherches approfondies, je n'ai pas été en mesure de trouver de photos de ce Bonhomme en couleur. Vous pouvez imaginer ma déception!
@@ -165,12 +124,11 @@ Son apparence n'est pas sans controverse pour les gens de l'époque. Le journal 
 
 Les quelques photos trouvées de ce Bonhomme ne me permettent pas de dresser un portrait très complet de son apparence et de sa confection. Son visage a un rictus très distinct qui lui donne un air espiègle. Le premier Bonhomme a une apparence qui à première vue ne le ferait pas entrer dans la catégorie des faux bonhommes. Il a une tuque et un bas de corps en matériel duveteux d'une couleur inconnue. Il a une veste ou un chandail très foncé, sans boutons et on ne voit pas de ceinture. Son visage ne semble pas blanc, mais possiblement de couleur beige ou jaune (comme le drapeau de la région). Il ressemble à un homme tout simplement.
 
-Dès 1962, Bonhomme a une apparence plus typique. Les changements ont sûrement été faits suite aux critiques de l'année précédente.  Il semble être blanc de corps avec une tuque blanche qui a une bande de couleur contrastante. Son habit a été changé pour un costume typique blanc avec des boutons et une ceinture fléchée. Sa tête semble être restée la même, mais aurait possiblement été repeinturée. La dernière mention ou apparition de ce Bonhomme est en 1963. Par contre, on trouve peu de photos de ce Bonhomme et il ne semble pas avoir marqué l'imaginaire commun.
+Dès 1962, Bonhomme a une apparence plus typique. Les changements ont sûrement été faits suite aux critiques de l'année précédente.  Il semble être blanc de corps avec une tuque blanche qui a une bande de couleur contrastante. Son habit a été changé pour un costume typique blanc avec des boutons et une ceinture fléchée. Sa tête semble être restée la même, mais aurait possiblement été repeinturée. La dernière mention ou apparition de ce Bonhomme est en 1963.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_mars_1962_page_2.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er mars 1962, page 2[^Bonhomme2]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_mars_1962_page_1.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er mars 1962, page 2[^Bonhomme2]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_progres_du_saguenay_1_mars_1962_page_2.jpg" figcaption="Le Progrès du Saguenay, 1er mars 1962, page 2[^Bonhomme3]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_progres_du_saguenay_1_mars_1962_page_9_copie.jpg" figcaption="Le Progrès du Saguenay, 1er mars 1962, page 9[^Bonhomme4]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_progres_du_saguenay_22_fevrier_1962_page_2.jpg" figcaption="Le Progrès du Saguenay, 22 février 1962, page 2[^Bonhomme5]" class="" %}
 </div>
@@ -179,13 +137,12 @@ La dernière apparition de Bonhomme est en 1963 où on l'appelle Bonhomme Carnav
 
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1963_le_lingot_un_journal_du_saguenay_1_mars_1963_page_30_copie.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er mars 1963, page 30[^Bonhomme6]" class="" %}
 
-Entre 1964 et 1988, je n'ai pu trouver aucune trace d'une mascotte pour Jonquière, Kénogami ou Arvida. Par contre, en 1988, on peut voir une photo d'un autre Bonhomme au Carnaval des Élans. Il est similaire à celui de Contrecœur et ses nombreux sosies, mais il ne semble pas avoir de sourcils peints.
+Entre 1964 et 1988, je n'ai pu trouver aucune trace d'une mascotte pour Jonquière, Kénogami ou Arvida. Par contre, en 1988, on peut voir une photo d'un autre Bonhomme au Carnaval des Élans. Il est similaire à celui de Contrecœur et ses nombreux sosies, mais il ne semble pas avoir de sourcils peints. En 2018, on trouve un autre Bonhomme dans le Carnaval du secteur de Jonquière-Nord. Celui-ci sera abordé dans un autre article.
 
+<div class="gallery">
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1988_kenogami_le_quotidien_29_fevrier_1988_page_12.jpg" figcaption="Le Quotidien, 29 février 1988, page 12[^Bonhomme7]" class="" %}
-
-En 2018, on trouve un autre Bonhomme dans le Carnaval du secteur de Jonquière-Nord. Celui-ci sera abordé dans un autre article.
-
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/2018_jonquiere-nord.jpg" figcaption="Médias sociaux du Carnaval de Jonquière-Nord[^Bonhomme8]" class="" %}
+</div>
 
 ## La Chanson
 
@@ -222,11 +179,8 @@ En 1960, un concours est lancé dans le but de trouver une chanson thème approp
 >Avec ardeur tout notre bonheur.\
 >Oui nous somm's tous des bons camarades.\
 >Vive viv' le Carnaval.
-
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_le_lingot_un_journal_du_saguenay_15_decembre_1960_page_8.jpg" figcaption="Le Lingot, un journal du Saguenay, 15 décembre 1960, page 8[^chanson]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_progres_du_saguenay_15_fevrier_1962_page_2_chanson.jpg" figcaption="Le Progrès du Saguenay, 15 février 1962, page 2[^chanson2]" class="" %}
-</div>
+> 
+> Source: Le Progrès du Saguenay, 15 février 1962, page 2[^chanson2]
 
 ## La cour royale
 
@@ -243,21 +197,18 @@ Un autre portrait est fait de Violette Bourget, duchesse de Kénogami. Sportive 
 Les duchesses faisaient la vente de billets de tirage pour une voiture de marque Pontiac. Monique Desbiens, duchesse de Jonquière (dit aussi de Bourgogne) devint la première reine du Carnaval de JAK dans un couronnement «faste et solennel».[^Duchesses4] [^Duchesses5]
 
 <div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_le_lingot_un_journal_du_saguenay_15_decembre_1960_page_8.jpg" figcaption="[^Duchesses2]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_le_lingot_un_journal_du_saguenay_1_janvier_1961_page_8.jpg" figcaption="[^Duchesses3]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_le_lingot_un_journal_du_saguenay_7_decembre_1960_page_8.jpg" figcaption="[^Duchesses1]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_le_lingot_un_journal_du_saguenay_1_fevrier_1961_page_17_duchesses.png" figcaption="[^Duchesses6]" class="" %}
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1960_le_lingot_un_journal_du_saguenay_15_decembre_1960_page_8.jpg" figcaption="Le Lingot, un journal du Saguenay, 15 décembre 1960, page 8[^Duchesses2]" class="" %}
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_le_lingot_un_journal_du_saguenay_1_janvier_1961_page_8.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er janvier 1961, page 8[^Duchesses3]" class="" %}
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1961_le_lingot_un_journal_du_saguenay_1_fevrier_1961_page_17_duchesses.png" figcaption="Le Lingot, un journal du Saguenay, 1 février 1961, page 17[^Duchesses6]" class="" %}
 </div>
 
 En 1962, la représentante pour Arvida est choisie le premier samedi du début du Carnaval. Dans cette ville, quatre candidates tentent de devenir duchesses du carnaval JAK: Lily Martin (Ste-Thérèse), Lisette Fortin (Saint-Jacques), Georgette Gagnon (Saint-Philippe) et Francine Delongchamp (St-Mathias). Francine Delongchamp devint la représentante pour cette ville. Jonquière choisira ses deux duchesses le dimanche. Aucune mention pour Kénogami. À Kénogami et Jonquière, on demande aux candidates d'avoir terminé leur 10e année et de ne pas être étudiante.
 
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_fevrier_1962_page_8_duchesses.png" figcaption="Le Lingot, un journal du Saguenay, 1 février 1962, page 8[^Duchesses7]" class="" %}
+
 Les 4 duchesses du Carnaval Saguenay inc. sont Diane Tremblay (Kénogami), Huguette Canuel (Jonquière), Thérèse Perron (Jonquière) et Francine Delongchamp (Arvida). Le couronnement eut lieu lors d'une soirée au Collège Classique de Jonquière et c'est Francine Delongchamp qui devint reine.
 
-<div class="gallery">
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_fevrier_1962_page_8_duchesses.png" figcaption="Le Quotidien, 29 février 1988, page 12" figcaption="[^Duchesses7]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_le_lingot_un_journal_du_saguenay_1_mars_1962_page_1.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er mars 1962, page 1[^Duchesses8]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1962_progres_du_saguenay_4_janvier_1962_page_3.jpg" figcaption=" Le Lingot, un journal du Saguenay, 1er mars 1962, page 1[^Duchesses8]" class="" %}
-</div>
 
 En 1963, la duchesse de Jonquière est Michèle Bouchard. Son intendant est Gabriel Gagné. Elle est puéricultrice (une infirmière spécialisée en soins des enfants) à l'hôpital de Jonquière. Elle aime les quilles, le cha-cha-cha, la lecture, la couture. Elle est présentée par la ligue de ballon-balai.
 
@@ -265,10 +216,7 @@ La duchesse de Kénogami est Pauline Bilodeau, une enseignante d’anglais. Elle
 
 Nous savons que Luana Michel est élue reine du Carnaval [^Duchesses11]. Elle est couronnée par la reine de l'année précédente, Francine 1er ainsi que le Bonhomme Carnaval pendant une des pires tempêtes de l'hiver. Malgré tout, la soirée est agréable avec des artistes invités et un orchestre. Luana Michel est secrétaire à la compagnie Price Brothers et est présenté par les corps des majorettes Loyales et par le conseil 2756 des Chevaliers de Colomb de Jonquière.
 
-<div class="gallery">
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1963_le_lingot_un_journal_du_saguenay_28_fevrier_1963_page_10.jpg" figcaption="Le Lingot, un journal du Saguenay, 28 février 1963, page 10[^Duchesses10]" class="" %}
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1963_le_lingot_un_journal_du_saguenay_1_fevrier_1963_page_30_duchesse.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er février 1963, page 30[^Duchesses12]" class="" %}
-</div>
 
 En 1964, on voit tout d'un coup le changement de nomenclature pour le Carnaval Kiwanis-Saguenay. Les duchesses seraient désormais des châtelaines et elles se battent pour le titre de Fée des glaces.
 
@@ -279,7 +227,6 @@ Du côté de Jonquière, on a trois candidates et Kénogami une seule. Il s'agit
 <div class="gallery">
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1964_le_lingot_un_journal_du_saguenay_jeudi_6_fevrier_1964_page_1.jpg" figcaption="Le Lingot, un journal du Saguenay jeudi 6 février 1964, page 1[^Duchesses13]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1964_le_lingot_un_journal_du_saguenay_16_janvier_1964_page_12.jpg" figcaption="Le Lingot, un journal du Saguenay, 16 janvier 1964, page 12[^Duchesses15]" class="" %}
-
 </div>
 
 ## Le palais et les monuments de glace
@@ -305,7 +252,7 @@ En tant que personne venant de Kénogami, je trouve dommage que les célébratio
 
 J'ai aimé pouvoir revisiter ces lieux dans ces fêtes et occasions joviales et ça m’a permis de voir ma ville natale d'une autre façon. Ces carnavals se tenaient dans des rues que j'ai habitées, aux endroits où j'ai joué avec mes amies, le palais de glace était construit là où j'attendais l'autobus scolaire à l'adolescence, les soirées étaient dans des salles où j'ai moi-même été à des soirées dansantes. Et pourtant avant cette recherche, je l'ignorais tout simplement.
 
-C'est aussi pourquoi je tiens ce site web. Pour mettre notre «petite» histoire en mots, pour la diffuser, pour nous permettre d'être fiers de ces événements. Pour ne pas juste me contenter de mettre des photos de ces mascottes absurdes pour en rire sans y mettre le contexte, sans dresser un portrait plus complet de ces carnavals.  Pour valoriser les souvenirs de toutes et tous et la mémoire de ceux qui ont créé ces occasions, ces traditions. Et ce, malgré le caractère grotesque, loufoque et léger des faux bonhommes. Parce qu'aimer et connaître, ça amène aussi des fois à porter un regard plus «critique» ou moqueur sur le phénomène. Rire de notre Faux Bonhomme, c'est aussi l'apprécier. Être fière d'un patrimoine imparfait, mais bien à nous que l'on partage, fait avec du papier mâché, c'est une arme contre une standardisation américanocentrique de ce que l'on fait.
+C'est aussi pourquoi je tiens ce site web. Pour mettre notre «petite» histoire en mots, pour la diffuser, pour nous permettre d'être fiers de ces événements. Pour ne pas juste me contenter de mettre des photos de ces mascottes absurdes pour en rire sans y mettre le contexte, sans dresser un portrait plus complet de ces carnavals.  Pour valoriser les souvenirs de toutes et tous et la mémoire de ceux qui ont créé ces occasions, ces traditions. Et ce, malgré le caractère grotesque, loufoque et léger des faux bonhommes. Parce qu'aimer et connaître, ça amène aussi des fois à porter un regard plus «critique» ou moqueur sur le phénomène. Rire de notre Faux Bonhomme, c'est aussi l'apprécier.
 
 [^origine1]: Martin Dion. Évolution des frontières municipales au Saguenay, UQAC, 2004
 [^1]: Atlas électronique du Saguenay-Lac-Saint-Jean et recensement Canada
