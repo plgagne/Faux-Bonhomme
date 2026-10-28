@@ -17,7 +17,7 @@ published: true
 - **Dates:** 1927 à 1988 en comptant tous les secteurs, 4 ans pour le Carnaval JAK
 - **Nombre d’éditions:** 4
 
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/01_carte.png" figcaption="Jonquière, Kénogami et Arvida sont trois anciennes villes qui ont fusionnés en 1975 pour former la grande ville de Jonquière. Une autre fusion eu lieu 2002 pour créer la ville de Saguenay" class="" %}
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/01_carte.png" figcaption="Jonquière, Kénogami et Arvida sont trois anciennes villes qui ont fusionnés en 1975 pour former la grande ville de Jonquière. Une autre fusion eu lieu en8 2002 pour créer la ville de Saguenay" class="" %}
 
 On trouve plusieurs carnavals inactifs dans la région du Saguenay–Lac-Saint-Jean, et quelques-uns encore actifs dont celui de Métabetchouan. J'ai décidé de commencer mes recherches dans cette région avec l'ancienne ville de Kénogami. C'est là que je suis née et où ma famille s'est établie dans les années 1920. Mon arrière-grand-père a aussi été conseiller municipal de cette ville pendant plus de vingt ans et pendant des années où eut lieu ce Carnaval (1954 à 1975). Et pourtant, je ne me rappelle pas avoir jamais entendu parler du Carnaval de Kénogami, JAK, Kiwanis, Saguenay inc. ou des Élans par ma famille, mes proches ou même dans mes études en histoire à l'UQAC. On entendait parler que du Carnaval de Chicoutimi. Mes recherches m'ont donc amené à rédiger l'histoire de trois Carnavals qui se fusionnèrent pendant quelques années: celui de Jonquière, Kénogami, et Arvida. Ainsi, il sera question de ces trois carnavals dans un seul et même (énorme) article afin de dresser un portrait plus clair et complet et aussi éviter des répétitions. Jonquière-Nord dont le Carnaval est encore actif sera abordé dans un article séparé.
 
@@ -44,7 +44,7 @@ On fait un bond dans le temps de vingt ans avant de trouver la prochaine source 
 
 J'ai pu trouver une première source qui parle d'un Carnaval à Arvida le 27 février 1942. On y mentionne que des activités sportives, mais aucune mascarade ou soirée. On note l'aide financière de l'Aluminium Company of Canada Limited (Alcan) à l'Association Athlétique d'Arvida qui organise les épreuves. [^8] En 1952, on peut trouver dans le journal de l'ALCAN, le Lingo, une série de photos sur le Carnaval d'Arvida. L'équipe de hockey féminin, les tigresses d'Arvida sont défaites par l'équipe de Kénogami-Shipshaw. On trouve des photos d'une mascarade et les gagnants du concours des plus beaux costumes. 2000 personnes ont assisté à cette mascarade dans l'aréna du centre de récréation qui fut construit par l'Alcan et inauguré en 1943. Il changea de nom en 1977 pour Le Foyer des loisirs d'Arvida et est toujours ouvert au public. [^9]
 
-{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1942_progres_du_saguenay_26_fevrier_1942_page_4.jpg" figcaption="Le Progrès du Saguenay, 26 février 1942, page 4[8]" class="" %}
+{% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1942_progres_du_saguenay_26_fevrier_1942_page_4.jpg" figcaption="Le Progrès du Saguenay, 26 février 1942, page 4[^8]" class="" %}
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/1952_le_lingot_un_journal_du_saguenay_1_mars_1952_page_15.jpg" figcaption="Le Lingot, un journal du Saguenay, 1er mars 1952, page 15[^9]" class="" %}
 
 ## 1961 Le Carnaval JAK
