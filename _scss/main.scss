@@ -105,51 +105,9 @@ html {
   @include button-container;
   flex-direction: column;
 }
-.list_input {
-  display: none;
-}
-.list_labelpublication,
-.list_labelrelease {
-  &,
-  &:visited {
-    @include light-button;
-    width: 15rem;
-    list-style: none;
-  }
-  &:hover,
-  &:focus,
-  &:active {
-    @include light-button-radio_focus;
-  }
-}
-input#pub:checked ~ .list_labelpublication,
-input#rel:checked ~ .list_labelrelease {
-  background: light-dark($light-selector, $dark-selector);
-  color: light-dark($black, $white);
-  cursor: default;
-}
-input#pub:checked ~ .list_release,
-input#rel:checked ~ .list_publication {
-  display: none;
-}
-input#pub:checked ~ .list_publication,
-input#rel:checked ~ .list_release {
-  display: block;
-}
-.list_publication,
-.list_release {
+.list_drafts,
+.list_published {
   margin-top: $spacing-website;
-}
-.list_year {
-  font-family: "gb";
-  font-size: $font_large;
-  font-weight: 100;
-  clear: both;
-  width: 100%;
-  height: 2.6em;
-  line-height: 2.7em;
-  margin-bottom: 0.2em;
-  color: light-dark(black, black);
 }
 
 // Main Page Bonhomme
@@ -340,6 +298,19 @@ object {
 .footer_search {
   margin-top: $spacing-website;
   margin-bottom: $spacing-website;
+}
+.footer_social {
+  &,
+  &:visited {
+    @include light-button;
+    display: inline-block;
+
+  }
+  &:hover,
+  &:focus,
+  &:active {
+    @include light-button_focus;
+  }
 }
 .footer_copyright {
   font-size: $font_medium;

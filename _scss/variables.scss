@@ -123,6 +123,12 @@ $spacing-box: 0.2rem;
   margin-right: 0.2em;
   text-decoration: none;
 }
+@mixin light-button_focus {
+  cursor: pointer;
+  background: light-dark($light-selector, $dark-selector);
+  color: light-dark($white, $black);
+}
+
 @mixin light-button-radio_focus {
   cursor: pointer;
   color: light-dark($light-selector, $dark-selector);
