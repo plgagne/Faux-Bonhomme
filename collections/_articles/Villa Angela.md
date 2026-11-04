@@ -4,7 +4,8 @@ slug: villa-angela
 title: "Villa Angela"
 adresse: 20 Merici Way, Chatham, ON, N7L 3L8
 tags: ontario
-date de publication:
+date de publication: 2026-11-03
+published: true
 ---
 # Bonhomme Villa Angela
 
@@ -28,10 +29,10 @@ Bonhomme a visité les personnes de la résidence pour leur remettre des balles 
 
 <div class="gallery">
 {% include figure.html filename="/ressources/villa-angela/160215859_3744424942337525_6418896178825069657_n.jpg" figcaption="Même les chiens aiment Bonhomme" class="" %}
+{% include figure.html filename="/ressources/villa-angela/160294373_3744426592337360_673640045859804230_n.jpg" figcaption="" class="" %}
 {% include figure.html filename="/ressources/villa-angela/160193421_3744424752337544_6736483152203355159_n.jpg" figcaption="" class="" %}
 {% include figure.html filename="/ressources/villa-angela/160293209_3744426142337405_7931334115676493606_n.jpg
 " figcaption="" class="" %}
-{% include figure.html filename="/ressources/villa-angela/160294373_3744426592337360_673640045859804230_n.jpg" figcaption="" class="" %}
 </div>
 
 ## Bonhomme
@@ -46,4 +47,4 @@ La tête est en vraiment meilleur état que le reste du costume et porte à croi
 
 ## Sources des photos
 
-Médias sociaux des Ursuline Sisters of Chatham
+Médias sociaux des Ursuline Sisters of Chatham.
