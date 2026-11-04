@@ -4,7 +4,7 @@ slug: villa-angela
 title: "Villa Angela"
 adresse: 20 Merici Way, Chatham, ON, N7L 3L8
 tags: ontario
-date de publication: 2026-11-03
+publication: 2026-11-03
 published: true
 ---
 # Bonhomme Villa Angela
