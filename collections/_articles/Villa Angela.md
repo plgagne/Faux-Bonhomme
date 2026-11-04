@@ -39,7 +39,7 @@ Bonhomme a visité les personnes de la résidence pour leur remettre des balles 
 
 {% include figure.html filename="/ressources/villa-angela/160753467_3744425195670833_7406260583399945893_n.jpg" figcaption="" class="" %}
 
-Bonhomme a un costume en polar blanc avec 5 boutons noirs. Il porte une ceinture en laine rouge unie à la taille assortie à sa tuque en polar rouge. Le foulard rouge semble avoir été acheté en magasin comme on peut voir une étiquette. Sa tête est faite du même matériel que son corps et non pas en papier mâché. Ses deux yeux sont en formes de triangle (d'où la personne peut voir) et il a une bouche en sourire de taille très modeste. Il n'a pas d'embonpoint. Bonhomme a des mitaines en fausse fourrure blanche
+Bonhomme a un costume en polar blanc avec 5 boutons noirs. Il porte une ceinture en laine rouge unie à la taille assortie à sa tuque en polar rouge. Le foulard rouge semble avoir été acheté en magasin comme on peut voir une étiquette. Sa tête est faite du même matériel que son corps et non pas en papier mâché. Il n'a aucune oreilles. Ses deux yeux sont en formes de triangle (d'où la personne peut voir) et il a une bouche en sourire de taille très modeste. Il n'a pas d'embonpoint. Bonhomme a des mitaines en fausse fourrure blanche
 
 La tête est en vraiment meilleur état que le reste du costume et porte à croire que celle-ci aurait été louée ou confectionnée par une autre personne que le reste.
 
