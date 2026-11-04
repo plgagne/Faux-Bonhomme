@@ -23,7 +23,7 @@ La Villa Angela est une maison pour sœurs retraitées de la communauté des Urs
 
 J'ai pu trouver une seule édition d'un Carnaval soit en 2021, mais j'ai aussi trouvé des mentions d'un voyage scolaire au Carnaval de Québec par Sœur Bernadette LaPorte lorsqu'elle enseignait au secondaire.
 
-Oon peut voir différentes fêtes et occasions célébrées par la Villa Angela comme la Fierté, la visite du lapin de Pâques, des concerts en plus des différentes célébrations religieuses. Les Sœurs semblent avoir un très bon sens de l'humour et la personne qui gère les médias sociaux s'amuse avec les réponses aux questions et commentaires de la publication sur Facebook de la visite de Bonhomme.
+On peut voir différentes fêtes et occasions célébrées par la Villa Angela comme la Fierté, la visite du lapin de Pâques, des concerts en plus des différentes célébrations religieuses. Les Sœurs semblent avoir un très bon sens de l'humour et la personne qui gère les médias sociaux s'amuse avec les réponses aux questions et commentaires de la publication sur Facebook de la visite de Bonhomme.
 
 Bonhomme a visité les personnes de la résidence pour leur remettre des balles de neige en mars 2021. On mentionne avoir hâte à sa visite l'année prochaine, mais je n'ai rien pu trouver. En attendant, on dit qu'il a fondu jusqu'à ce que la neige revienne.
 
