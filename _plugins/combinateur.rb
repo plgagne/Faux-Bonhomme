@@ -93,6 +93,19 @@ class MediaProcessor
     end
   end
 
+  def create_webp_version(path)
+    return unless File.basename(path, ".*") == "00"
+
+    webp_path = File.join(File.dirname(path), "00.webp")
+    return if File.exist?(webp_path) && File.mtime(webp_path) >= File.mtime(path)
+
+    if system("magick", path, "-quality", "85", webp_path)
+      log("webp", "#{File.basename(path)} -> #{File.basename(webp_path)}")
+    else
+      log("error", "Échec de la conversion WebP: #{File.basename(path)}")
+    end
+  end
+
   def process_files!
     puts "\n--- Étape 2: Renommer et optimiser (Cible: #{@media_dir}) ---"
     unless Dir.exist?(@media_dir)
@@ -127,7 +140,9 @@ class MediaProcessor
         end
 
         case File.extname(new_path).downcase
-        when '.jpg', '.jpeg', '.png' then optimize_image(new_path)
+        when '.jpg', '.jpeg', '.png'
+          optimize_image(new_path)
+          create_webp_version(new_path)
         when '.pdf' then optimize_pdf(new_path)
         end
       end
@@ -185,10 +200,10 @@ class MediaProcessor
       result
     end
 
-  unless failed.empty?
-    raise Jekyll::Errors::FatalException, "La validation du markdown a échoué."
+    unless failed.empty?
+      raise Jekyll::Errors::FatalException, "La validation du markdown a échoué."
+    end
   end
-end
 
   def run!
     log("Démarrage", "Combinateur amorcé ...")
