@@ -4,7 +4,8 @@ slug: university-heights
 title: "University Heights"
 adresse: 27 Ford Crescent, London, ON N6G 1H8, Canada
 tags: ontario, scolaire
-date de publication:
+date de publication: 2026-11-22
+published: true
 ---
 # Bonhomme University Heights Public School
 
