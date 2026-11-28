@@ -72,7 +72,12 @@ markdown: kramdown
 kramdown:
   hard_wrap: false
 
+## Jekyll-toc
+toc:
+  min_level: 2
+
 ## Plugins
 plugins:
   - jekyll-image-size
   - jekyll-last-modified-at
+  - jekyll-toc

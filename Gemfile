@@ -9,5 +9,6 @@ gem "logger"
 group :jekyll_plugins do
   gem 'jekyll-image-size'
   gem 'jekyll-last-modified-at'
+  gem 'jekyll-toc'
 end
 gem "mdl"

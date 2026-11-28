@@ -1,7 +1,7 @@
 {% include head.html %}
 {% include header.html %}
 <main class="article">
-{{- content -}}
+{{- content | toc -}}
 <hr>
 <div> Cet article a été publié le <time datetime="{{ page.publication }}" pubdate="pubdate">{{ page.publication | date: "%-d" }} {% assign m = page.publication | date: "%-m" %}
 {% case m %}
