@@ -7,6 +7,7 @@ tags: québec; laurentides; palais; parade
 publication: 2026-03-10
 published: true
 ---
+
 # Bonhomme Brébeuf
 
 * **Ville/Municipalité**: Brébeuf
