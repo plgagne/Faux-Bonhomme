@@ -4,7 +4,8 @@ slug: effigies-et-macarons
 title: Les effigies et macarons
 adresse:
 tags:
-publication:
+publication: 2026-12-01
+published: true
 ---
 # Les effigies et macarons
 
