@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "leaflet": "^1.9.4",
-    "swiper": "^12.1.2"
+    "swiper": "^14.5.0"
   }
 }
