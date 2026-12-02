@@ -1,7 +1,7 @@
 ---
 Manquablement: "Ayoye s'il-vous-plaît"
 slug: effigies-et-macarons
-title:
+title: Les effigies et macarons
 adresse:
 tags:
 publication:
@@ -20,9 +20,9 @@ L'objet permet aux nombreux bénévoles et employés de repérer rapidement qui 
 
 L'histoire de ces effigies est indissociable de l'entreprise de Jos Gagnon de Saint-Jean-Port-Joli renommée plus tard Plastiques Gagnon. Une grande partie des effigies du Carnaval de Québec furent créées par cette entreprise, soit une production de 250 000 effigies par année. [^1] Ils ont aussi créé de nombreuses effigies pour les autres carnavals, tournois et événements publics.
 
-Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des opérations, la production était limitée à la fabrication d'insignes, effigies et macarons.» Puis en 1964, la production se diversifie pour ajouter des pièces de meubles et d'autoneige. [^1]
+{% include figure.html filename="/ressources/effigies-et-macarons/2_le_soleil_6_janvier_1985_cahier_c_page_1.jpg" figcaption="Une des employées de l'usine en 1985 qui peint les détails des effigies du Carnaval de Québec à la main. Source: Le Soleil, 6 janvier 1985, Cahier C page 1[^2]" class="float left" %}
 
-{% include figure.html filename="/ressources/effigies-et-macarons/2_le_soleil_6_janvier_1985_cahier_c_page_1.jpg" figcaption="Une des employées de l'usine en 1985 qui peint les détails des effigies du Carnaval de Québec à la main. Source: Le Soleil, 6 janvier 1985, Cahier C page 1[^2]" class="" %}
+Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des opérations, la production était limitée à la fabrication d'insignes, effigies et macarons.» Puis en 1964, la production se diversifie pour ajouter des pièces de meubles et d'autoneige. [^1]
 
 «La gamme des produits s'étend du multipot forestier aux articles promo plastique (publicité par l'objet), au contenant alimentaire jetable, aux boîtes pour emballage de luxe et aux pièces industrielles.»[^1] En 1984, l'usine roulait 24 heures sur 24 toute l'année et la production comprend trois départements: l'injection, l'atelier mécanique (fabrique de moules) et l'imprimerie sur le plastique. Puis, ils commencèrent à faire de l'impression et de la sérigraphie sur le plastique en plus de créer des personnages en trois dimensions.
 
@@ -44,16 +44,13 @@ Depuis ce temps, la coopérative Promo Plastik est responsable de la création d
 
 En 2026,  André Laurendeau, l’un des cogestionnaires de la coopérative disait: «Je ne pense pas qu’il y ait une famille qui n’a pas travaillé sur l’effigie du Carnaval. On est plusieurs avoir vu nos tantes, nos mères, peinturer les yeux et les boutons de Bonhomme à la main sur les figurines en plastique. Le sentiment d’appartenance est excessivement fort pour les gens d’ici. C’est une vraie fierté locale» [^7]
 
+{% include figure.html filename="/ressources/effigies-et-macarons/9_bosco_effigie_2026.jpg" figcaption="Effigie de 2026 du Carnaval Saint-Jean de Bosco" class="float left" %}
+
 On voit moins d'effigies pour les autres carnavals de nos jours. Ceux-ci ont presque tous été remplacés par des macarons, plus faciles à produire localement ou des billets de papier. Quelques carnavals semblent encore faire affaire avec Promo Plastik, mais mes tentatives de le confirmer avec l'usine n'ont pas porté fruit. Leur liste de clients est secrète. Je n'ai pas trouvé de catalogue de leurs effigies qui étaient disponibles dans les années 70 et 80.
 
 Par contre, on peut spéculer avec les types annoncés sur leur site web. Vraisemblablement, le Carnaval de Bosco utilise encore leurs services.
 
-<div class="gallery">
 {% include figure.html filename="/ressources/effigies-et-macarons/8_porte-cles_flexible_personnalise_-_porte-cles_flexible.png" figcaption="Porte-clés flexible personnalisé disponible sur le site de Promo Plastik" class="" %}
-{% include figure.html filename="/ressources/effigies-et-macarons/9_bosco_effigie_2026.jpg" figcaption="Effigie de 2026 du Carnaval Saint-Jean de Bosco" class="" %}
-</div>
-
-## Les autres items
 
 ## Les macarons de la cour royale
 
@@ -72,7 +69,7 @@ On voit aussi d'autres entreprises qui réalisent ce genre de macaron comme les 
 
 ## Les macarons de métal
 
-Un autre objet promotionnel très répandu est le macaron. L'avantage du macaron est qu'il peut être fait localement avec une personne qui a la machine tout simplement. Pas besoin de faire affaire avec l'usine du Bas-du-Fleuve. Beaucoup d'imprimeurs locaux ont aussi des machines comme Publicité Capitale inc. de Saint-Romuald, Publicité Inter-rives inc. de Matane, Imprimerie le May de Buckingham, Montreal Stencil Work, Hero Trophee, les trophées J.L.M. inc., Yvon Lehoux & fils Ltée de Sept-Îles, les macarons Claude Proulx de Trois-Rivières, les promotions Ducko, Labo inc. de Hull, Imprimerie Masson, le Macaronier, Imprimerie Ste-Hélène, Trophée Citadelle,  Service aux sportifs.
+Un autre objet promotionnel très répandu est le macaron. L'avantage du macaron est qu'il peut être fait localement avec une personne qui a la machine tout simplement. Pas besoin de faire affaire avec l'usine du Bas-du-Fleuve. Beaucoup d'imprimeurs locaux ont aussi des machines comme Publicité Capitale inc. de Saint-Romuald, Publicité Inter-rives inc. de Matane, Imprimerie le May de Buckingham, Montreal Stencil Work, Hero Trophee, les trophées J.L.M. inc., Yvon Lehoux & fils Ltée de Sept-Îles, les macarons Claude Proulx de Trois-Rivières, les promotions Ducko, Labo inc. de Hull, Imprimerie Masson, le Macaronier, Imprimerie Ste-Hélène, Trophée Citadelle et Service aux sportifs.
 
 De nos jours, on voit presque exclusivement l'utilisation de macarons et presque plus d'effigies dans les rares carnavals qui utilisent encore ce genre de système pour les billets d'entrée. Certains carnavals comme celui des Conpagnons de North Bay en font un concours de dessin pour les jeunes du coin. D'autres comme le Carnaval de Landrienne en font une activité où chacun crée leur macaron à partir de modèles déjà imprimés.
 
