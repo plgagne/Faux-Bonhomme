@@ -6,7 +6,7 @@
     },
     "clean" : {
       "enabled" : true,
-      "script" : "#!\/bin\/zsh\nsource ~\/.zshrc\nset -e\n\nwhich ruby\ngit gc\nbrew update\nbrew upgrade ruby || brew install ruby\nhash -r\ngem update --system\ngem install bundler\nwhich npm\nnpm root -g\nnpm update -g npm\nrm -f Gemfile.lock\nbundle install\nbundle exec jekyll clean"
+      "script" : "#!\/bin\/zsh\n# Upgrade the Jekyll toolchain to the latest of everything.\n\nset -euo pipefail\n\n# Refuse to rewrite lockfiles that have uncommitted changes.\nif git rev-parse --is-inside-work-tree >\/dev\/null 2>&1; then\n  if ! git diff --quiet HEAD -- Gemfile.lock package.json package-lock.json; then\n\techo \"Uncommitted changes in Gemfile.lock \/ package.json \/ package-lock.json.\" >&2\n\techo \"Commit or stash them first so the upgrade can be rolled back.\" >&2\n\texit 1\n  fi\nfi\n\n# Same as ~\/.zshrc; the script doesn't source it\neval \"$(\/opt\/homebrew\/bin\/brew shellenv)\"\n\necho \"==> Homebrew (ruby, node)\"\nbrew update\nbrew upgrade ruby\nbrew upgrade node\n\n# Recompute after the upgrade instead of trusting the shell's startup PATH.\n# export PATH=\"$(brew --prefix ruby)\/bin:$PATH\"\n# export PATH=\"$(ruby -e 'puts Gem.bindir'):$PATH\"\n# hash -r\necho \"Using $(command -v ruby) ($(ruby -v))\"\n\necho \"==> Gems\"\nbundle update --bundler\n\necho \"==> npm\"\nnpx --yes npm-check-updates -u \nnpm install\n\necho \"==> Clean\"\nbundle exec jekyll clean\nbrew cleanup\n\necho \"Done.\""
     },
     "run" : {
       "enabled" : true,
