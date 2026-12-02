@@ -21,7 +21,7 @@ L'objet permet aux nombreux bénévoles et employés de repérer rapidement qui 
 
 L'histoire de ces effigies est indissociable de l'entreprise de Jos Gagnon de Saint-Jean-Port-Joli renommée plus tard Plastiques Gagnon. Une grande partie des effigies du Carnaval de Québec furent créées par cette entreprise, soit une production de 250 000 effigies par année. [^1] Ils ont aussi créé de nombreuses effigies pour les autres carnavals, tournois et événements publics.
 
-{% include figure.html filename="/ressources/effigies-et-macarons/2_le_soleil_6_janvier_1985_cahier_c_page_1.jpg" figcaption="Une des employées de l'usine en 1985 qui peint les détails des effigies du Carnaval de Québec à la main. Source: Le Soleil, 6 janvier 1985, Cahier C page 1[^2]" class="float left" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/2_le_soleil_6_janvier_1985_cahier_c_page_1.jpg" figcaption="Une des employées de l'usine en 1985 qui peint les détails des effigies du Carnaval de Québec à la main.[^2]" class="float left" %}
 
 Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des opérations, la production était limitée à la fabrication d'insignes, effigies et macarons.» Puis en 1964, la production se diversifie pour ajouter des pièces de meubles et d'autoneige.[^1]
 
@@ -29,7 +29,7 @@ Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des op
 
 Ils ont aussi produit des figurines de Youppi, de Garfield, de Passe-partout et de plus d'un million de figurines de McDonald[^3]. Cet ajout à l'usine a demandé des investissements majeurs comme avant chaque figurine était peinte à la maison.
 
-{% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Source: Le Soleil, 1 juin 1985, Cahier F page 1[^3]" class="" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Un gros investissement pour faire des jouets McDo.[^3]" class="" %}
 
 ## IPL
 
