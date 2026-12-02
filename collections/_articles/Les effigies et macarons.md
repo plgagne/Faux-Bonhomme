@@ -4,7 +4,8 @@ slug: effigies-et-macarons
 title: Les effigies et macarons
 adresse:
 tags:
-publication:
+publication: 2026-12-01
+published: true
 ---
 # Les effigies et macarons
 
@@ -20,11 +21,11 @@ L'objet permet aux nombreux bénévoles et employés de repérer rapidement qui 
 
 L'histoire de ces effigies est indissociable de l'entreprise de Jos Gagnon de Saint-Jean-Port-Joli renommée plus tard Plastiques Gagnon. Une grande partie des effigies du Carnaval de Québec furent créées par cette entreprise, soit une production de 250 000 effigies par année. [^1] Ils ont aussi créé de nombreuses effigies pour les autres carnavals, tournois et événements publics.
 
-{% include figure.html filename="/ressources/effigies-et-macarons/2_le_soleil_6_janvier_1985_cahier_c_page_1.jpg" figcaption="Une des employées de l'usine en 1985 qui peint les détails des effigies du Carnaval de Québec à la main. Source: Le Soleil, 6 janvier 1985, Cahier C page 1[^2]" class="float left" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/2_le_soleil_6_janvier_1985_cahier_c_page_1.jpg" figcaption="Une des employées de l'usine en 1985 qui peint les détails des effigies du Carnaval de Québec à la main.[^2]" class="float left" %}
 
-Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des opérations, la production était limitée à la fabrication d'insignes, effigies et macarons.» Puis en 1964, la production se diversifie pour ajouter des pièces de meubles et d'autoneige. [^1]
+Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des opérations, la production était limitée à la fabrication d'insignes, effigies et macarons.» Puis en 1964, la production se diversifie pour ajouter des pièces de meubles et d'autoneige.[^1]
 
-«La gamme des produits s'étend du multipot forestier aux articles promo plastique (publicité par l'objet), au contenant alimentaire jetable, aux boîtes pour emballage de luxe et aux pièces industrielles.»[^1] En 1984, l'usine roulait 24 heures sur 24 toute l'année et la production comprend trois départements: l'injection, l'atelier mécanique (fabrique de moules) et l'imprimerie sur le plastique. Puis, ils commencèrent à faire de l'impression et de la sérigraphie sur le plastique en plus de créer des personnages en trois dimensions.
+*La gamme des produits s'étend du multipot forestier aux articles promo plastique (publicité par l'objet), au contenant alimentaire jetable, aux boîtes pour emballage de luxe et aux pièces industrielles.*[^1] En 1984, l'usine roulait 24 heures sur 24 toute l'année et la production comprend trois départements: l'injection, l'atelier mécanique (fabrique de moules) et l'imprimerie sur le plastique. Puis, ils commencèrent à faire de l'impression et de la sérigraphie sur le plastique en plus de créer des personnages en trois dimensions.
 
 {% include figure.html filename="ressources/effigies-et-macarons/Plastique Gagnon.png" figcaption="Quelques créations de Plastiques Gagnon avec cette nouvelle technologie" class="" %}
 
@@ -32,12 +33,13 @@ Ils ont aussi produit des figurines de Youppi, de Garfield, de Passe-partout et 
 
 {% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Source: Le Soleil, 1 juin 1985, Cahier F page 1[^3]" class="" %}
 {% include figure.html filename="ressources/effigies-et-macarons/Les belles histoires de la Côte-du-Sud - Plastique Gagnon (partie 1).mp4" figcaption="Un vidéo fort intéressant sur l'histoire de Plastiques Gagnon en quatre parties[^8]" class="" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Un gros investissement pour faire des jouets McDo.[^3]" class="" %}
 
 ## IPL
 {% include figure.html filename="ressources/effigies-et-macarons/IPL 4.png" figcaption="Les trois figurines de ma collection personnelle produite par IPL" class="" %}
 Quelques rares effigies ont été fabriquées par une autre entreprise, IPL de St-Damien-de-Buckland. Les sources sont moins nombreuses sur cette entreprise. De plus, comme ma collection d'effigies du Carnaval de Québec n'est pas complète, je n'ai pas pu repérer le nombre exact produit par IPL. Mais celles de 1970, 1980 et 1983 ont une gravure IPL ou Saint-Damien. Je n'ai jamais vu d'effigies d'autre carnavals qui viendraient de cette entreprise.
 
-La compagnie a été fondée en 1938 et faisait à l'époque des articles ménagers en plastique. Ils ont fusionné avec Schoeller Allibert et avaient en 2024 plus de 2500 employés dans 16 sites de production. [^4]
+La compagnie a été fondée en 1938 et faisait à l'époque des articles ménagers en plastique. Ils ont fusionné avec Schoeller Allibert et avaient en 2024 plus de 2500 employés dans 16 sites de production.[^4]
 <div class="gallery">
 {% include figure.html filename="ressources/effigies-et-macarons/IPL 3.jpg" figcaption="Une création d'IPL des années 80" class="" %}
 {% include figure.html filename="ressources/effigies-et-macarons/IPL 4.png" figcaption="Une création d'IPL des années 80" class="" %}
@@ -48,9 +50,9 @@ La compagnie a été fondée en 1938 et faisait à l'époque des articles ménag
 
 En 1992, Plastiques Gagnon se départit de sa division d’impression pour se concentrer sur le moulage. Quelques employés ont l'idée d'acheter cette production et décident finalement de créer une coopérative avec une aide financière de Desjardins, d'un centre d'aide aux entreprises et de la Société de développement industriel.[^5]
 
-Depuis ce temps, la coopérative Promo Plastik est responsable de la création des effigies de Québec et de plusieurs autres carnavals. [^6] ) sauf pour une année où la production a été faite en Chine. Ceci ne s'est pas fait sans controverse. L'entreprise de Québec, Distribution Teknolight avait soumissionner pour cette production avec une production en Chine avec un prix plus bas que Promo Plastik. L'année suivante, le Carnaval de Québec a décidé de revenir à une production locale.
+Depuis ce temps, la coopérative Promo Plastik est responsable de la création des effigies de Québec et de plusieurs autres carnavals[^6] sauf pour une année où la production a été faite en Chine. Ceci ne s'est pas fait sans controverse. L'entreprise de Québec Distribution Teknolight avait soumissionné pour cette production avec une production en Chine résultant à un prix plus bas que Promo Plastik. L'année suivante, le Carnaval de Québec a décidé de revenir à une production locale.
 
-En 2026,  André Laurendeau, l’un des cogestionnaires de la coopérative disait: «Je ne pense pas qu’il y ait une famille qui n’a pas travaillé sur l’effigie du Carnaval. On est plusieurs avoir vu nos tantes, nos mères, peinturer les yeux et les boutons de Bonhomme à la main sur les figurines en plastique. Le sentiment d’appartenance est excessivement fort pour les gens d’ici. C’est une vraie fierté locale» [^7]
+En 2026, André Laurendeau, l’un des cogestionnaires de la coopérative disait: *Je ne pense pas qu’il y ait une famille qui n’a pas travaillé sur l’effigie du Carnaval. On est plusieurs [a] avoir vu nos tantes, nos mères, peinturer les yeux et les boutons de Bonhomme à la main sur les figurines en plastique. Le sentiment d’appartenance est excessivement fort pour les gens d’ici. C’est une vraie fierté locale.*[^7]
 
 {% include figure.html filename="/ressources/effigies-et-macarons/9_bosco_effigie_2026.jpg" figcaption="Effigie de 2026 du Carnaval Saint-Jean de Bosco" class="float left" %}
 
@@ -70,14 +72,14 @@ On trouve quelques macarons qui auraient été vendus par les duchesses. Certain
 
 Promo Plastik a fait une grande production de macarons de plastique au cours des années. Ceux-ci ont deux type de fermeture, une épingle non sécurisée et une épingle de sûreté. On voit ce genre de macarons pour plusieurs événements dans les années 80.
 
-On voit aussi d'autres entreprises qui réalisent ce genre de macaron comme les Écussons Grand Prix inc. de Montréal,
+On voit aussi d'autres entreprises qui réalisent ce genre de macaron comme les Écussons Grand Prix inc. de Montréal.
 
 {% include figure.html filename="/ressources/effigies-et-macarons/11_plastique.png" figcaption="" class="" %}
 {% include figure.html filename="/ressources/effigies-et-macarons/12_promo_plastik.png" figcaption="" class="" %}
 
 ## Les macarons de métal
 
-Un autre objet promotionnel très répandu est le macaron. L'avantage du macaron est qu'il peut être fait localement avec une personne qui a la machine tout simplement. Pas besoin de faire affaire avec l'usine du Bas-du-Fleuve. Beaucoup d'imprimeurs locaux ont aussi des machines comme Publicité Capitale inc. de Saint-Romuald, Publicité Inter-rives inc. de Matane, Imprimerie le May de Buckingham, Montreal Stencil Work, Hero Trophee, les trophées J.L.M. inc., Yvon Lehoux & fils Ltée de Sept-Îles, les macarons Claude Proulx de Trois-Rivières, les promotions Ducko, Labo inc. de Hull, Imprimerie Masson, le Macaronier, Imprimerie Ste-Hélène, Trophée Citadelle et Service aux sportifs.
+Un autre objet promotionnel très répandu est le macaron. L'avantage du macaron est qu'il peut être fait localement avec une personne locale qui a la machine. Pas besoin de faire affaire avec l'usine du Bas-du-Fleuve. Beaucoup d'imprimeurs locaux ont aussi des machines comme Publicité Capitale inc. de Saint-Romuald, Publicité Inter-rives inc. de Matane, Imprimerie le May de Buckingham, Montreal Stencil Work, Hero Trophee, les trophées J.L.M. inc., Yvon Lehoux & fils Ltée de Sept-Îles, les macarons Claude Proulx de Trois-Rivières, les promotions Ducko, Labo inc. de Hull, Imprimerie Masson, le Macaronier, Imprimerie Ste-Hélène, Trophée Citadelle et Service aux sportifs.
 
 De nos jours, on voit presque exclusivement l'utilisation de macarons et presque plus d'effigies dans les rares carnavals qui utilisent encore ce genre de système pour les billets d'entrée. Certains carnavals comme celui des Compagnons de North Bay en font un concours de dessin pour les jeunes du coin. D'autres comme le Carnaval de Landrienne en font une activité où chacun crée leur macaron à partir de modèles déjà imprimés.
 
@@ -104,7 +106,7 @@ Quelques rares carnavals produisent des épinglettes. C'est le cas de Lanoraie, 
 
 ### Type A
 
-Ce type est très répandu. Le personnage est amovible et il agite son chapeau melon quand on bouge son bras ou sa jambe. Ses gants et bottes sont peints. Il a un foulard de fils rouge et bleu. On trouve plusieurs variations de couleurs, mais le modèle le plus commun est le blanc avec des accents de rouge. La ceinture est des fois peintes et d'autres fois non
+Ce type est très répandu. Le personnage est amovible et il agite son chapeau melon quand on bouge son bras ou sa jambe. Ses gants et bottes sont peints. Il a un foulard de fils rouge et bleu. On trouve plusieurs variations de couleurs, mais le modèle le plus commun est le blanc avec des accents de rouge. La ceinture est des fois peintes et d'autres fois non.
 
 Une inscription est présente sur le dos du personnage: JOS GAGNON ST-J-PORT-JOLI. Un est daté de 1974 et un autre de 1989.
 
@@ -145,8 +147,7 @@ Ces effigies sont en deux dimensions et toujours pareilles. Elles représentent 
 
 ### Type G
 
-Ces effigies sont très répandues et toujours similaires. On y voit un personnage qui joue au ballon-balai. Il a une tuque rouge et des chaussures et gants noirs. Sa bouche est aussi peinturée en rouge et ses yeux en noir. La base a une languette collée avec le nom du Carnaval écrit en doré. On trouve aussi une inscription en relief: ST-JEAN-PORT-JOLI JOS GAGNON
- Un est daté de 1971.
+Ces effigies sont très répandues et toujours similaires. On y voit un personnage qui joue au ballon-balai. Il a une tuque rouge et des chaussures et gants noirs. Sa bouche est aussi peinturée en rouge et ses yeux en noir. La base a une languette collée avec le nom du Carnaval écrit en doré. On trouve aussi une inscription en relief: ST-JEAN-PORT-JOLI JOS GAGNON. Un est daté de 1971.
 
 {% include figure.html filename="/ressources/effigies-et-macarons/29_effigies_type_g.png" figcaption="" class="" %}
 
