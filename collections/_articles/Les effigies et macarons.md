@@ -26,15 +26,23 @@ Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des op
 
 «La gamme des produits s'étend du multipot forestier aux articles promo plastique (publicité par l'objet), au contenant alimentaire jetable, aux boîtes pour emballage de luxe et aux pièces industrielles.»[^1] En 1984, l'usine roulait 24 heures sur 24 toute l'année et la production comprend trois départements: l'injection, l'atelier mécanique (fabrique de moules) et l'imprimerie sur le plastique. Puis, ils commencèrent à faire de l'impression et de la sérigraphie sur le plastique en plus de créer des personnages en trois dimensions.
 
+{% include figure.html filename="ressources/effigies-et-macarons/Plastique Gagnon.png" figcaption="Quelques créations de Plastiques Gagnon avec cette nouvelle technologie" class="" %}
+
 Ils ont aussi produit des figurines de Youppi, de Garfield, de Passe-partout et de plus d'un million de figurines de McDonald[^3]. Cet ajout à l'usine a demandé des investissements majeurs comme avant chaque figurine était peinte à la maison.
 
 {% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Source: Le Soleil, 1 juin 1985, Cahier F page 1[^3]" class="" %}
+{% include figure.html filename="ressources/effigies-et-macarons/Les belles histoires de la Côte-du-Sud - Plastique Gagnon (partie 1).mp4" figcaption="Un vidéo fort intéressant sur l'histoire de Plastiques Gagnon en quatre parties[^8]" class="" %}
 
 ## IPL
-
+{% include figure.html filename="ressources/effigies-et-macarons/IPL 4.png" figcaption="Les trois figurines de ma collection personnelle produite par IPL" class="" %}
 Quelques rares effigies ont été fabriquées par une autre entreprise, IPL de St-Damien-de-Buckland. Les sources sont moins nombreuses sur cette entreprise. De plus, comme ma collection d'effigies du Carnaval de Québec n'est pas complète, je n'ai pas pu repérer le nombre exact produit par IPL. Mais celles de 1970, 1980 et 1983 ont une gravure IPL ou Saint-Damien. Je n'ai jamais vu d'effigies d'autre carnavals qui viendraient de cette entreprise.
 
-La compagnie a été fondée en 1938 et faisait à l'époque des articles ménagers en plastique. Ils ont fusionné avec Schoeller Allibert et avaient en 2024 plus de 25000 employés dans 16 sites de production. [^4]
+La compagnie a été fondée en 1938 et faisait à l'époque des articles ménagers en plastique. Ils ont fusionné avec Schoeller Allibert et avaient en 2024 plus de 2500 employés dans 16 sites de production. [^4]
+<div class="gallery">
+{% include figure.html filename="ressources/effigies-et-macarons/IPL 3.jpg" figcaption="Une création d'IPL des années 80" class="" %}
+{% include figure.html filename="ressources/effigies-et-macarons/IPL 4.png" figcaption="Une création d'IPL des années 80" class="" %}
+{% include figure.html filename="ressources/effigies-et-macarons/IPL 5.jpg" figcaption="Un des produits moderne fabriqué par IPL" class="" %}
+</div>
 
 ## Promo plastik (1992-aujourd'hui)
 
@@ -71,7 +79,7 @@ On voit aussi d'autres entreprises qui réalisent ce genre de macaron comme les 
 
 Un autre objet promotionnel très répandu est le macaron. L'avantage du macaron est qu'il peut être fait localement avec une personne qui a la machine tout simplement. Pas besoin de faire affaire avec l'usine du Bas-du-Fleuve. Beaucoup d'imprimeurs locaux ont aussi des machines comme Publicité Capitale inc. de Saint-Romuald, Publicité Inter-rives inc. de Matane, Imprimerie le May de Buckingham, Montreal Stencil Work, Hero Trophee, les trophées J.L.M. inc., Yvon Lehoux & fils Ltée de Sept-Îles, les macarons Claude Proulx de Trois-Rivières, les promotions Ducko, Labo inc. de Hull, Imprimerie Masson, le Macaronier, Imprimerie Ste-Hélène, Trophée Citadelle et Service aux sportifs.
 
-De nos jours, on voit presque exclusivement l'utilisation de macarons et presque plus d'effigies dans les rares carnavals qui utilisent encore ce genre de système pour les billets d'entrée. Certains carnavals comme celui des Conpagnons de North Bay en font un concours de dessin pour les jeunes du coin. D'autres comme le Carnaval de Landrienne en font une activité où chacun crée leur macaron à partir de modèles déjà imprimés.
+De nos jours, on voit presque exclusivement l'utilisation de macarons et presque plus d'effigies dans les rares carnavals qui utilisent encore ce genre de système pour les billets d'entrée. Certains carnavals comme celui des Compagnons de North Bay en font un concours de dessin pour les jeunes du coin. D'autres comme le Carnaval de Landrienne en font une activité où chacun crée leur macaron à partir de modèles déjà imprimés.
 
 {% include figure.html filename="/ressources/effigies-et-macarons/14_macarons.png" figcaption="" class="" %}
 {% include figure.html filename="/ressources/effigies-et-macarons/15_macarons.png" figcaption="" class="" %}
@@ -154,19 +162,19 @@ Le type I est moins fréquent. C'est un personnage qui lance une balle de neige 
 
 {% include figure.html filename="/ressources/effigies-et-macarons/31_effigies_type_i.png" figcaption="" class="" %}
 
-### Type K
+### Type J
 
 Le type K est un personnage qui joue du gros tambour. Il a des patins aux pieds peints en noir, une tuque rouge et une ceinture en corde. On peut réellement le faire jouer du tambour. Particularité unique, ce personnage se retrouve sur un macaron pour le Carnaval de Candiac de 1976. Un est daté de 1981.
 
 {% include figure.html filename="/ressources/effigies-et-macarons/32_effigies_type_k.png" figcaption="" class="" %}
 
-### Type L
+### Type K
 
 Ce type présente un Bonhomme avec un chapeau haut de forme noir sur une motoneige puis une base de couleur contrastante. Il y a une inscription en dessus: QUE CAN ST-J-PORT-JOLI avec un numéro de série. Un est daté de 1969.
 
 {% include figure.html filename="/ressources/effigies-et-macarons/33_effigies_type_l.png" figcaption="" class="" %}
 
-### Type N
+### Type L
 
 Le type N a été repéré seulement deux fois. Il est en deux dimensions et illustre un Bonhomme avec une tuque et un foulard qui tient un jeune enfant sur ses épaules.
 
@@ -193,3 +201,4 @@ Les rares carnavals qui utilisent des effigies présentent des types presque tou
 [^5]: Lord, Simon. (2017, 9 mai). [Promo Plastik, une entreprise moulée par la coopération](https://www.lapresse.ca/affaires/portfolio/transfert-dentreprise/201705/09/01-5096093-promo-plastik-une-entreprise-moulee-par-la-cooperation.php). La Presse.
 [^6]: Le peuple-courrier de la Côte-du-Sud, 13 novembre 1985, Cahier 1, page 3
 [^7]: Desbiens, Vincent. (2025, 14 février). [Effigie de Bonhomme et Saint-Jean-Port-Joli: une histoire d’amour aussi vieille que le Carnaval](https://www.journaldequebec.com/2025/02/14/effigie-de-bonhomme-et-saint-jean-port-joli--une-histoire-damour-aussi-vieille-que-le-carnaval). Le Journal de Québec.
+[^8]CMATV.CA. Les belles histoires de la Côte-du-Sud : Plastique Gagnon (partie 1). 3 octobre 2016. https://www.youtube.com/watch?v=knaCB9ygw3w
