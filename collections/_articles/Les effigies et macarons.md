@@ -199,4 +199,4 @@ Les rares carnavals qui utilisent des effigies présentent des types presque tou
 [^5]: Lord, Simon. (2017, 9 mai). [Promo Plastik, une entreprise moulée par la coopération](https://www.lapresse.ca/affaires/portfolio/transfert-dentreprise/201705/09/01-5096093-promo-plastik-une-entreprise-moulee-par-la-cooperation.php). La Presse.
 [^6]: Le peuple-courrier de la Côte-du-Sud, 13 novembre 1985, Cahier 1, page 3
 [^7]: Desbiens, Vincent. (2025, 14 février). [Effigie de Bonhomme et Saint-Jean-Port-Joli: une histoire d’amour aussi vieille que le Carnaval](https://www.journaldequebec.com/2025/02/14/effigie-de-bonhomme-et-saint-jean-port-joli--une-histoire-damour-aussi-vieille-que-le-carnaval). Le Journal de Québec.
-[^8]: CMATV.CA. [Les belles histoires de la Côte-du-Sud : Plastique Gagnon (partie 1)](https://www.youtube.com/watch?v=knaCB9ygw3w). 3 octobre 2016.
+[^8]: CMATV.CA. [Les belles histoires de la Côte-du-Sud : Plastique Gagnon (partie 1)](https://www.youtube.com/watch?v=knaCB9ygw3w). Consulté le 3 octobre 2016.
