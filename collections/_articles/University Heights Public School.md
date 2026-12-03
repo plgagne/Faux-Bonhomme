@@ -20,7 +20,7 @@ published: true
 
 {% include figure.html filename="/ressources/university-heights/01_carte.png" figcaption="L'école publique University Heights est située à London en Ontario à proximité de *University of Western Ontario*." class="" %}
 
-L'école publique University Heights est une école qui comprend les niveaux de la maternelle à la 8e année. Beaucoup des jeunes qui fréquentent l'école sont de familles associées à l'Université of Western Ontario dù à sa proximité.
+L'école publique University Heights est une école qui accueille les enfants de la maternelle à la 8e année. Beaucoup des jeunes qui fréquentent l'école sont de familles associées à l'Université of Western Ontario dù à sa proximité.
 
 L'école n'a pas de site web et ses médias sociaux ont peu de détails. Par contre, la *Home & School Association* organisent une foule d'activités comme des festivals, des ventes de pâtisseries et des soirées dansantes.
 
