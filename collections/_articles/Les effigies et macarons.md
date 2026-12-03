@@ -33,7 +33,7 @@ Ils ont aussi produit des figurines de Youppi, de Garfield, de Passe-partout et 
 
 {% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Un gros investissement pour faire des jouets McDo.[^3]" class="" %}
 
-{% include object.html type="video" filename="/ressources/effigies-et-macarons/les_belles_histoires_de_la_cote-du-sud_-_plastique_gagnon_partie_1.mp4" figcaption="Un vidéo fort intéressant sur l'histoire de Plastiques Gagnon en quatre parties[^8]" class="" %}
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/knaCB9ygw3w?si=sFMp85RivMRDcFgF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## IPL
 
