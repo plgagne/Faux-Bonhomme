@@ -144,7 +144,7 @@ En 1973, on retrouve plusieurs photos du Bonhomme qu’on associe avec Pointe-Ga
 
 Une tradition dans certains carnavals, tout le long des activités, on tente de trouver qui se trouve dans le costume de Bonhomme. À la fin des célébrations, on démasque, ou plutôt on détête Bonhomme.
 
-En 1974, on voit un mini-Bonhomme à la proclamation officielle de la semaine sportive de l’École le Progrès en compagnie de « Mlle Carnaval », Carnavalo, Carnavalette et L’Ourson d’École. Cette même année, un concours demande aux gens de deviner qui se trouve dans Bonhomme Carnaval. Le prix est de 25 $.
+En 1974, on voit un mini-Bonhomme à la proclamation officielle de la semaine sportive de l’École le Progrès en compagnie de *Mlle Carnaval*, Carnavalo, Carnavalette et L’Ourson d’École. Cette même année, un concours demande aux gens de deviner qui se trouve dans Bonhomme Carnaval. Le prix est de 25 $.
 
 Sa dernière apparition officielle pour le Carnaval a lieu lors de la dernière édition en 1975. On peut le voir danser avec la dernière reine de Pointe-Gatineau.
 
