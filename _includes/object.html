@@ -1,2 +1,9 @@
+<figure class="figure{% if include.class %} {{ include.class }}{% endif %}" markdown="0">
 {%- assign details = site.data.static-files[include.type] -%}
+{%- if details.wrapper == "video" -%}
+<video {{ details.data-location }}="{{ include.filename }}" type="{{ details.type }}" preload="metadata" {{ details.controllers }}></video>
+{%- else -%}
 <{{ details.wrapper }} {{ details.data-location }}="{{ include.filename }}" type="{{ details.type }}" {{ details.controllers }}></{{ details.wrapper }}>
+{%- endif -%}
+{% if include.figcaption.size > 0 %}<figcaption class="figure_figcaption" markdown="span">{{ include.figcaption }}</figcaption>{% endif %}
+</figure>

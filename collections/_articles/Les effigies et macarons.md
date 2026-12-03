@@ -27,22 +27,21 @@ Jos Gagnon & fils inc. a ouvert ses portes en septembre 1958. «Au début des op
 
 *La gamme des produits s'étend du multipot forestier aux articles promo plastique (publicité par l'objet), au contenant alimentaire jetable, aux boîtes pour emballage de luxe et aux pièces industrielles.*[^1] En 1984, l'usine roulait 24 heures sur 24 toute l'année et la production comprend trois départements: l'injection, l'atelier mécanique (fabrique de moules) et l'imprimerie sur le plastique. Puis, ils commencèrent à faire de l'impression et de la sérigraphie sur le plastique en plus de créer des personnages en trois dimensions.
 
-{% include figure.html filename="ressources/effigies-et-macarons/plastique_gagnon.png" figcaption="Quelques créations de Plastiques Gagnon avec cette nouvelle technologie" class="" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/plastique_g.png" figcaption="Quelques créations de Plastiques Gagnon avec cette nouvelle technologie" class="" %}
 
 Ils ont aussi produit des figurines de Youppi, de Garfield, de Passe-partout et de plus d'un million de figurines de McDonald[^3]. Cet ajout à l'usine a demandé des investissements majeurs comme avant chaque figurine était peinte à la maison.
 
-{% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Source: Le Soleil, 1 juin 1985, Cahier F page 1[^3]" class="" %}
 {% include figure.html filename="/ressources/effigies-et-macarons/3_le_soleil_1_juin_1985_cahier_f_page_1_photo.jpg" figcaption="Un gros investissement pour faire des jouets McDo.[^3]" class="" %}
 
-{% include object.html type="video" filename="ressources/effigies-et-macarons/les_belles_histoires_de_la_cote-du-sud_-_plastique_gagnon_partie_1.mp4" figcaption="Un vidéo fort intéressant sur l'histoire de Plastiques Gagnon en quatre parties[^8]" class="" %}
+{% include object.html type="video" filename="/ressources/effigies-et-macarons/les_belles_histoires_de_la_cote-du-sud_-_plastique_gagnon_partie_1.mp4" figcaption="Un vidéo fort intéressant sur l'histoire de Plastiques Gagnon en quatre parties[^8]" class="" %}
 
 ## IPL
 
-{% include figure.html filename="ressources/effigies-et-macarons/IPL 4.png" figcaption="Les trois figurines de ma collection personnelle produite par IPL" class="" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/ipl.png" figcaption="Les trois figurines de ma collection personnelle produite par IPL" class="" %}
 Quelques rares effigies ont été fabriquées par une autre entreprise, IPL de St-Damien-de-Buckland. Les sources sont moins nombreuses sur cette entreprise. De plus, comme ma collection d'effigies du Carnaval de Québec n'est pas complète, je n'ai pas pu repérer le nombre exact produit par IPL. Mais celles de 1970, 1980 et 1983 ont une gravure IPL ou Saint-Damien. Je n'ai jamais vu d'effigies d'autre carnavals qui viendraient de cette entreprise.
 
 La compagnie a été fondée en 1938 et faisait à l'époque des articles ménagers en plastique. Ils ont fusionné avec Schoeller Allibert et avaient en 2024 plus de 2500 employés dans 16 sites de production.[^4]
-{% include figure.html filename="ressources/effigies-et-macarons/IPL_creations.png" figcaption="Des créations d'IPL" class="" %}
+{% include figure.html filename="/ressources/effigies-et-macarons/ipl_creations.png" figcaption="Des créations d'IPL" class="" %}
 
 ## Promo plastik (1992-aujourd'hui)
 
@@ -200,4 +199,4 @@ Les rares carnavals qui utilisent des effigies présentent des types presque tou
 [^5]: Lord, Simon. (2017, 9 mai). [Promo Plastik, une entreprise moulée par la coopération](https://www.lapresse.ca/affaires/portfolio/transfert-dentreprise/201705/09/01-5096093-promo-plastik-une-entreprise-moulee-par-la-cooperation.php). La Presse.
 [^6]: Le peuple-courrier de la Côte-du-Sud, 13 novembre 1985, Cahier 1, page 3
 [^7]: Desbiens, Vincent. (2025, 14 février). [Effigie de Bonhomme et Saint-Jean-Port-Joli: une histoire d’amour aussi vieille que le Carnaval](https://www.journaldequebec.com/2025/02/14/effigie-de-bonhomme-et-saint-jean-port-joli--une-histoire-damour-aussi-vieille-que-le-carnaval). Le Journal de Québec.
-[^8]CMATV.CA. [Les belles histoires de la Côte-du-Sud : Plastique Gagnon (partie 1)](https://www.youtube.com/watch?v=knaCB9ygw3w). 3 octobre 2016.
+[^8]: CMATV.CA. [Les belles histoires de la Côte-du-Sud : Plastique Gagnon (partie 1)](https://www.youtube.com/watch?v=knaCB9ygw3w). 3 octobre 2016.

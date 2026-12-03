@@ -196,15 +196,14 @@ object {
   margin-bottom: $spacing-paragraph;
   background-color: light-dark($light-info-box, $dark-info-box);
 }
-video,
-audio,
-object {
-  loading: lazy;
-}
 .figure,
 video,
 object {
   width: fit-content;
+}
+video {
+  max-width: 100%;
+  height: auto;
 }
 object {
   width: 100%;
@@ -213,7 +212,6 @@ object {
 .figure_img {
   max-width: 100%;
   cursor: pointer;
-  loading: lazy;
 }
 .figure_figcaption {
   background: light-dark($light-info-box, $dark-info-box);
