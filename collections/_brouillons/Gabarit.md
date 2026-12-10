@@ -36,11 +36,13 @@ Chaque image doit être spécifié de la façon suivante:
 
 À l'intérieur de l'espace désigné aux classes, tu as trois options:
 
-- L'image se trouvera à gauche et utilisera 32% de l'espace de l'article sur un écran de pleine taille:
+L'image se trouvera à gauche et utilisera 32% de l'espace de l'article sur un écran de pleine taille:
 {% include figure.html filename="emplacement sur le disque" figcaption="Légende" class="float left" %}
-- L'image se trouvera à droite et utilisera 32% de l'espace de l'article sur un écran de pleine taille.
+
+L'image se trouvera à droite et utilisera 32% de l'espace de l'article sur un écran de pleine taille.
 {% include figure.html filename="emplacement sur le disque" figcaption="Légende" class="float right" %}
-- L'image se trouvera au centre et utilisera 50% de la largeur de l'article.
+
+L'image se trouvera au centre et utilisera 50% de la largeur de l'article.
 {% include figure.html filename="emplacement sur le disque" figcaption="Légende" class="portrait" %}
 
 ### Gallerie

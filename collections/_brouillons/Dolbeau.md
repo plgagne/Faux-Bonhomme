@@ -35,7 +35,7 @@ On annonce clairement les buts de ce Carnaval:
 - *Augmenter le commerce touristique d'hiver et le commerce de détail*
 - *Venir en aide à l’Oeuvre des Terrains de Jeux*[^2]
 
-Avant même sa tenue, on demande aux gens de la ville de laisser leurs décorations extérieures des fêtes le temps du Carnaval. On peut voir ce même genre d'appel aux citoyens dans d'autres carnavals comme à Pointe-Gatineau pour [leur premier Carnaval de 1966](/articles/pointe-gatineau)
+Avant même sa tenue, on demande aux gens de la ville de laisser leurs décorations extérieures des fêtes le temps du Carnaval. On peut voir ce même genre d'appel aux citoyens dans d'autres carnavals comme à Pointe-Gatineau pour [leur premier Carnaval de 1966](/articles/pointe-gatineau).
 
 {% include figure.html filename="/ressources/dolbeau/image_2_1960_trophees_patinoire.jpg" figcaption="Carnaval de Dolbeau, remise de prix pour une course de raquettes : 1. Aldège Siméon; 3. Gabriel Kurtness; 4. Harry Kurtness; Marcel Duchesne (1960) (de gauche a droite)[^Image2]" class="float right" %}
 
