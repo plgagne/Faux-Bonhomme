@@ -25,7 +25,7 @@ La première mention d'un Carnaval à Dolbeau est sur un document de 1955 des ar
 
 ## 1960
 
-{% include figure.html filename="/ressources/dolbeau/image_1_1960_progres_du_saguenay_11_fevrier_1960_page_4.jpg" figcaption="[^Image1]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_1_1960_progres_du_saguenay_11_fevrier_1960_page_4.jpg" figcaption="[^Image1]" class="float left" %}
 
 Nous avons plusieurs sources pour l'édition de 1960, dont certaines se contredisent. On parle de cet événement comme le premier carnaval de cette ère moderne référant aux anciens comme n'ayant duré «que quelques hivers». Il aurait eu lieu du 21 au 26 février sous la présidence de François-Paul Boivin et sous l'égide de l'Oeuvre des Terrains de Jeux (O.T.J.). Ou alors du 21 au 28 février selon d'autres sources.
 
@@ -33,9 +33,7 @@ On annonce clairement les buts de ce Carnaval:
 
 - *Raviver à Dolbeau les carnavals d'hiver d'autrefois*
 - *Augmenter le commerce touristique d'hiver et le commerce de détail*
-- *Venir en aide à l’Oeuvre des Terrains de Jeux*
-
-[^2]
+- *Venir en aide à l’Oeuvre des Terrains de Jeux*[^2]
 
 Avant même sa tenue, on demande aux gens de la ville de laisser leurs décorations extérieures des fêtes le temps du Carnaval. On peut voir ce même genre d'appel aux citoyens dans d'autres carnavals comme à Pointe-Gatineau pour [leur premier Carnaval de 1966](/articles/pointe-gatineau)
 
@@ -55,7 +53,7 @@ On commence à parler de l'édition de 1961 dès le mois d'octobre. Plusieurs co
 
 ### 1962
 
-{% include figure.html filename="/ressources/dolbeau/image_4_1962_parade_coq.jpg" figcaption="Concours de costumes du Carnaval de Dolbeau, 1962 [^Image4]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_4_1962_parade_coq.jpg" figcaption="Concours de costumes du Carnaval de Dolbeau en 1962 [^Image4]" class="" %}
 
 J'ai trouvé peu de sources pour l'édition 1962. En décembre 1961, on annonce «le clou du Carnaval de Dolbeau» soit une partie de hockey entre les employés de CKRS (la radio locale) et les organisateurs du Carnaval. On s'attendait à une foule record pour cet événement organisé pour ramasser des fonds pour une oeuvre de charité.  [^8] On parle aussi des Majorettes d'Alma qui firent une sortie officielle lors du Carnaval de Dolbeau.[^9] On trouve cependant plusieurs images qui sont datées de 1962 donc on peut voir une parade avec de drôles de personnages qui déambulaient dans les rues.
 
@@ -82,7 +80,7 @@ On annonce finalement la programmation à la fin décembre. Le carnaval sera ouv
 
 ### 1964
 
-{% include figure.html filename="/ressources/dolbeau/image_7_1964-1_progres_du_saguenay_31_decembre_1963_page_9.png" figcaption="[^Image 7]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_7_1964-1_progres_du_saguenay_31_decembre_1963_page_9.png" figcaption="Les prix pour les plus beaux monuments [^Image7]" class="" %}
 
 Le cinquième Carnaval est annoncé dès décembre 1963 avec un concours de monuments de glace pour le Carnaval avec de nombreux prix selon les catégories: personnages, animaux, monuments divers et décorations. On dit aussi que la rue qui aura le plus de monuments remportera un certificat spécial. On invite encore les gens de Dolbeau à conserver leurs décorations des fêtes pour «donner un cachet tout à fait spécial à ces réjouissances carnavalesques». [^17]  Le 3 février, on parle d'une soirée d'amateurs de niveau régional avec plusieurs catégories: instrument, chant ou danse et des prix en argent à remporter.[^18]
 
@@ -91,7 +89,7 @@ On  annonce aussi un bal à la salle de l’O.T.J. en spécifiant la tenue appro
 
 ### 1965
 
-{% include figure.html filename="/ressources/dolbeau/image_8_1965-3_progres-dimanche_24_janvier_1965_page_30.jpg" figcaption="[^Image8]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_8_1965-3_progres-dimanche_24_janvier_1965_page_30.jpg" figcaption="Le retour de Bonhomme annoncé[^Image8]" class="" %}
 
 Le Carnaval est annoncé du 27 janvier au 3 mars, soit la plus longue période jamais vue pour les festivités.[^20] On ouvre les festivités avec l'arrivée du «pittoresque Bonhomme Carnaval» et une parade avec «une longue flotte de ces «lutins des neiges», les populaires Ski-doos, aussi lestes que tumultueux.»  On allait ensuite présenter les cinq duchesses lors d'une soirée récréative dans la salle de l'O.T.J.[^21]
 
@@ -99,9 +97,9 @@ Le Carnaval est annoncé du 27 janvier au 3 mars, soit la plus longue période j
 
 {% include figure.html filename="/ressources/dolbeau/image_9_1973_le_lac-saint-jean_14_mars_1973_page_10.jpg" figcaption="[^Image9]" class="" %}
 
-Je n'ai rien pu trouvé sur le Carnaval de Dolbeau après cette édition de 1965 dans les médias écrits. En 1973, un Carnaval du Bel Âge a lieu au Club de l'Amitié de Dolbeau. Les 5 et 6 mars, plusieurs activités eurent lieu: cartes, petuches, poches et dards. Des prix furent donnés aux gagnants de chaque catégorie. [^22]En 1982, on parle du Carnaval dans le comté de Roberval, mais sans plus de détails.[^23]
+Je n'ai rien pu trouvé sur le Carnaval de Dolbeau après cette édition de 1965 dans les médias écrits. En 1973, un Carnaval du Bel Âge a lieu au Club de l'Amitié de Dolbeau. Les 5 et 6 mars, plusieurs activités eurent lieu: cartes, petuches, poches et dards. Des prix furent donnés aux gagnants de chaque catégorie.[^22] En 1982, on parle du Carnaval dans le comté de Roberval, mais sans plus de détails.[^23]
 
-{% include figure.html filename="/ressources/dolbeau/image_10_1982_le_quotidien_17_fevrier_1982_page_3.jpg" figcaption="[^Image10]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_10_1982_le_quotidien_17_fevrier_1982_page_3.jpg" figcaption="La seule mention du Carnaval de 1982 que j'ai pu trouver[^Image10]" class="" %}
 
 ## Le Festineige
 
@@ -110,7 +108,7 @@ Je n'ai rien pu trouvé sur le Carnaval de Dolbeau après cette édition de 1965
 {% include figure.html filename="/ressources/dolbeau/fn2_2000_le_quotidien_6_mars_2000_page_3.jpg" figcaption="Du basket-ball des neiges[^FN1]" class="" %}
 </div>
 
-En 2000, a lieu le premier Festineige de Dolbeau-Mistassini. Plus de 5000 personnes visitèrent pendant la fin de semaine d'activités soit de la glissade, des randonnées en cheval, du traîneau à chien, des dégustations de sucre d'érable. La température a empêché les activités prévues sur la patinoire.[^24] Le tout est animé par une équipe professionnelle de l'entreprise Formaction et le budget total est de 15 000$. Beaucoup des activités se passaient en ville. [^FN1] Les festivités ont lieu depuis ce temps au centre plein air Do-Mi-Ski et une mascotte d'ours polaire a remplacé le Faux Bonhomme.
+En 2000, a lieu le premier Festineige de Dolbeau-Mistassini. Plus de 5000 personnes visitèrent pendant la fin de semaine d'activités soit de la glissade, des randonnées en cheval, du traîneau à chien, des dégustations de sucre d'érable. La température a empêché les activités prévues sur la patinoire.[^24] Le tout est animé par une équipe professionnelle de l'entreprise Formaction et le budget total est de 15 000$. Beaucoup des activités se passaient en ville.[^FN1] Les festivités ont lieu depuis ce temps au centre plein air Do-Mi-Ski et une mascotte d'ours polaire a remplacé le Faux Bonhomme.
 
 {% include figure.html filename="/ressources/dolbeau/fn2_2023_nouvelle_mascotte_dominour.jpg" figcaption="La mascotte Dominour [^2]" class="" %}
 
@@ -136,17 +134,22 @@ Il y a sept duchesses: Jacqueline Chiquette, Louise Bergeron, Pauline Lapointe, 
 
 ### La cour de 1961
 
-{% include figure.html filename="/ressources/dolbeau/cr4_1961-4_progres_du_saguenay_28_octobre_1960_page_11.jpg" figcaption="La reine de l'année précédante qui invite les jeunes femmes à s'inscrire pour devenir duchesse[^CR4]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/cr4_1961-4_progres_du_saguenay_28_octobre_1960_page_11.jpg" figcaption="La reine de l'année précédante qui invite les jeunes femmes à s'inscrire pour devenir duchesse[^CR4]" class="float right" %}
 
 La reine méritera un trophée, une somme de 100$ et une montre d'une valeur de 200$ tandis que les duchesses recevront une photographie de couleur et l'habillement qu'elles doivent porter pour le couronnement: une Canadienne et un pantalon d'hiver.  «Contrairement à l'an dernier, les pantalons cette année seront rouges au lieu de noirs alors que la Canadienne demeurera ce qu'elle était, à savoir blanche.»[^28]
 
-«D'ici le 12 février prochain, une période d'activité intense sera fournie par chacune de ces duchesses. Si le programme est chargé amplement au cours du carnaval qui se tiendra dans la semaine du 5 février au 12, les activités ne manqueront pas d'ici là. La vente des billets demandera un effort constant et les jeunes filles ne devront pas manquer malgré cela les différentes manifestations. Il y aura en premier lieu l'arrivée de Bonhomme Carnaval, ensuite la soirée de chacune des duchesses, le tour du Lac-Saint-Jean, la présentation à la télévision de Jonquière... et la fin de cette première étape, l'élection de la Reine le 31 janvier à huit heures et trente du soir. Trois ou quatre jours de repos et ce sera la semaine de la grande festivité, soit du 5 au 12 février.»[^28]
+*D'ici le 12 février prochain, une période d'activité intense sera fournie par chacune de ces duchesses. Si le programme est chargé amplement au cours du carnaval qui se tiendra dans la semaine du 5 février au 12, les activités ne manqueront pas d'ici là. La vente des billets demandera un effort constant et les jeunes filles ne devront pas manquer malgré cela les différentes manifestations. Il y aura en premier lieu l'arrivée de Bonhomme Carnaval, ensuite la soirée de chacune des duchesses, le tour du Lac-Saint-Jean, la présentation à la télévision de Jonquière... et la fin de cette première étape, l'élection de la Reine le 31 janvier à huit heures et trente du soir. Trois ou quatre jours de repos et ce sera la semaine de la grande festivité, soit du 5 au 12 février.*[^28]
+>>>>>>> main
 
 {% include figure.html filename="/ressources/dolbeau/cr5_1961-9_la_presse_5_janvier_1961_page_30.jpg" figcaption="La seule fois où on a des informations détaillées sur les duchesses [^CR5]" class="" %}
 
 ### La cour de 1962
 
+<<<<<<< HEAD
 La reine de 1962 était Louise Hamel[^29].
+=======
+La reine de 1962 était Louise Hamel.[^29]
+>>>>>>> main
 
 ### La cour de 1963
 
@@ -154,7 +157,7 @@ On sait que sept duchesses se présentent[^29]. Cette année-là, chaque duchess
 
 ### La cour de 1965
 
-On apprend que le nombre de duchesses sera réduit à 5. [^30] C'est la dernière source que j'ai ou trouver où on mentionne la cour royale.
+On apprend que le nombre de duchesses sera réduit à 5.[^30] C'est la dernière source que j'ai ou trouver où on mentionne la cour royale.
 
 ## Bonhomme
 
@@ -165,7 +168,7 @@ On voit Bonhomme qu'entre 1960 à 1962. On a peu de bonnes images de lui donc il
 {% include figure.html filename="/Users/annie/Library/Mobile\ Documents/com\~apple\~CloudDocs/Dossiers\ Annie\ Perso/Famille/Faux\ bonhomme/Faux\ bonhommes\ -\ articles/02_Région\ du\ Saguenay\ Lac\ St-Jean/Dolbeau\ 1960/B2\ 1960\ bonhomme\ hotel\ de\ ville\ copie.jpg" figcaption="Bonhomme Carnaval devant le deuxième hôtel de ville, à Dolbeau.
 Monsieur et Madame Jeffrey Laprise, à gauche, un ministre, et Jean-Noël Tremblay dans les années 1960.[^B2]" class="" %}
 
-«Grâce à cette innovation, notre bonhomme muet de l'an dernier pourra dorénavant crier «sa» joie, tout en incitant le public à participer activement aux différentes manifestations, dans le cadre du carnaval. Tout comme l'an dernier, le personnage à la "grosse tête" arrivera le 6 janvier, à 2 heures de l'après-midi, avec tout son bagage de joie et de gaieté.»[^31]
+*Grâce à cette innovation, notre bonhomme muet de l'an dernier pourra dorénavant crier «sa» joie, tout en incitant le public à participer activement aux différentes manifestations, dans le cadre du carnaval. Tout comme l'an dernier, le personnage à la "grosse tête" arrivera le 6 janvier, à 2 heures de l'après-midi, avec tout son bagage de joie et de gaieté.*[^31]
 
 {% include figure.html filename="/ressources/dolbeau/b3_1962_bonhomme.jpg" figcaption="Bonhomme bien entouré [^B3]" class="" %}
 
