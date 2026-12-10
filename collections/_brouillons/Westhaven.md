@@ -9,12 +9,12 @@ publication:
 # Bonhomme Westhaven
 
 - **École:** Westhaven
-- **Commission, centre scolaire:** Grande Yellowhead Public School Division
-- **Ville/Municipalité:** Edson
+- **Centre scolaire:** Grande Yellowhead Public School Division
+- **Ville:** Edson
 - **Province:** Alberta
 - **Statut:** Actif
 - **Dates:** 2017 à aujourd'hui
-- **Nombre d’éditions:** Inconnu
+- **Nombre d’éditions:** 10
 - **Nombre de bonhommes:** 1
 
 {% include figure.html filename="/ressources/westhaven/00_carte.png" figcaption="L'école Westhaven est située à Edson en Alberta, une ville de 8 000 personnes à proximité de l'autoroute Yellowhead." class="" %}
@@ -25,8 +25,8 @@ La première mention d'un Carnaval est en 2017. On mentionne une assemblée pour
 
 On trouve les premières photos de Bonhomme et du Carnaval en 2019. La semaine est lancée avec l'assemblée où on explique l'histoire du Carnaval de Québec. Toute la semaine, les jeunes peuvent remporter des prix en répondant à la question du jour. 
 
-{% include figure.html filename="/ressources/westhaven/2019_question_du_jour.jpg"" figcaption="" class="" %}
 <!-- carrousel -->
+{% include figure.html filename="/ressources/westhaven/2019_question_du_jour.jpg"" figcaption="" class="" %}
 {% include figure.html filename="/ressources/westhaven/2020_questions.jpg" figcaption="" class="" %}
 {% include figure.html filename="/ressources/westhaven/2020_promo.jpg" figcaption="Les prix que les jeunes peuvent remporter en répndant à la question du jour. On voit des porte-clef, livre de coloriage ou aimant à frigo du Carnaval de Québec" class="" %}
 {% include figure.html filename="/ressources/westhaven/2020_effigies.jpg" figcaption="Les gagnants de la question du jour" class="" %}
