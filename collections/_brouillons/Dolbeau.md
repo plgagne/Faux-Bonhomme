@@ -139,17 +139,12 @@ Il y a sept duchesses: Jacqueline Chiquette, Louise Bergeron, Pauline Lapointe, 
 La reine méritera un trophée, une somme de 100$ et une montre d'une valeur de 200$ tandis que les duchesses recevront une photographie de couleur et l'habillement qu'elles doivent porter pour le couronnement: une Canadienne et un pantalon d'hiver.  «Contrairement à l'an dernier, les pantalons cette année seront rouges au lieu de noirs alors que la Canadienne demeurera ce qu'elle était, à savoir blanche.»[^28]
 
 *D'ici le 12 février prochain, une période d'activité intense sera fournie par chacune de ces duchesses. Si le programme est chargé amplement au cours du carnaval qui se tiendra dans la semaine du 5 février au 12, les activités ne manqueront pas d'ici là. La vente des billets demandera un effort constant et les jeunes filles ne devront pas manquer malgré cela les différentes manifestations. Il y aura en premier lieu l'arrivée de Bonhomme Carnaval, ensuite la soirée de chacune des duchesses, le tour du Lac-Saint-Jean, la présentation à la télévision de Jonquière... et la fin de cette première étape, l'élection de la Reine le 31 janvier à huit heures et trente du soir. Trois ou quatre jours de repos et ce sera la semaine de la grande festivité, soit du 5 au 12 février.*[^28]
->>>>>>> main
 
 {% include figure.html filename="/ressources/dolbeau/cr5_1961-9_la_presse_5_janvier_1961_page_30.jpg" figcaption="La seule fois où on a des informations détaillées sur les duchesses [^CR5]" class="" %}
 
 ### La cour de 1962
 
-<<<<<<< HEAD
 La reine de 1962 était Louise Hamel[^29].
-=======
-La reine de 1962 était Louise Hamel.[^29]
->>>>>>> main
 
 ### La cour de 1963
 
