@@ -175,6 +175,8 @@ Monsieur et Madame Jeffrey Laprise, à gauche, un ministre, et Jean-Noël Trembl
 
 En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Lessards. On a même un disque sur ce vers d'oreille, le Chant du Carnaval, à Dolbeau».[^2]
 
+{% include object.html type="audio" filename="/ressources/dolbeau/c1-_chanson_du_carnaval_du_lac-saint-jean_dolbeau.mp3" figcaption="[^32]" class="" %}
+
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
@@ -185,33 +187,45 @@ En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Les
 >Allez vers les tempêtes (?)\
 >Dolbeau s'épanouie
 >
->**Refrain**
+>Carnaval oui Carnaval\
+>Soyons tous du Festival\
+>Carnaval oui Carnaval\
+>Vive le air hivernal
 >
 >Dans les rues de la ville\
 >On entends les grelots\
 >Joignons nous à la ville\
 >Sortons dans les traineaux
 >
->**Refrain**
+>Carnaval oui Carnaval\
+>Soyons tous du Festival\
+>Carnaval oui Carnaval\
+>Vive le air hivernal
 >
 >Dans son palais de glace\
 >Notre Bonhomme tout blanc\
 >Et maitre de la glace\
 >Des petits et des grands
 >
->**Refrain**
+>Carnaval oui Carnaval\
+>Soyons tous du Festival\
+>Carnaval oui Carnaval\
+>Vive le air hivernal
 >
 >De nos jolies duchesses\
 >et de sa majesté\
 >Proclamons la noblesse\
 >Acclamons la beauté
 >
->**Refrain**\
->**Refrain**
-
-/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/02_Région du Saguenay Lac St-Jean/Dolbeau 1960/C1- Chanson du Carnaval du Lac-Saint-Jean (Dolbeau).mp3
-
-[^32]
+>Carnaval oui Carnaval\
+>Soyons tous du Festival\
+>Carnaval oui Carnaval\
+>Vive le air hivernal
+>
+>Carnaval oui Carnaval\
+>Soyons tous du Festival\
+>Carnaval oui Carnaval\
+>Vive le air hivernal
 
 ## Conclusion
 
