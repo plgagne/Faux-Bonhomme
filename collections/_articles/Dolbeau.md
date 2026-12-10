@@ -3,6 +3,9 @@ Manquablement: "Ayoye s'il-vous-plaît"
 slug: dolbeau
 title: "Dolbeau"
 adresse: 1100 Boul. Wallberg, Dolbeau-Mistassini, QC G8L 1G7
+tag: saguenay-lac-saint-jean
+publication: 2026-12-09
+published: true
 ---
 # Bonhomme Dolbeau
 
