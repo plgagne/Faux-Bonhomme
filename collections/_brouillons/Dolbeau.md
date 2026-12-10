@@ -63,11 +63,11 @@ J'ai trouvé peu de sources pour l'édition 1962. En décembre 1961, on annonce 
 
 ### 1963
 
-Le comité de communications du Carnaval revient en force dès septembre de 1962 pour annoncer l'édition de 1963. On annonce sept comités et plus de cinquante personnes pour organiser les festivités de cette année-là: le comité de Publicité, le comité responsable des duchesses, le comité des monuments et décorations, le comité d'articles souvenirs, le comité de la parade, mascarade et couronnement et finalement le comité des programmes récréatif. [^10]
+Le comité de communications du Carnaval revient en force dès septembre de 1962 pour annoncer l'édition de 1963. On annonce sept comités et plus de cinquante personnes pour organiser les festivités de cette année-là: le comité de Publicité, le comité responsable des duchesses, le comité des monuments et décorations, le comité d'articles souvenirs, le comité de la parade, mascarade et couronnement et finalement le comité des programmes récréatif.[^10]
 
 {% include figure.html filename="/ressources/dolbeau/image_6_1963-1_le_lac-saint-jean_12_septembre_1962_page_10.jpg" figcaption="[^Image6]" class="" %}
 
-On annonce aussi un journal qui détaillera le programme des activités, mais aussi qui parle des attractions autour de la ville. [^11]
+On annonce aussi un journal qui détaillera le programme des activités, mais aussi qui parle des attractions autour de la ville.[^11]
 
 En novembre 1962, on annonce qu'une charte a été accordée au Carnaval du Lac-Saint-Jean inc. Ainsi, le Carnaval de Dolbeau change de nom et a désormais six articles qui officialisent sa mission:
 
@@ -78,7 +78,7 @@ En novembre 1962, on annonce qu'une charte a été accordée au Carnaval du Lac-
 5. Favoriser, aider les organisations sportives, philanthropiques, charitables, culturelles ou nationales.
 6. Les pouvoirs de l'organisation ne comprennent pas celui de permettre la pratique des jeux de hasard ou des jeux mixtes de hasard et d'habileté.[^12]
 
-On annonce finalement la programmation à la fin décembre. Le carnaval sera ouvert le 6 janvier avec l'arrivée officielle de Bonhomme Carnaval sur le terrain du parc Sainte-Thérèse de Dolbeau suivi d’une soirée récréative où on voulait présenter les sept duchesses. [^13] On trouve aussi du hockey, les soirées récréatives chapeautées par chaque duchesse, des courses en raquette, en ski, en skidoo, un concours de sciottes régional, une visite des malades à l'Hôtel-Dieu Sacré-Cœur, une journée pour les enfants. Puis le 13 février, on annonce la reine lors d'une soirée. La dernière journée du Carnaval est le dimanche 17 février avec une parade, une réception civique, le couronnement de la reine et un souper canadien.[^14] On parle aussi de la venue du «grand folkloriste canadien», Jacques Labrecque.[^15] Il a présenté «un monumental tour de chant» et des scènes du film «La conquête de l'Ouest». [^16]
+On annonce finalement la programmation à la fin décembre. Le carnaval sera ouvert le 6 janvier avec l'arrivée officielle de Bonhomme Carnaval sur le terrain du parc Sainte-Thérèse de Dolbeau suivi d’une soirée récréative où on voulait présenter les sept duchesses.[^13] On trouve aussi du hockey, les soirées récréatives chapeautées par chaque duchesse, des courses en raquette, en ski, en skidoo, un concours de sciottes régional, une visite des malades à l'Hôtel-Dieu Sacré-Cœur, une journée pour les enfants. Puis le 13 février, on annonce la reine lors d'une soirée. La dernière journée du Carnaval est le dimanche 17 février avec une parade, une réception civique, le couronnement de la reine et un souper canadien.[^14] On parle aussi de la venue du «grand folkloriste canadien», Jacques Labrecque.[^15] Il a présenté «un monumental tour de chant» et des scènes du film «La conquête de l'Ouest».[^16]
 
 ### 1964
 
