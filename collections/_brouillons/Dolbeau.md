@@ -49,7 +49,7 @@ Selon les journaux de l'année suivante, cette édition aurait remporté un succ
 
 {% include figure.html filename="/ressources/dolbeau/image_3_1961-1_la_presse_19_octobre_1960_page_23.jpg" figcaption="[^Image3]" class="" %}
 
-On commence à parler de l'édition de 1961 dès le mois d'octobre. Plusieurs comités allaient être formés pour faciliter l'événement:  1- Parades, mascarades, couronnement; 2 - Monuments et décorations; 3 - Programme de la semaine du Carnaval; 4 - Comité des duchesses et de la reine. On parle aussi de l'intention de créer un programme-souvenir.[^6] Le Carnaval devait avoir lieu du 5 au 12 février. La programmation comprend de grandes parades, des courses de toutes sortes, une journée pour les enfants. Le boulevard Walbert fut décoré de milliers d'ampoules multicolores et de décorations de toutes sortes.[^7]
+On commence à parler de l'édition de 1961 dès le mois d'octobre. Plusieurs comités allaient être formés pour faciliter l'événement:  1:Parades, mascarades, couronnement, 2:Monuments et décorations; 3:Programme de la semaine du Carnaval, 4:Comité des duchesses et de la reine. On parle aussi de l'intention de créer un programme-souvenir.[^6] Le Carnaval devait avoir lieu du 5 au 12 février. La programmation comprend de grandes parades, des courses de toutes sortes, une journée pour les enfants. Le boulevard Walbert fut décoré de milliers d'ampoules multicolores et de décorations de toutes sortes.[^7]
 
 ### 1962
 
@@ -260,12 +260,12 @@ Malgré le manque de sources numérisées, le portait que j'ai pu me faire du Ca
 [^29]: Le Lac-Saint-Jean, 27 décembre 1962 page 2
 [^30]: Le Lac-Saint-Jean, 23 décembre 1964, Cahier 2 page 2
 [^31]: La Presse, 9 décembre 1960, page 28
-[^32]: Société d'histoire et de généalogie Maria-Chapdelaine., P286 Fonds Manon Tremblay
+[^32]: Société d'histoire et de généalogie Maria-Chapdelaine, P286 Fonds Manon Tremblay
 [^Image1]: Progrès du Saguenay, 11 février 1960, page 4
 [^Image2]: Facebook
 [^Image3]: La Presse, 19 octobre 1960, page 23
-[^Image4]:  Société d'histoire et de généalogie Maria-Chapdelaine., P51 Fonds Louis-Philippe Moreau
-[^Image5]: SHGMC, P65 Fonds Louis-Philippe Moreau
+[^Image4]: Société d'histoire et de généalogie Maria-Chapdelaine,P51 Fonds Louis-Philippe Moreau
+[^Image5]: Société d'histoire et de généalogie Maria-Chapdelaine, P65 Fonds Louis-Philippe Moreau
 [^Image6]: Le Lac-Saint-Jean, 12 septembre 1962, page 10
 [^Image7]: Progrès du Saguenay, 31 décembre 1963 page 9
 [^Image8]: Progrès-dimanche, 24 janvier 1965, page 30
@@ -278,7 +278,7 @@ Malgré le manque de sources numérisées, le portait que j'ai pu me faire du Ca
 [^CR3]: Progrès du Saguenay, 24 février 1960, page 10
 [^CR4]: Progrès du Saguenay, 28 octobre 1960, page 11
 [^CR5]: La Presse, 6 février 1961, page 24
-[^B1]: Société d'histoire et de généalogie Maria-Chapdelaine., P65 Fonds Louis-Philippe Moreau
+[^B1]: Société d'histoire et de généalogie Maria-Chapdelaine, P65 Fonds Louis-Philippe Moreau
 [^B2]: Société d'histoire et de généalogie Maria-Chapdelaine, P41 Fonds Exposition Si Dolbeau m'était contée(P41/B7/10,1)
-[^B3]: Société d'histoire et de généalogie Maria-Chapdelaine., P65 Fonds Louis-Philippe Moreau
+[^B3]: Société d'histoire et de généalogie Maria-Chapdelaine, P65 Fonds Louis-Philippe Moreau
 [^B4]: La Presse, 13 janvier 1961, page 24
