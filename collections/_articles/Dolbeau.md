@@ -14,7 +14,7 @@ published: true
 - **Région:** Saguenay-Lac-St-Jean
 - **Province:** Québec
 - **Statut:** Inactif
-- **Dates:** 1955 à 1992
+- **Dates:** 1955 à 1982
 - **Nombre d’éditions:** inconnu
 - **Nombre de faux bonhommes différents:** 1
 
