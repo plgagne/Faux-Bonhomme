@@ -160,7 +160,7 @@ On apprend que le nombre de duchesses sera réduit à 5.[^30] C'est la dernière
 
 On voit Bonhomme qu'entre 1960 à 1962. On a peu de bonnes images de lui donc il est difficile de décerner ses caractéristiques physiques. Il a une petite tête et de larges épaules. Il a un habit une pièce blanche avec 4 boutons foncés et une ceinture fléchée. Il a une collerette fermée par un autre bouton. Sa tuque est très petite et ne couvre pas toute sa tête. Il a une seule oreille. Ses yeux sont parfaitement ronds et sa bouche est large. On dit de lui en décembre 1960 qu'il est «joufflu et bedonnant» et qu'il est l'attraction numéro 1 d'un carnaval. Cette année, Bonhomme allait gagner la faculté de parler comme on lui a imaginé un dispositif spécial.
 
-{% include figure.html filename="/Users/annie/Library/Mobile\ Documents/com\~apple\~CloudDocs/Dossiers\ Annie\ Perso/Famille/Faux\ bonhomme/Faux\ bonhommes\ -\ articles/02_Région\ du\ Saguenay\ Lac\ St-Jean/Dolbeau\ 1960/B2\ 1960\ bonhomme\ hotel\ de\ ville\ copie.jpg" figcaption="Bonhomme Carnaval devant le deuxième hôtel de ville, à Dolbeau.
+{% include figure.html filename="/ressources/dolbeau/b2_1960_bonhomme_hotel_de_ville_copie.jpg" figcaption="Bonhomme Carnaval devant le deuxième hôtel de ville, à Dolbeau.
 Monsieur et Madame Jeffrey Laprise, à gauche, un ministre, et Jean-Noël Tremblay dans les années 1960.[^B2]" class="" %}
 
 *Grâce à cette innovation, notre bonhomme muet de l'an dernier pourra dorénavant crier «sa» joie, tout en incitant le public à participer activement aux différentes manifestations, dans le cadre du carnaval. Tout comme l'an dernier, le personnage à la "grosse tête" arrivera le 6 janvier, à 2 heures de l'après-midi, avec tout son bagage de joie et de gaieté.*[^31]
