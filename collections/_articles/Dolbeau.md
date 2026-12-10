@@ -234,7 +234,7 @@ En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Les
 
 ## Conclusion
 
-Malgré le manque de sources numérisées, le portait que j'ai pu me faire du Carnaval de Dolbeau en est d'un qui tentaient d'être très professionnel. Malheureusement, les sources montrent peu qui étaient les humains qui le créait. On a peu d'informations sur la cour royale, sur les responsables et participants. Par contre, avec les photos des mascarades, la chanson et quelques sources, je ne peux imaginer que les festivités attiraient réellement des milliers de visiteurs.
+Malgré le manque de sources numérisées, le portait que j'ai pu me faire du Carnaval de Dolbeau en est d'un qui tentait d'être très professionnel. Malheureusement, les sources montrent peu qui étaient les humains qui le créait. On a peu d'informations sur la cour royale, sur les responsables et participants. Par contre, avec les photos des mascarades, la chanson et quelques sources, je peux imaginer que les festivités attiraient réellement des milliers de visiteurs.
 
 [^1]: Invitation, programme et chant, Carnaval de Dolbeau -- 1955. [Société d'Histoire et de Généalogie Maria-Chapdelaine. Collection Joseph-Albert Perron.](https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/chapdelaine/jor44a.html)
 [^2]: Le Carnaval d'hiver de Dolbeau, historique. 1960. [Société d'Histoire et de Généalogie Maria-Chapdelaine. Collection Laurent Tremblay.](https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/chapdelaine/lor38.htm)
