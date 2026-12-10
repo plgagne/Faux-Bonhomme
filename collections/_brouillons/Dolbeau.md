@@ -25,7 +25,7 @@ La première mention d'un Carnaval à Dolbeau est sur un document de 1955 des ar
 
 ## 1960
 
-{% include figure.html filename="/ressources/dolbeau/image_1_1960_progres_du_saguenay_11_fevrier_1960_page_4.jpg" figcaption="[^Image 1]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_1_1960_progres_du_saguenay_11_fevrier_1960_page_4.jpg" figcaption="[^Image1]" class="" %}
 
 Nous avons plusieurs sources pour l'édition de 1960, dont certaines se contredisent. On parle de cet événement comme le premier carnaval de cette ère moderne référant aux anciens comme n'ayant duré «que quelques hivers». Il aurait eu lieu du 21 au 26 février sous la présidence de François-Paul Boivin et sous l'égide de l'Oeuvre des Terrains de Jeux (O.T.J.). Ou alors du 21 au 28 février selon d'autres sources.
 
@@ -39,7 +39,7 @@ On annonce clairement les buts de ce Carnaval:
 
 Avant même sa tenue, on demande aux gens de la ville de laisser leurs décorations extérieures des fêtes le temps du Carnaval. On peut voir ce même genre d'appel aux citoyens dans d'autres carnavals comme à Pointe-Gatineau pour [leur premier Carnaval de 1966](/articles/pointe-gatineau)
 
-{% include figure.html filename="/ressources/dolbeau/image_2_1960_trophees_patinoire.jpg" figcaption="Carnaval de Dolbeau, remise de prix pour une course de raquettes : 1. Aldège Siméon; 3. Gabriel Kurtness; 4. Harry Kurtness; Marcel Duchesne (1960) (de gauche a droite)[^Image 2]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_2_1960_trophees_patinoire.jpg" figcaption="Carnaval de Dolbeau, remise de prix pour une course de raquettes : 1. Aldège Siméon; 3. Gabriel Kurtness; 4. Harry Kurtness; Marcel Duchesne (1960) (de gauche a droite)[^Image2]" class="" %}
 
 On fait aussi un appel pour la création de monuments de neige et de glace devant son domicile, mais on informe les gens qu’ils doivent contacter le comité chargé de cette section pour «éviter la répétition et obtenir plus de diversité»[^3] . Le tout doit être complété pour le 15 février et plusieurs prix auraient été distribués.
 
@@ -49,23 +49,23 @@ Selon les journaux de l'année suivante, cette édition aurait remporté un succ
 
 ### 1961
 
-{% include figure.html filename="/ressources/dolbeau/image_3_1961-1_la_presse_19_octobre_1960_page_23.jpg" figcaption="[^Image 3]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_3_1961-1_la_presse_19_octobre_1960_page_23.jpg" figcaption="[^Image3]" class="" %}
 
 On commence à parler de l'édition de 1961 dès le mois d'octobre. Plusieurs comités allaient être formés pour faciliter l'événement:  1- Parades, mascarades, couronnement; 2 - Monuments et décorations; 3 - Programme de la semaine du Carnaval; 4 - Comité des duchesses et de la reine. On parle aussi de l'intention de créer un programme-souvenir. [^6] Le Carnaval devait avoir lieu du 5 au 12 février. La programmation comprend de grandes parades, des courses de toutes sortes, une journée pour les enfants. Le boulevard Walbert fut décoré de milliers d'ampoules multicolores et de décorations de toutes sortes. [^7]
 
 ### 1962
 
-{% include figure.html filename="/ressources/dolbeau/image_4_1962_parade_coq.jpg" figcaption="Concours de costumes du Carnaval de Dolbeau, 1962 [^Image 4]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_4_1962_parade_coq.jpg" figcaption="Concours de costumes du Carnaval de Dolbeau, 1962 [^Image4]" class="" %}
 
 J'ai trouvé peu de sources pour l'édition 1962. En décembre 1961, on annonce «le clou du Carnaval de Dolbeau» soit une partie de hockey entre les employés de CKRS (la radio locale) et les organisateurs du Carnaval. On s'attendait à une foule record pour cet événement organisé pour ramasser des fonds pour une oeuvre de charité.  [^8] On parle aussi des Majorettes d'Alma qui firent une sortie officielle lors du Carnaval de Dolbeau.[^9] On trouve cependant plusieurs images qui sont datées de 1962 donc on peut voir une parade avec de drôles de personnages qui déambulaient dans les rues.
 
-{% include figure.html filename="/ressources/dolbeau/image_5_1962_parade.jpg" figcaption="Parade du Carnaval de Dolbeau, 1962[^Image 5]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_5_1962_parade.jpg" figcaption="Parade du Carnaval de Dolbeau, 1962[^Image5]" class="" %}
 
 ### 1963
 
 Le comité de communications du Carnaval revient en force dès septembre de 1962 pour annoncer l'édition de 1963. On annonce sept comités et plus de cinquante personnes pour organiser les festivités de cette année-là: le comité de Publicité, le comité responsable des duchesses, le comité des monuments et décorations, le comité d'articles souvenirs, le comité de la parade, mascarade et couronnement et finalement le comité des programmes récréatif. [^10]
 
-{% include figure.html filename="/ressources/dolbeau/image_6_1963-1_le_lac-saint-jean_12_septembre_1962_page_10.jpg" figcaption="[^Image 6]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_6_1963-1_le_lac-saint-jean_12_septembre_1962_page_10.jpg" figcaption="[^Image6]" class="" %}
 
 On annonce aussi un journal qui détaillera le programme des activités, mais aussi qui parle des attractions autour de la ville. [^11]
 
@@ -91,17 +91,17 @@ On  annonce aussi un bal à la salle de l’O.T.J. en spécifiant la tenue appro
 
 ### 1965
 
-{% include figure.html filename="/ressources/dolbeau/image_8_1965-3_progres-dimanche_24_janvier_1965_page_30.jpg" figcaption="[^Image 8]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_8_1965-3_progres-dimanche_24_janvier_1965_page_30.jpg" figcaption="[^Image8]" class="" %}
 
 Le Carnaval est annoncé du 27 janvier au 3 mars, soit la plus longue période jamais vue pour les festivités.[^20] On ouvre les festivités avec l'arrivée du «pittoresque Bonhomme Carnaval» et une parade avec «une longue flotte de ces «lutins des neiges», les populaires Ski-doos, aussi lestes que tumultueux.»  On allait ensuite présenter les cinq duchesses lors d'une soirée récréative dans la salle de l'O.T.J.[^21]
 
 ## Les années 70 et 80
 
-{% include figure.html filename="/ressources/dolbeau/image_9_1973_le_lac-saint-jean_14_mars_1973_page_10.jpg" figcaption="[^Image 9]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_9_1973_le_lac-saint-jean_14_mars_1973_page_10.jpg" figcaption="[^Image9]" class="" %}
 
 Je n'ai rien pu trouvé sur le Carnaval de Dolbeau après cette édition de 1965 dans les médias écrits. En 1973, un Carnaval du Bel Âge a lieu au Club de l'Amitié de Dolbeau. Les 5 et 6 mars, plusieurs activités eurent lieu: cartes, petuches, poches et dards. Des prix furent donnés aux gagnants de chaque catégorie. [^22]En 1982, on parle du Carnaval dans le comté de Roberval, mais sans plus de détails.[^23]
 
-{% include figure.html filename="/ressources/dolbeau/image_10_1982_le_quotidien_17_fevrier_1982_page_3.jpg" figcaption="[^Image 10]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/image_10_1982_le_quotidien_17_fevrier_1982_page_3.jpg" figcaption="[^Image10]" class="" %}
 
 ## Le Festineige
 
@@ -250,24 +250,24 @@ Malgré le manque de sources numérisées, le portait que j'ai pu me faire du Ca
 [^30]: Le Lac-Saint-Jean, 23 décembre 1964, Cahier 2 page 2
 [^31]: La Presse, 9 décembre 1960, page 28
 [^32]: Société d'histoire et de généalogie Maria-Chapdelaine., P286 Fonds Manon Tremblay
-[^Image 1]: Progrès du Saguenay, 11 février 1960, page 4
-[^Image 2]: Facebook
-[^Image 3]: La Presse, 19 octobre 1960, page 23
-[^Image 4]:  Société d'histoire et de généalogie Maria-Chapdelaine., P51 Fonds Louis-Philippe Moreau
-[^Image 5]: SHGMC, P65 Fonds Louis-Philippe Moreau
-[^Image 6]: Le Lac-Saint-Jean, 12 septembre 1962, page 10
-[^Image 7]: Progrès du Saguenay, 31 décembre 1963 page 9
-[^Image 8]: Progrès-dimanche, 24 janvier 1965, page 30
-[^Image 9]: Le Lac-Saint-Jean, 14 mars 1973, page 10
-[^Image 10]: Le Quotidien, 17 février 1982 page 3
+[^Image1]: Progrès du Saguenay, 11 février 1960, page 4
+[^Image2]: Facebook
+[^Image3]: La Presse, 19 octobre 1960, page 23
+[^Image4]:  Société d'histoire et de généalogie Maria-Chapdelaine., P51 Fonds Louis-Philippe Moreau
+[^Image5]: SHGMC, P65 Fonds Louis-Philippe Moreau
+[^Image6]: Le Lac-Saint-Jean, 12 septembre 1962, page 10
+[^Image7]: Progrès du Saguenay, 31 décembre 1963 page 9
+[^Image8]: Progrès-dimanche, 24 janvier 1965, page 30
+[^Image9]: Le Lac-Saint-Jean, 14 mars 1973, page 10
+[^Image10]: Le Quotidien, 17 février 1982 page 3
 [^FN1]: Le Quotidien, 6 mars 2000, page 3
 [^FN2]: Médias sociaux du Festineige
 [^CR1]: Couronnement de la reine du festival de Dolbeau (sans date). [Société d'histoire et de généalogie Maria-Chapdelaine. Fond Joseph-Albert Perron - Photographies.](https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/chapdelaine/jph44.htm)
 [^CR2]: Société d'histoire et de généalogie Maria-Chapdelaine
 [^CR3]: Progrès du Saguenay, 24 février 1960, page 10
-[^CR4];: Progrès du Saguenay, 28 octobre 1960, page 11
+[^CR4]: Progrès du Saguenay, 28 octobre 1960, page 11
 [^CR5]: La Presse, 6 février 1961, page 24
 [^B1]: Société d'histoire et de généalogie Maria-Chapdelaine., P65 Fonds Louis-Philippe Moreau
-[^B2]: Société d'histoire et de généalogie Maria-Chapdelaine, P41 Fonds Exposition i Si Dolbeau m'était contée » (P41/B7/10,1)
+[^B2]: Société d'histoire et de généalogie Maria-Chapdelaine, P41 Fonds Exposition Si Dolbeau m'était contée(P41/B7/10,1)
 [^B3]: Société d'histoire et de généalogie Maria-Chapdelaine., P65 Fonds Louis-Philippe Moreau
 [^B4]: La Presse, 13 janvier 1961, page 24
