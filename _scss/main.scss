@@ -183,6 +183,19 @@ hr {
   }
 }
 
+// Articles Table of Contents
+#toc {
+  list-style: none;
+  font-size: $font_medium;
+  padding-left: 0;
+  margin-bottom: 0;
+  @include boite_contour-arrondi;
+}
+
+#toc.li {
+  margin-left: 0;
+}
+
 // Media
 .figure,
 video,
