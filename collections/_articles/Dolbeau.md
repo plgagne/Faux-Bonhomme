@@ -158,7 +158,7 @@ On sait que sept duchesses se présentent[^29]. Cette année-là, chaque duchess
 
 ### La cour de 1965
 
-On apprend que le nombre de duchesses sera réduit à 5.[^30] C'est la dernière source que j'ai ou trouver où on mentionne la cour royale.
+On apprend que le nombre de duchesses sera réduit à 5.[^30] C'est la dernière source que j'ai pu trouver où on mentionne la cour royale.
 
 ## Bonhomme
 
