@@ -106,14 +106,13 @@ Je n'ai rien pu trouvé sur le Carnaval de Dolbeau après cette édition de 1965
 ## Le Festineige
 
 <div class="gallery">
-{% include figure.html filename="/ressources/dolbeau/fn_1_2000_le_quotidien_6_mars_2000_page_3.jpg" figcaption="Légende" class="" %}
-{% include figure.html filename="/ressources/dolbeau/fn2_2000_le_quotidien_6_mars_2000_page_3.jpg" figcaption="[^FN1]" class="" %}
-{% include figure.html filename="/ressources/dolbeau/emplacement_sur_le_disque" figcaption="[^FN1]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/fn_1_2000_le_quotidien_6_mars_2000_page_3.jpg" figcaption="Des jeunes qui s'amusent au Festineige[^FN1]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/fn2_2000_le_quotidien_6_mars_2000_page_3.jpg" figcaption="Du basket-ball des neiges[^FN1]" class="" %}
 </div>
 
 En 2000, a lieu le premier Festineige de Dolbeau-Mistassini. Plus de 5000 personnes visitèrent pendant la fin de semaine d'activités soit de la glissade, des randonnées en cheval, du traîneau à chien, des dégustations de sucre d'érable. La température a empêché les activités prévues sur la patinoire. [^24] Le tout est animé par une équipe professionnelle de l'entreprise Formaction et le budget total est de 15 000$. Beaucoup des activités se passaient en ville. [^FN1] Les festivités ont lieu depuis ce temps au centre plein air Do-Mi-Ski et une mascotte d'ours polaire a remplacé le Faux Bonhomme.
 
-{% include figure.html filename="/ressources/dolbeau/fn2_2023_nouvelle_mascotte_dominour.jpg" figcaption="[^2]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/fn2_2023_nouvelle_mascotte_dominour.jpg" figcaption="La mascotte Dominour [^2]" class="" %}
 
 ## Le palais de glace
 
@@ -143,7 +142,7 @@ La reine méritera un trophée, une somme de 100$ et une montre d'une valeur de 
 
 «D'ici le 12 février prochain, une période d'activité intense sera fournie par chacune de ces duchesses. Si le programme est chargé amplement au cours du carnaval qui se tiendra dans la semaine du 5 février au 12, les activités ne manqueront pas d'ici là. La vente des billets demandera un effort constant et les jeunes filles ne devront pas manquer malgré cela les différentes manifestations. Il y aura en premier lieu l'arrivée de Bonhomme Carnaval, ensuite la soirée de chacune des duchesses, le tour du Lac-Saint-Jean, la présentation à la télévision de Jonquière... et la fin de cette première étape, l'élection de la Reine le 31 janvier à huit heures et trente du soir. Trois ou quatre jours de repos et ce sera la semaine de la grande festivité, soit du 5 au 12 février.» [^28]
 
-{% include figure.html filename="/ressources/dolbeau/cr5_1961-9_la_presse_5_janvier_1961_page_30.jpg" figcaption="[^CR5]" class="" %}
+{% include figure.html filename="/ressources/dolbeau/cr5_1961-9_la_presse_5_janvier_1961_page_30.jpg" figcaption="La seule fois où on a des informations détaillées sur les duchesses [^CR5]" class="" %}
 
 ### La cour de 1962
 
