@@ -39,23 +39,23 @@ Avant même sa tenue, on demande aux gens de la ville de laisser leurs décorati
 
 {% include figure.html filename="/ressources/dolbeau/image_2_1960_trophees_patinoire.jpg" figcaption="Carnaval de Dolbeau, remise de prix pour une course de raquettes : 1. Aldège Siméon; 3. Gabriel Kurtness; 4. Harry Kurtness; Marcel Duchesne (1960) (de gauche a droite)[^Image2]" class="" %}
 
-On fait aussi un appel pour la création de monuments de neige et de glace devant son domicile, mais on informe les gens qu’ils doivent contacter le comité chargé de cette section pour «éviter la répétition et obtenir plus de diversité»[^3] . Le tout doit être complété pour le 15 février et plusieurs prix auraient été distribués.
+On fait aussi un appel pour la création de monuments de neige et de glace devant son domicile, mais on informe les gens qu’ils doivent contacter le comité chargé de cette section pour «éviter la répétition et obtenir plus de diversité»[^3]. Le tout doit être complété pour le 15 février et plusieurs prix auraient été distribués.
 
-Le Carnaval commence avec du hockey puis une parade où assistèrent près de 2000 personnes. Plusieurs chars allégoriques défilèrent dans la ville ainsi que la fanfare et des comédiens costumés. La parade se conclut devant l'aréna où l'ouverture officielle eut lieu devant 4000 personnes où on en profita pour annoncer la reine. Enfin, une soirée de danse de folklore à l'aréna eut lieu juste après le couronnement. [^4] La programmation comprend aussi du ballon-balai, du curling, du volley-ball sur patins, des danses autour du bûcher, un concert de la fanfare de Dolbeau, des danses sur le boulevard, des courses en bicyclettes, des courses en raquettes, une journée des enfants, des concours en patins et en ski, une mascarade pour les jeunes puis pour les adultes, un exploit de Paul Boafé, sauteur de baril canadien, des prestations du Patro de Jonquière. Il y a aussi une activité de patinage pour les gens mariés seulement. [^5]
+Le Carnaval commence avec du hockey puis une parade où assistèrent près de 2000 personnes. Plusieurs chars allégoriques défilèrent dans la ville ainsi que la fanfare et des comédiens costumés. La parade se conclut devant l'aréna où l'ouverture officielle eut lieu devant 4000 personnes où on en profita pour annoncer la reine. Enfin, une soirée de danse de folklore à l'aréna eut lieu juste après le couronnement.[^4] La programmation comprend aussi du ballon-balai, du curling, du volley-ball sur patins, des danses autour du bûcher, un concert de la fanfare de Dolbeau, des danses sur le boulevard, des courses en bicyclettes, des courses en raquettes, une journée des enfants, des concours en patins et en ski, une mascarade pour les jeunes puis pour les adultes, un exploit de Paul Boafé, sauteur de baril canadien, des prestations du Patro de Jonquière. Il y a aussi une activité de patinage pour les gens mariés seulement.[^5]
 
-Selon les journaux de l'année suivante, cette édition aurait remporté un succès presque complet à tous les points de vue, selon le président de ce Carnaval, Louis-Philippe Moreau. [^6]
+Selon les journaux de l'année suivante, cette édition aurait remporté un succès presque complet à tous les points de vue, selon le président de ce Carnaval, Louis-Philippe Moreau.[^6]
 
 ### 1961
 
 {% include figure.html filename="/ressources/dolbeau/image_3_1961-1_la_presse_19_octobre_1960_page_23.jpg" figcaption="[^Image3]" class="" %}
 
-On commence à parler de l'édition de 1961 dès le mois d'octobre. Plusieurs comités allaient être formés pour faciliter l'événement:  1- Parades, mascarades, couronnement; 2 - Monuments et décorations; 3 - Programme de la semaine du Carnaval; 4 - Comité des duchesses et de la reine. On parle aussi de l'intention de créer un programme-souvenir. [^6] Le Carnaval devait avoir lieu du 5 au 12 février. La programmation comprend de grandes parades, des courses de toutes sortes, une journée pour les enfants. Le boulevard Walbert fut décoré de milliers d'ampoules multicolores et de décorations de toutes sortes. [^7]
+On commence à parler de l'édition de 1961 dès le mois d'octobre. Plusieurs comités allaient être formés pour faciliter l'événement:  1- Parades, mascarades, couronnement; 2 - Monuments et décorations; 3 - Programme de la semaine du Carnaval; 4 - Comité des duchesses et de la reine. On parle aussi de l'intention de créer un programme-souvenir.[^6] Le Carnaval devait avoir lieu du 5 au 12 février. La programmation comprend de grandes parades, des courses de toutes sortes, une journée pour les enfants. Le boulevard Walbert fut décoré de milliers d'ampoules multicolores et de décorations de toutes sortes.[^7]
 
 ### 1962
 
 {% include figure.html filename="/ressources/dolbeau/image_4_1962_parade_coq.jpg" figcaption="Concours de costumes du Carnaval de Dolbeau en 1962 [^Image4]" class="" %}
 
-J'ai trouvé peu de sources pour l'édition 1962. En décembre 1961, on annonce «le clou du Carnaval de Dolbeau» soit une partie de hockey entre les employés de CKRS (la radio locale) et les organisateurs du Carnaval. On s'attendait à une foule record pour cet événement organisé pour ramasser des fonds pour une oeuvre de charité.  [^8] On parle aussi des Majorettes d'Alma qui firent une sortie officielle lors du Carnaval de Dolbeau.[^9] On trouve cependant plusieurs images qui sont datées de 1962 donc on peut voir une parade avec de drôles de personnages qui déambulaient dans les rues.
+J'ai trouvé peu de sources pour l'édition 1962. En décembre 1961, on annonce «le clou du Carnaval de Dolbeau» soit une partie de hockey entre les employés de CKRS (la radio locale) et les organisateurs du Carnaval. On s'attendait à une foule record pour cet événement organisé pour ramasser des fonds pour une oeuvre de charité.[^8] On parle aussi des Majorettes d'Alma qui firent une sortie officielle lors du Carnaval de Dolbeau.[^9] On trouve cependant plusieurs images qui sont datées de 1962 donc on peut voir une parade avec de drôles de personnages qui déambulaient dans les rues.
 
 {% include figure.html filename="/ressources/dolbeau/image_5_1962_parade.jpg" figcaption="Parade du Carnaval de Dolbeau, 1962[^Image5]" class="" %}
 
@@ -82,7 +82,7 @@ On annonce finalement la programmation à la fin décembre. Le carnaval sera ouv
 
 {% include figure.html filename="/ressources/dolbeau/image_7_1964-1_progres_du_saguenay_31_decembre_1963_page_9.png" figcaption="Les prix pour les plus beaux monuments [^Image7]" class="" %}
 
-Le cinquième Carnaval est annoncé dès décembre 1963 avec un concours de monuments de glace pour le Carnaval avec de nombreux prix selon les catégories: personnages, animaux, monuments divers et décorations. On dit aussi que la rue qui aura le plus de monuments remportera un certificat spécial. On invite encore les gens de Dolbeau à conserver leurs décorations des fêtes pour «donner un cachet tout à fait spécial à ces réjouissances carnavalesques». [^17]  Le 3 février, on parle d'une soirée d'amateurs de niveau régional avec plusieurs catégories: instrument, chant ou danse et des prix en argent à remporter.[^18]
+Le cinquième Carnaval est annoncé dès décembre 1963 avec un concours de monuments de glace pour le Carnaval avec de nombreux prix selon les catégories: personnages, animaux, monuments divers et décorations. On dit aussi que la rue qui aura le plus de monuments remportera un certificat spécial. On invite encore les gens de Dolbeau à conserver leurs décorations des fêtes pour «donner un cachet tout à fait spécial à ces réjouissances carnavalesques».[^17]  Le 3 février, on parle d'une soirée d'amateurs de niveau régional avec plusieurs catégories: instrument, chant ou danse et des prix en argent à remporter.[^18]
 
 On  annonce aussi un bal à la salle de l’O.T.J. en spécifiant la tenue appropriée:
 «Tous y sont invités. A cette occasion, les dames et les demoiselles porteront la robe longue, qu'elle soit de coton, de dentelle ou de chiffon pourvu qu'elle soit longue elles seront admises Quant aux messieurs sortez votre «habit du dimanche, car ce sera la tenue de ville, et accompagnez ces jolies dames et demoiselles au bal que précèdera un vin d'honneur que servira la Reine du Carnaval.»[^19]
@@ -178,17 +178,17 @@ En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Les
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
->Vive le air hivernal
+>Vive le grand air hivernal
 >
 >Dans ces beaux jours de fêtes\
 >Laissons las nos soucis\
->Allez vers les tempêtes (?)\
+>Allez vers les tempêtes [hic]\
 >Dolbeau s'épanouie
 >
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
->Vive le air hivernal
+>Vive le grand air hivernal
 >
 >Dans les rues de la ville\
 >On entends les grelots\
@@ -198,7 +198,7 @@ En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Les
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
->Vive le air hivernal
+>Vive le grand air hivernal
 >
 >Dans son palais de glace\
 >Notre Bonhomme tout blanc\
@@ -208,7 +208,7 @@ En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Les
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
->Vive le air hivernal
+>Vive le grand air hivernal
 >
 >De nos jolies duchesses\
 >et de sa majesté\
@@ -218,12 +218,12 @@ En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Les
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
->Vive le air hivernal
+>Vive le grand air hivernal
 >
 >Carnaval oui Carnaval\
 >Soyons tous du Festival\
 >Carnaval oui Carnaval\
->Vive le air hivernal
+>Vive le grand air hivernal
 
 ## Conclusion
 
