@@ -144,7 +144,7 @@ La reine méritera un trophée, une somme de 100$ et une montre d'une valeur de 
 
 ### La cour de 1962
 
-La reine de 1962 était Louise Hamel.[^29]
+La reine de 1962 était Louise Hamel[^29].
 
 ### La cour de 1963
 
