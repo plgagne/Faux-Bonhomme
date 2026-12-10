@@ -110,13 +110,13 @@ Je n'ai rien pu trouvé sur le Carnaval de Dolbeau après cette édition de 1965
 {% include figure.html filename="/ressources/dolbeau/fn2_2000_le_quotidien_6_mars_2000_page_3.jpg" figcaption="Du basket-ball des neiges[^FN1]" class="" %}
 </div>
 
-En 2000, a lieu le premier Festineige de Dolbeau-Mistassini. Plus de 5000 personnes visitèrent pendant la fin de semaine d'activités soit de la glissade, des randonnées en cheval, du traîneau à chien, des dégustations de sucre d'érable. La température a empêché les activités prévues sur la patinoire. [^24] Le tout est animé par une équipe professionnelle de l'entreprise Formaction et le budget total est de 15 000$. Beaucoup des activités se passaient en ville. [^FN1] Les festivités ont lieu depuis ce temps au centre plein air Do-Mi-Ski et une mascotte d'ours polaire a remplacé le Faux Bonhomme.
+En 2000, a lieu le premier Festineige de Dolbeau-Mistassini. Plus de 5000 personnes visitèrent pendant la fin de semaine d'activités soit de la glissade, des randonnées en cheval, du traîneau à chien, des dégustations de sucre d'érable. La température a empêché les activités prévues sur la patinoire.[^24] Le tout est animé par une équipe professionnelle de l'entreprise Formaction et le budget total est de 15 000$. Beaucoup des activités se passaient en ville. [^FN1] Les festivités ont lieu depuis ce temps au centre plein air Do-Mi-Ski et une mascotte d'ours polaire a remplacé le Faux Bonhomme.
 
 {% include figure.html filename="/ressources/dolbeau/fn2_2023_nouvelle_mascotte_dominour.jpg" figcaption="La mascotte Dominour [^2]" class="" %}
 
 ## Le palais de glace
 
-En 1961, on parle d'un palais de glace sans grands détails outre que la Ville se charge de sa construction. [^7]  En 1963, on annonce l'érection d'un palais de glace de 56 pieds de largeur, 32 pieds de profondeur et 20 pieds de hauteur. On dit que ce sera le plus vaste jamais érigé dans la région. On a même prévu des cellules pour «y incarcérer momentanément les personnes qui n'entretaient pas dans l'esprit du Carnaval.» Comme on voit à Québec.[^25]
+En 1961, on parle d'un palais de glace sans grands détails outre que la Ville se charge de sa construction.[^7]  En 1963, on annonce l'érection d'un palais de glace de 56 pieds de largeur, 32 pieds de profondeur et 20 pieds de hauteur. On dit que ce sera le plus vaste jamais érigé dans la région. On a même prévu des cellules pour «y incarcérer momentanément les personnes qui n'entretaient pas dans l'esprit du Carnaval.» Comme on voit à Québec.[^25]
 
 ## La cour royale
 
@@ -124,13 +124,13 @@ En 1961, on parle d'un palais de glace sans grands détails outre que la Ville s
 
 ### La cour de 1959
 
-En 1959, plusieurs jeunes femmes se battent pour le titre de reine au Carnaval dont Lucienne Lemieux, 18 ans, Céline Tremblay, 19 ans, Céline Boudreault, 19 ans, Colombe Simard, 19 ans, Claudette Trottier, 18 ans, Fabienne Gauthier, 18 ans et Ghislaine Caouette, 18 ans. Le couronnement a lieu le 21 février pendant une grande soirée sportive à l'aréna de Dolbeau.[^26] Une des Céline est devenue reine sous le nom de Céline Première (mais on ne sait pas laquelle). [^27]
+En 1959, plusieurs jeunes femmes se battent pour le titre de reine au Carnaval dont Lucienne Lemieux, 18 ans, Céline Tremblay, 19 ans, Céline Boudreault, 19 ans, Colombe Simard, 19 ans, Claudette Trottier, 18 ans, Fabienne Gauthier, 18 ans et Ghislaine Caouette, 18 ans. Le couronnement a lieu le 21 février pendant une grande soirée sportive à l'aréna de Dolbeau.[^26] Une des Céline est devenue reine sous le nom de Céline Première (mais on ne sait pas laquelle).[^27]
 
 ### La cour de 1960
 
 {% include figure.html filename="/ressources/dolbeau/cr2_reine_1960.jpg" figcaption="Gisèle Nadeau qui couronne Claudette Trottier, la reine du Carnaval de Dolbeau[^CR2]" class="" %}
 
-Il y a sept duchesses: Jacqueline Chiquette, Louise Bergeron, Pauline Lapointe, Claudette Lavoie, Gisèle Poulin, Yolande Savard et Ginette Trottier. On parle d'un comité qui a été mis sur pied pour diriger, veiller sur les duchesses, mais aussi faciliter la vente de billets. On dit aussi que les duchesses doivent organiser avec ce comité leur soirée respective. La reine du Carnaval devait être couronnée le 31 janvier selon une source et le 21 février selon une autre. Ce fut finalement Claudette Trottier qui devient reine. [^27]
+Il y a sept duchesses: Jacqueline Chiquette, Louise Bergeron, Pauline Lapointe, Claudette Lavoie, Gisèle Poulin, Yolande Savard et Ginette Trottier. On parle d'un comité qui a été mis sur pied pour diriger, veiller sur les duchesses, mais aussi faciliter la vente de billets. On dit aussi que les duchesses doivent organiser avec ce comité leur soirée respective. La reine du Carnaval devait être couronnée le 31 janvier selon une source et le 21 février selon une autre. Ce fut finalement Claudette Trottier qui devient reine.[^27]
 
 {% include figure.html filename="/ressources/dolbeau/cr3_1960_progres_du_saguenay_24_fevrier_1960_page_10.jpg" figcaption="Le couronnement de la reine[^CR3]" class="" %}
 
@@ -138,15 +138,15 @@ Il y a sept duchesses: Jacqueline Chiquette, Louise Bergeron, Pauline Lapointe, 
 
 {% include figure.html filename="/ressources/dolbeau/cr4_1961-4_progres_du_saguenay_28_octobre_1960_page_11.jpg" figcaption="La reine de l'année précédante qui invite les jeunes femmes à s'inscrire pour devenir duchesse[^CR4]" class="" %}
 
-La reine méritera un trophée, une somme de 100$ et une montre d'une valeur de 200$ tandis que les duchesses recevront une photographie de couleur et l'habillement qu'elles doivent porter pour le couronnement: une Canadienne et un pantalon d'hiver.  «Contrairement à l'an dernier, les pantalons cette année seront rouges au lieu de noirs alors que la Canadienne demeurera ce qu'elle était, à savoir blanche.» [^28]
+La reine méritera un trophée, une somme de 100$ et une montre d'une valeur de 200$ tandis que les duchesses recevront une photographie de couleur et l'habillement qu'elles doivent porter pour le couronnement: une Canadienne et un pantalon d'hiver.  «Contrairement à l'an dernier, les pantalons cette année seront rouges au lieu de noirs alors que la Canadienne demeurera ce qu'elle était, à savoir blanche.»[^28]
 
-«D'ici le 12 février prochain, une période d'activité intense sera fournie par chacune de ces duchesses. Si le programme est chargé amplement au cours du carnaval qui se tiendra dans la semaine du 5 février au 12, les activités ne manqueront pas d'ici là. La vente des billets demandera un effort constant et les jeunes filles ne devront pas manquer malgré cela les différentes manifestations. Il y aura en premier lieu l'arrivée de Bonhomme Carnaval, ensuite la soirée de chacune des duchesses, le tour du Lac-Saint-Jean, la présentation à la télévision de Jonquière... et la fin de cette première étape, l'élection de la Reine le 31 janvier à huit heures et trente du soir. Trois ou quatre jours de repos et ce sera la semaine de la grande festivité, soit du 5 au 12 février.» [^28]
+«D'ici le 12 février prochain, une période d'activité intense sera fournie par chacune de ces duchesses. Si le programme est chargé amplement au cours du carnaval qui se tiendra dans la semaine du 5 février au 12, les activités ne manqueront pas d'ici là. La vente des billets demandera un effort constant et les jeunes filles ne devront pas manquer malgré cela les différentes manifestations. Il y aura en premier lieu l'arrivée de Bonhomme Carnaval, ensuite la soirée de chacune des duchesses, le tour du Lac-Saint-Jean, la présentation à la télévision de Jonquière... et la fin de cette première étape, l'élection de la Reine le 31 janvier à huit heures et trente du soir. Trois ou quatre jours de repos et ce sera la semaine de la grande festivité, soit du 5 au 12 février.»[^28]
 
 {% include figure.html filename="/ressources/dolbeau/cr5_1961-9_la_presse_5_janvier_1961_page_30.jpg" figcaption="La seule fois où on a des informations détaillées sur les duchesses [^CR5]" class="" %}
 
 ### La cour de 1962
 
-La reine de 1962 était Louise Hamel. [^29]
+La reine de 1962 était Louise Hamel[^29].
 
 ### La cour de 1963
 
