@@ -174,41 +174,41 @@ Monsieur et Madame Jeffrey Laprise, à gauche, un ministre, et Jean-Noël Trembl
 
 ## La chanson
 
-En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Lessards. On a même un disque sur ce vers d'oreille, le Chant du Carnaval, à Dolbeau».  [^2]
+En 1961, une chanson du Carnaval est composée par Georges Ouellet et Pierre Lessards. On a même un disque sur ce vers d'oreille, le Chant du Carnaval, à Dolbeau».[^2]
 
-(refrain)
-Carnaval oui Carnaval
-Soyons tous du Festival
-Carnaval oui Carnaval
-Vive le air hivernal
-
-Dans ces beaux jours de fêtes
-Laissons las nos soucis
-Allez vers les tempêtes (?)
-Dolbeau s'épanouie
-
-(refrain)
-
-Dans les rues de la ville
-On entends les grelots
-Joignons nous à la ville
-Sortons dans les traineaux
-
-(refrain)
-
-Dans son palais de glace
-Notre Bonhomme tout blanc
-Et maitre de la glace
-Des petits et des grands
-
-(refrain)
-
-De nos jolies duchesses
-et de sa majesté
-Proclamons la noblesse
-Acclamons la beauté
-
-(refrain*2)
+>Carnaval oui Carnaval\
+>Soyons tous du Festival\
+>Carnaval oui Carnaval\
+>Vive le air hivernal
+>
+>Dans ces beaux jours de fêtes\
+>Laissons las nos soucis\
+>Allez vers les tempêtes (?)\
+>Dolbeau s'épanouie
+>
+>**Refrain**
+>
+>Dans les rues de la ville\
+>On entends les grelots\
+>Joignons nous à la ville\
+>Sortons dans les traineaux
+>
+>**Refrain**
+>
+>Dans son palais de glace\
+>Notre Bonhomme tout blanc\
+>Et maitre de la glace\
+>Des petits et des grands
+>
+>**Refrain**
+>
+>De nos jolies duchesses\
+>et de sa majesté\
+>Proclamons la noblesse\
+>Acclamons la beauté
+>
+>**Refrain**\
+>**Refrain**
 
 /Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/02_Région du Saguenay Lac St-Jean/Dolbeau 1960/C1- Chanson du Carnaval du Lac-Saint-Jean (Dolbeau).mp3
 
