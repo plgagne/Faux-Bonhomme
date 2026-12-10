@@ -14,6 +14,7 @@ published: true
 - **Statut:** Inactif
 - **Dates:** 2021
 - **Nombre d’éditions:** 1
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/villa-angela/01_carte.png" figcaption="La résidence de Villa Angela se trouve à Chatham-Kent, une ville de 100 000 habitants dans le sud-ouest de l'Ontario." class="" %}
 

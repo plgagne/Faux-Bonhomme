@@ -17,6 +17,7 @@ published: true
 - **Statut :** Actif
 - **Dates :** 2023 à 2026
 - **Nombre d’éditions :** 4
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/hanoverheights/01_carte.png" figcaption="Hanover est en Ontario dans le comté de Grey. On y trouve moins de 8000 habitants. La ville de Hanover en Ontario a une proportion minime de francophones, soit seulement 0,6 %" class="" %}
 L’école Hanover Heights est une école avec les niveaux de la maternelle à la sixième année. Sans être une école d’immersion, les jeunes de la quatrième à la sixième année se réunissent chaque vendredi entre janvier et mars pour le «French club». C’est une autre école de la ville qui offre le programme d’immersion, soit la Danview public school, qui fête aussi son propre Carnaval.

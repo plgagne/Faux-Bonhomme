@@ -16,6 +16,7 @@ published: true
 - **Statut:** Actif
 - **Dates:** De 2017 à aujourd'hui
 - **Nombre d’éditions:** inconnu
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/st-augustin-garson/01_carte.png" figcaption="L'école Saint-Augustin est située à Garson qui est à une dizaine de kilomètres de Sudbury." class="" %}
 

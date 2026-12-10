@@ -14,8 +14,9 @@ published: true
 - **Ville/Municipalité:** Dashwood
 - **Province:** Ontario
 - **Statut:** Actif
-- **Dates:** 2014 à aujourd'hui (je n'ai pas trouvé de détails d'une édition en 2020, 2023 et 2024. L'édition de 2017 fut cancellée dû à la météo douce et au manque de neige)
+- **Dates:** 2014 à aujourd'hui (je n'ai pas trouvé de détails d'une édition en 2020, 2023 et 2024. L'édition de 2017 fut annulée dû à la météo douce et au manque de neige)
 - **Nombre d’éditions:** inconnu
+- **Nombre de faux bonhommes différents:** 3
 
 {% include figure.html filename="/ressources/stephencentral/01_carte.png" figcaption="Dashwood est situé au sud-ouest de l'Ontario à 50 kilomètres de London aux abords du Lac Huron" class="" %}
 

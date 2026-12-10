@@ -17,6 +17,7 @@ published: true
 - **Statut:** Inactif
 - **Dates:** 2025
 - **Nombre d’éditions:** 1
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/university-heights/01_carte.png" figcaption="L'école publique University Heights est située à London en Ontario à proximité de *University of Western Ontario*." class="" %}
 

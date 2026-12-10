@@ -16,6 +16,7 @@ published: true
 - **Statut :** Actif sous une autre forme
 - **Dates :** 1973 à 1997 et 2017 à aujourd'hui pour la version de l'école La Source
 - **Nombre d’éditions:**  Au moins 28
+- **Nombre de faux bonhommes différents:** 2
 
 {% include figure.html filename="/ressources/saint-maurice/01_carte.png" figcaption="La municipalité de Saint-Maurice est située à une vingtaine de kilomètres de Trois-Rivières." class="" %}
 

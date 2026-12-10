@@ -16,6 +16,7 @@ published: true
 - **Statut :** Actif
 - **Dates :** Fin janvier ou début février 2026
 - **Nombre d’éditions connues :** 1
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/all-saints/01_carte.png" figcaption="L'École All Saints est située à Whitby à proximité de Toronto" %}
 

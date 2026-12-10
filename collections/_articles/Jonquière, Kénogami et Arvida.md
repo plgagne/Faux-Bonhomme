@@ -16,6 +16,7 @@ published: true
 - **Statut:** non-actif
 - **Dates:** 1927 à 1988 en comptant tous les secteurs, 4 ans pour le Carnaval JAK
 - **Nombre d’éditions:** 4
+- **Nombre de faux bonhommes différents:** 3
 
 {% include figure.html filename="/ressources/jonquiere-kenogami-arvida/01_carte.png" figcaption="Jonquière, Kénogami et Arvida sont trois anciennes villes qui ont fusionnés en 1975 pour former la grande ville de Jonquière. Une autre fusion eu lieu en 2002 pour créer la ville de Saguenay" class="" %}
 

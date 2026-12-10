@@ -16,6 +16,7 @@ published: true
 - **Statut :** Inconnu
 - **Dates :** Février 2023
 - **Nombre d’éditions :** inconnu
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/st-stanislaus/01_prairies.png" figcaption="L'école catholique élémentaire Saint Stanislaus est située à Edmonton en Alberta" %}
 

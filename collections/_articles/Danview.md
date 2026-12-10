@@ -18,6 +18,7 @@ published: true
 - **Statut :** Actif
 - **Dates :** 2023 à aujourd'hui
 - **Nombre d’éditions :** 4
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/danview/01_carte.png" figcaption="Hanover est en Ontario dans le comté de Grey. On y trouve moins de 8000 habitants. La ville de Hanover en Ontario a une proportion minime de francophones, soit seulement 0,6 %." class="" %}
 

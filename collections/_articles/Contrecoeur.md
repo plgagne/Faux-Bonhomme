@@ -15,6 +15,7 @@ published: true
 - **Statut :** Dernière édition connue en 1988
 - **Dates :** 1959-1988 (non confirmé)
 - **Nombre d’éditions :** inconnu
+ **Nombre de faux bonhommes différents:** 3
 
 {% include figure.html filename="/ressources/contrecoeur/1_carte_quebec_bonhomme.png" figcaption="Contrecœur est en Montérégie à mi-chemin entre Sorel et Verchères[^1]" %}
 Le Carnaval de Contrecœur se démarque dans les années soixante avec leur programmation remplie de vedettes. Cette petite ville d’à peine 3000 habitants mise sur son Carnaval avec des noms connus pour attirer les touristes. Les sources sont cependant peu nombreuses. On trouve quelques articles entre 1960 et 1968. Puis presque rien. Le Carnaval aurait disparu entre 1988 et 2018.

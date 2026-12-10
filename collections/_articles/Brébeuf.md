@@ -17,6 +17,7 @@ published: true
 * **Statut**: Actif
 * **Date de début**: 1972
 * **Nombre d’éditions**: 53e pour 2026
+ **Nombre de faux bonhommes différents:** 3
 
 {% include figure.html filename="/ressources/brebeuf/2_carte_quebec_bonhomme.png" figcaption="Brébeuf est situé dans les Laurentides à 10 kilomètres de la ville de Mont-Tremblant" %}
 

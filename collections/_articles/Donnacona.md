@@ -16,6 +16,7 @@ published: true
 - **Statut :** non-actif
 - **Dates :** 1956
 - **Nombre d’éditions connues :** 1
+- **Nombre de faux bonhommes différents:** 3
 
 {% include figure.html filename="/ressources/donnacona/01_carte.png" figcaption="Donnacona est situé dans la MRC de Portneuf à une quarantaine de kilomètres de la ville de Québec" %}
 

@@ -14,6 +14,7 @@ published: true
 - **Statut :** Actif sous une nouvelle formule
 - **Dates :** 1946-1965, 1966-1975, 2019 à aujourd’hui
 - **Nombre d’éditions :** 10 pour 1966-1975
+- **Nombre de faux bonhommes différents:** 1
 
 {% include figure.html filename="/ressources/pointe-gatineau/image_1_carte.png" figcaption="L'ancienne ville de Pointe-Gatineau est en Outaouais[^1]" %}
 
