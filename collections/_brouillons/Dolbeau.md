@@ -218,7 +218,6 @@ Acclamons la beauté
 
 Malgré le manque de sources numérisées, le portait que j'ai pu me faire du Carnaval de Dolbeau en est d'un qui tentaient d'être très professionnel. Malheureusement, les sources montrent peu qui étaient les humains qui le créait. On a peu d'informations sur la cour royale, sur les responsables et participants. Par contre, avec les photos des mascarades, la chanson et quelques sources, je ne peux imaginer que les festivités attiraient réellement des milliers de visiteurs.
 
-Sources
 [^1]: Invitation, programme et chant, Carnaval de Dolbeau -- 1955. [Société d'Histoire et de Généalogie Maria-Chapdelaine. Collection Joseph-Albert Perron.](https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/chapdelaine/jor44a.html)
 [^2]: Le Carnaval d'hiver de Dolbeau, historique. 1960. [Société d'Histoire et de Généalogie Maria-Chapdelaine. Collection Laurent Tremblay.](https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/chapdelaine/lor38.htm)
 [^3]: Progrès du Saguenay, 13 janvier 1960, page 11
@@ -251,9 +250,6 @@ Sources
 [^30]: Le Lac-Saint-Jean, 23 décembre 1964, Cahier 2 page 2
 [^31]: La Presse, 9 décembre 1960, page 28
 [^32]: Société d'histoire et de généalogie Maria-Chapdelaine., P286 Fonds Manon Tremblay
-
-## Images
-
 [^Image 1]: Progrès du Saguenay, 11 février 1960, page 4
 [^Image 2]: Facebook
 [^Image 3]: La Presse, 19 octobre 1960, page 23
