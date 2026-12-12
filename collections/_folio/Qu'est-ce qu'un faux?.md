@@ -17,14 +17,14 @@ En 2026, beaucoup de carnavals ont laissé leurs faux bonhommes pour des personn
 Visuellement, un Faux Bonhomme doit avoir une ou plusieurs des caractéristiques ci-dessous:
 
 - Être blanc
-- Avoir des éléments spécifiques tels un couvre-chef, une écharpe ou une ceinture fléchée, généralement rouges.
+- Avoir des éléments spécifiques tels une tuque, une écharpe ou une ceinture fléchée, généralement rouge.
 - Présenter des similitudes visuelles avec le Bonhomme Carnaval de Québec
 - Avoir des boutons/pompons sur son torse
 
 Par exemple, un «bonhomme de neige» traditionnel avec un nez en carotte peut-il être considéré comme un Faux? S'il ne présente pas les autres caractéristiques ci-dessus, la réponse serait non. Même si Bonhomme Carnaval est dit : «fait de neige». Il est largement inspiré d'un bonhomme de neige, mais présente des caractéristiques physiques assez différentes pour ne pas être confondu pour un.
 
 {% include figure.html filename="/ressources/qu-est-ce-qu-un-faux/image_3_boischatel.png" figcaption="La mascotte de Boischatel en Neige à gauche qui n'entre pas dans la catégorie des faux bonhommes. Source: Ville de Boischatel [^3]" %}
-{% include figure.html filename="/ressources/qu-est-ce-qu-un-faux/image_4_lanoraie.jpg" figcaption="La mascotte du Carnaval de Lanoraie qui est un Faux Bonhomme dû à sa ceinture fléchée et sa tuque rouge. Source: Municipalité de Lanoraie [^4]" %}
+{% include figure.html filename="/ressources/qu-est-ce-qu-un-faux/image_4_lanoraie.jpg" figcaption="La mascotte du Carnaval de Lanoraie qui est un Faux Bonhomme dû à sa ceinture fléchée et sa tuque rouge. Source: Municipalité de Lanoraie [^4]"class="portrait" %}
 
 ## Sources des images
 
