@@ -90,7 +90,7 @@ Il porte comme costume une pièce blanche avec quatre boutons, et une collerette
 
 Malgré son Bonhomme avec une apparence un peu grotesque, le Carnaval de l’école Westhaven est dynamique, mais aussi très unique. Les personnes responsables ont beaucoup d’imagination et réussissent à créer des activités très créatives années après année.
 
-{% include figure.html filename="/ressources/westhaven/westhaven_elementary_school.mp4" figcaption="" class="" %}
+{% include object.html filename="/ressources/westhaven/westhaven_elementary_school.mp4" figcaption="" type="video" %}
 
 ## Sources des photos
 
