@@ -3,7 +3,7 @@ Manquablement: "Ayoye s'il-vous-plaît"
 slug: westhaven
 title: "Westhaven"
 adresse: 1205 Westhaven Drive, Edson, AB, Canada, T7E1S6
-tags: scolaire, alberta
+tags: scolaire, Alberta
 publication: 2026-12-14
 published: true
 ---
@@ -33,7 +33,7 @@ On trouve les premières photos de Bonhomme et du Carnaval en 2019. La semaine e
 {% include figure.html filename="/ressources/westhaven/2020_effigies.jpg" figcaption="Les gagnants de la question du jour" class="" %}
 <!-- fin-carrousel -->
 
-On voit plusieurs activités revenir dans les années suivantes, incluant des activités intérieures, comme des parades avec des faux bonhommes confectionnées par les différentes classes. Les créations sont toutes ingénieuses et adorables. On peut voir dans tous les bricolages et dans beaucoup d’aspects du Carnaval qu’il y a un effort mis sur la récupération et la créativité. Les châteaux en piles de denrées non périssables encouragent le don à un organisme de charité, mais aussi de sortir des sentiers battus pour réaliser des activités intéressantes de Carnaval.
+On voit plusieurs activités revenir dans les années suivantes, incluant des activités intérieures, comme des parades avec de faux bonhommes confectionnées par les différentes classes. Les créations sont toutes ingénieuses et adorables. On peut voir dans tous les bricolages et dans beaucoup d’aspects du Carnaval qu’il y a un effort mis sur la récupération et la créativité. Les châteaux en piles de denrées non périssables encouragent le don à un organisme de charité, mais aussi de sortir des sentiers battus pour réaliser des activités intéressantes de Carnaval.
 
 <div class="gallery">
 {% include figure.html filename="/ressources/westhaven/2023_copie_2.jpg " figcaption="La parade en 2023" class="portrait" %}
