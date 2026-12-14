@@ -125,8 +125,7 @@
 &lt;/div&gt;
 &lt;h2 id="conclusion"&gt;Conclusion&lt;/h2&gt;
 &lt;p&gt;Malgré son Bonhomme avec une apparence un peu grotesque, le Carnaval de l’école Westhaven est dynamique, mais aussi très unique. Les personnes responsables ont beaucoup d’imagination et réussissent à créer des activités très créatives années après année.&lt;/p&gt;
-&lt;figure class="figure "&gt;
-&lt;img class="figure_img" loading="lazy" src="/ressources/westhaven/westhaven_elementary_school.mp4" alt="" /&gt;
+&lt;figure class="figure"&gt;&lt;video src="/ressources/westhaven/westhaven_elementary_school.mp4" type="video/mp4" preload="metadata" controls="" loop=""&gt;&lt;/video&gt;
 &lt;/figure&gt;
 &lt;h2 id="sources-des-photos"&gt;Sources des photos&lt;/h2&gt;
 &lt;p&gt;Médias sociaux de l’école Westhaven&lt;/p&gt;
