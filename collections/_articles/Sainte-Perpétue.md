@@ -96,7 +96,7 @@ En 1984, Marie-Claude Chouinard est élue reine. Les autres duchesses sont Marl�
 
 ## Bonhomme
 
-{% include figure.html filename="/ressources/sainte-perpetue/sans_annee_origine_de_la_tete.jpg" figcaption="Selon la source, la la tête du Bonhomme Carnaval a été fait par Mme Georges Ouellet, barbier.[^1]" class="" %}
+{% include figure.html filename="/ressources/sainte-perpetue/sans_annee_origine_de_la_tete.jpg" figcaption="Selon ma source, la tête du Bonhomme Carnaval a été fait par Mme Georges Ouellet, barbier.[^1]" class="" %}
 
 On voit Bonhomme pour la première fois en 1966. Je n’ai pu trouver aucune photo en couleur de lui. Il a un costume pâle, une pièce avec 4 boutons et une collerette. Il porte une ceinture fléchée ainsi qu’une tuque avec un pompon. Il n’a pas d’embonpoint. Ses yeux sont peints sur sa tête avec des sourcils foncés en demi-lune. La personne qui porte le costume voit à travers le large sourire de Bonhomme sans grille ni mécanisme pour tenter de le dissimuler. Ses yeux parfaitement ronds lui donnent un air niais. Il est vu pour la dernière fois en 1984 et ne semble pas avoir changé.
 
