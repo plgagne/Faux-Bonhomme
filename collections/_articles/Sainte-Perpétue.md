@@ -3,6 +3,9 @@ Manquablement: "Ayoye s'il-vous-plaît"
 slug: sainte-perpetue
 title: "Sainte-Perpétue"
 adresse: 366, rue Principale Sud, Sainte-Perpétue QC G0R 3Z0
+tags: Chaudières-Appalaches, inactif
+publication: 2026-12-20
+published: true	
 ---
 # Bonhomme Sainte-Perpétue
 
