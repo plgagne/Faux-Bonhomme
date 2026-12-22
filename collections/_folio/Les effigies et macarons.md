@@ -6,6 +6,7 @@ adresse:
 tags:
 publication: 2026-12-01
 published: true
+weight: 3
 ---
 # Les effigies et macarons
 
