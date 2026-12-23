@@ -102,14 +102,14 @@ class MediaProcessor
     if system("magick", path, "-quality", "85", webp_path)
       log("webp", "#{File.basename(path)} -> #{File.basename(webp_path)}")
     else
-      log("error", "Échec de la conversion WebP: #{File.basename(path)}")
+      log("erreur", "Échec de la conversion WebP: #{File.basename(path)}")
     end
   end
 
   def process_files!
     puts "\n--- Étape 2: Renommer et optimiser (Cible: #{@media_dir}) ---"
     unless Dir.exist?(@media_dir)
-      log("error", "Directory not found: #{@media_dir}")
+      log("erreur", "Dossier non trouvé: #{@media_dir}")
       return
     end
 
