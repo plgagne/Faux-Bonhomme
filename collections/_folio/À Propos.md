@@ -7,13 +7,13 @@ weight: 1
 
 {% include figure.html filename="/ressources/a-propos/moi.jpg" class="float right" figcaption="En compagnie du vrai Bonhomme" %}
 
-Ce site se veut un répertoire des carnavals d'hiver, mais plus précisément de ceux qui ont leur «Faux Bonhomme» Carnaval. 
+Ce site se veut un répertoire des carnavals d'hiver, mais plus précisément de ceux qui ont leur «Faux Bonhomme» Carnaval.
 
-Depuis que je suis petite, la voix caverneuse de Bonhomme a marqué mon imaginaire, que ce soit dans les Bleu Poudre avec leur Bonhomme assommé à coups de poêlon ou au défilé de Limoilou quand j'étais enfant, Bonhomme représente de la magie dans un moment de l'année froid et dur. Chanter à tue-tête «Carnaval Mardi Gras» au défilé de la 3e avenue est un symbole tellement fort de ce qu'on est capable de créer pour affronter le mois le plus rude. L’histoire communautaire, l’histoire matérielle et immatérielle et l’ethnologie m’ont toujours intéressé. C’est pourquoi j’ai complété un baccalauréat en histoire à l’UQAC puis un baccalauréat en muséologie et patrimoines à l’UQO. J’ai travaillé plusieurs années en contexte patrimonial avant de changer de domaine. Mais l’histoire me manquait et je cherchais un projet à réaliser dans mes temps libres. 
+Depuis que je suis petite, la voix caverneuse de Bonhomme a marqué mon imaginaire, que ce soit dans les Bleu Poudre avec leur Bonhomme assommé à coups de poêlon ou au défilé de Limoilou quand j'étais enfant, Bonhomme représente de la magie dans un moment de l'année froid et dur. Chanter à tue-tête «Carnaval Mardi Gras» au défilé de la 3e avenue est un symbole tellement fort de ce qu'on est capable de créer pour affronter le mois le plus rude. L’histoire communautaire, l’histoire matérielle et immatérielle et l’ethnologie m’ont toujours intéressé. C’est pourquoi j’ai complété un baccalauréat en histoire à l’UQAC puis un baccalauréat en muséologie et patrimoines à l’UQO. J’ai travaillé plusieurs années en contexte patrimonial avant de changer de domaine. Mais l’histoire me manquait et je cherchais un projet à réaliser dans mes temps libres.
 
-J’ai décidé de consacrer mes recherches sur les faux bonhommes Carnaval. Ceux-ci sont arrivés plus tard dans ma vie. Ce sont des personnages à la fois attachants et absurdes, et même des fois grotesques. Même s'ils sont conçus pour avoir les mêmes caractéristiques que Bonhomme, on peut voir toute la créativité des gens qui les conçoivent. Je m'étonne toujours de voir la diversité possible sur ce même thème. Je constate aussi le manque de ressources et de recherche sur le sujet. Les carnavals sont des ouvrages d'amour et d'implication des citoyennes et citoyens qui les gardent en vie. Ainsi, j'espère pouvoir leur rendre honneur, mais aussi tenter de trouver une histoire commune au fil de mes recherches. 
+J’ai décidé de consacrer mes recherches sur les faux bonhommes Carnaval. Ceux-ci sont arrivés plus tard dans ma vie. Ce sont des personnages à la fois attachants et absurdes, et même des fois grotesques. Même s'ils sont conçus pour avoir les mêmes caractéristiques que Bonhomme, on peut voir toute la créativité des gens qui les conçoivent. Je m'étonne toujours de voir la diversité possible sur ce même thème. Je constate aussi le manque de ressources et de recherche sur le sujet. Les carnavals sont des ouvrages d'amour et d'implication des citoyennes et citoyens qui les gardent en vie. Ainsi, j'espère pouvoir leur rendre honneur, mais aussi tenter de trouver une histoire commune au fil de mes recherches.
 
-Le tout n’est pas fait pour se moquer des gens ayant créé ces mascottes et ces carnavals (mais on peut bien rire comme le sujet n'est pas si sérieux), mais pour apprécier ce drôle de phénomène des faux bonhommes qu’on trouve majoritairement chez les Québécois et les francophones hors Québec. 
+Le tout n’est pas fait pour se moquer des gens ayant créé ces mascottes et ces carnavals (mais on peut bien rire comme le sujet n'est pas si sérieux), mais pour apprécier ce drôle de phénomène des faux bonhommes qu’on trouve majoritairement chez les Québécois et les francophones hors Québec.
 
 {% include figure.html filename="/ressources/a-propos/a-propos.jpg" figcaption="Moi en rédaction sur le prochain article de Faux Bonhomme. Source: Carnaval de Brébeuf[^1]" class="float right" %}
 
@@ -28,7 +28,3 @@ Et bon Carnaval à tout le monde! Peu importe lequel!
 <p>— <cite>La duchesse de la recherche</cite></p>
 
 <video src="/ressources/404/404.mp4" autoplay loop></video>
-
-## Source des images
-
-[^1]: [Carnaval de Brébeuf](http://carnavaldebrebeuf.com).
