@@ -7,7 +7,7 @@ weight: 1
 
 {% include figure.html filename="/ressources/a-propos/moi.jpg" class="float right" figcaption="En compagnie du vrai Bonhomme" %}
 
-Je suis originaire du Saguenay, mais je réside en Outaouais, région riche de carnavals. L’histoire communautaire, l’histoire des femmes etl’ethnologie m’ont toujours intéressé. C’est pourquoi j’ai complété un baccalauréat en histoire à l’UQAC puis un baccalauréat en muséologie et patrimoines à l’UQO. J’ai travaillé plusieurs années en patrimoine avant de changer de domaine pour l’économie sociale. Mais la recherche historique me manquait et je cherchais un projet à réaliser dans mes temps libres. Mes critères: le sujet devait être léger, ludique, avec des sources abondantes et facilement consultables et devait se faire facilement à temps perdu. Les faux répondaient à tous ces critères.
+Je suis originaire du Saguenay, mais je réside en Outaouais, région riche de carnavals. L’histoire communautaire, l’histoire des femmes et l’ethnologie m’ont toujours intéressé. C’est pourquoi j’ai complété un baccalauréat en histoire à l’UQAC puis un baccalauréat en muséologie et patrimoines à l’UQO. J’ai travaillé plusieurs années en patrimoine avant de changer de domaine pour l’économie sociale. Mais la recherche historique me manquait et je cherchais un projet à réaliser dans mes temps libres. Mes critères: le sujet devait être léger, ludique, avec des sources abondantes et facilement consultables et devait se faire facilement à temps perdu. Les faux répondaient à tous ces critères.
 
 Ce site a été développé par mon conjoint sur Github et est fait avec 100% d’intelligence humaine.
 
