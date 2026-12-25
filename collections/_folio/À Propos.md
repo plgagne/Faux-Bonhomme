@@ -4,8 +4,11 @@ slug: a-propos
 weight: 1
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 # À Propos de moi
 =======
+=======
+>>>>>>> main
 Test
 # À Propos
 >>>>>>> main
