@@ -3,15 +3,7 @@ title: À Propos
 slug: a-propos
 weight: 1
 ---
-<<<<<<< HEAD
-<<<<<<< HEAD
 # À Propos de moi
-=======
-=======
->>>>>>> main
-Test
-# À Propos
->>>>>>> main
 
 {% include figure.html filename="/ressources/a-propos/moi.jpg" class="float right" figcaption="En compagnie du vrai Bonhomme" %}
 
