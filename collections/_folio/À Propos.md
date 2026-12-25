@@ -3,6 +3,7 @@ title: À Propos
 slug: a-propos
 weight: 1
 ---
+Test
 # À Propos
 
 {% include figure.html filename="/ressources/a-propos/moi.jpg" class="float right" figcaption="En compagnie du vrai Bonhomme" %}
