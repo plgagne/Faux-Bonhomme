@@ -4,30 +4,30 @@ slug: men-without-hats
 title: "Men Without Hats"
 adresse:  4545, avenue Pierre-De Coubertin, Montréal (Québec) H1V 0B2, Canada
 tags: autre, quebec
-publication:
+publication: 2026-12-26
+published: true
 ---
 # J. Bonhomme
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/men-without-hats/men-without-hats-pop-goes-the-world-first-year-pressing-1987-us-mercury-422-832-730-1-q-1-vintage-vinyl-record-album-2jpg.webp" figcaption="" class="" %}
-{% include figure.html filename=/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/Band album.jpg.avif"" figcaption="" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/band_album.jpg" figcaption="" class="" %}
 <!-- fin-carrousel -->
 
-De très rares faux ne représentent pas un Carnaval local, mais sont dans la catégorie autre. C'est particulièrement difficile de faire de la recherche sur ces faux comme la plupart des informations les concernant se trouvaient dans des magazines ou dans des entrevues télé. Comme ces sources sont difficilement accessibles ou même des fois carrément perdues (c'est le cas de beaucoup de contenu de Musique plus), la rédaction de ces articles sort de mon processus de recherche habituel.
+De très rares faux ne représentent pas un carnaval local, mais sont dans la catégorie autre. C'est particulièrement difficile de faire de la recherche sur ces faux comme la plupart des informations les concernant se trouvaient dans des magazines ou dans des entrevues télé. Comme ces sources sont difficilement accessibles ou même des fois carrément perdues, c'est le cas de beaucoup de contenu de la chaîne Musique Plus, la rédaction de ces articles sort de mon processus de recherche habituel.
 
-J'ai eu envie de faire un article plus léger pour le temps des fêtes, mais aussi de parler d'un personnage qui a amené la culture québécoise un peu partout: Le Faux Bonhomme du groupe Men Without Hats, mais aussi les deux dizaines de faux d'un de leurs vidéoclips. Je remercie Cory White de Shocore Music Inc. et MWH Entertainment Inc. d'avoir répondu à mes questions afin de rendre cet article un peu plus étoffé!
+J'ai eu envie de faire un article plus léger pour le temps des fêtes, mais aussi de parler d'un personnage qui a amené la culture québécoise un peu partout: le faux bonhomme du groupe *Men Without Hats*, mais aussi les deux dizaines de faux d'un de leurs vidéoclips. Je remercie l'agent du groupe Cory White de *Shocore Music Inc.* et *MWH Entertainment Inc.* d'avoir répondu à mes questions afin de rendre cet article un peu plus étoffé!
 
 ## Le groupe
 
-Men Without Hats est un groupe canadien new-wave très populaire dans les années 80. On les connaît principalement grâce au grand succès de leur second album studio, «The Safety Dance» qui a passé quatre semaines dans le «Billboard Hot 100» aux États-Unis. Au Canada, leur chanson «Pop Goes the World» de leur troisième album a aussi connu un succès majeur.
+*Men Without Hats* est un groupe canadien new-wave très populaire dans les années 80. On les connaît principalement grâce au grand succès de leur second album studio, *The Safety Dance* qui a passé quatre semaines dans le *Billboard Hot 100* aux États-Unis. Au Canada, leur chanson *Pop Goes the World* de leur troisième album a aussi connu un succès majeur.
 
-## Pop Goes the World et la première apparition de J. Bonhomme
+## *Pop Goes the World* et la première apparition de J. Bonhomme
 
-J. Bonhomme a été créé par le chanteur du groupe, Ivan Doroschuk. Sur l'album concept Pop Goes the World et sa chanson titre, un groupe fictif fut inventé, The Human Race. J. Bonhomme en est le batteur. L'inspiration est venue du batteur du Groupe Led Zeppelin, John Bonham.... donc Jean Bonhomme. Le costume fut acheté au costumier Ponton dans le vieux Montréal en 1987. On avait pu voir ce costume en 1984 dans une publicité de Labatt pour leur bière Carnaval.
-
+J. Bonhomme a été créé par le chanteur du groupe, Ivan Doroschuk. Sur l'album concept *Pop Goes the World* et sa chanson titre, un groupe fictif fut inventé, *The Human Race*. J. Bonhomme en est le batteur. L'inspiration est venue du batteur du groupe *Led Zeppelin*, John Bonham.... donc Jean Bonhomme. Le costume fut acheté au costumier [Ponton](https://www.pontoncostumes.com) dans le vieux Montréal en 1987. On avait pu voir ce costume en 1984 dans une publicité de Labatt pour leur bière Carnaval.
 <iframe width="560" height="315" src="https://www.youtube.com/embed/6OhrCeX8J0I?si=vWTrqzdqb2X-rKGz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Leur second succès du groupe «Pop Goes the World» a un vidéoclip éclaté où on voit l'apparition de J. Bonhomme. On le mentionne aussi dans les paroles. Bonhomme a même fait sembler joué dans certains concerts à la batterie, dont une prestation que j'ai pu trouver.
+Le second succès du groupe, *Pop Goes the World*, a un vidéoclip éclaté où on voit l'apparition de J. Bonhomme. On le mentionne aussi dans les paroles. Bonhomme a même fait sembler de jouer dans certains concerts à la batterie, dont une prestation que j'ai pu trouver.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3zUUtf7gOe8?si=DEXCNN47Rtt-sITt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -39,7 +39,7 @@ Leur second succès du groupe «Pop Goes the World» a un vidéoclip éclaté o�
 <!-- fin-carrousel -->
 
 >Ladies and gentlemen, boys and girls\
->Pop Goes the World by Men Without Hats
+>Pop Goes the World by *Men Without Hats*
 >
 >Johnny played guitar, Jenny played bass\
 >Name of the band is The Human Race\
@@ -87,9 +87,9 @@ Leur second succès du groupe «Pop Goes the World» a un vidéoclip éclaté o�
 >(Pop goes the world)
 >(Pop goes the world)
 
-## Where Do The Boys Go ou la multiplication de J. Bonhomme
+## *Where Do The Boys Go* ou la multiplication de J. Bonhomme
 
-Sorti en 1984, contrairement à Pop Goes the World, les paroles de cette chanson n'ont aucun lien évident avec Bonhomme. On peut voir dans le vidéoclip plus d'une vingtaine de faux bonhommes en plus de J. Bonhomme. On les voit à des endroits iconiques de Montréal: le restaurant Gibeau Orange Julep, le stade olympique et la biosphère. La vingtaine de costumes avait été louée à Ponton pour le tournage.
+Sorti en 1984, contrairement à *Pop Goes the World*, les paroles de cette chanson n'ont aucun lien évident avec Bonhomme. On peut voir dans le vidéoclip plus d'une vingtaine de faux bonhommes en plus de J. Bonhomme. On les voit à des endroits iconiques de Montréal: le restaurant Gibeau Orange Julep, le stade Olympique et la Biosphère. La vingtaine de costumes avait été louée à Ponton pour le tournage.
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/men-without-hats/men_without_hats_-_where_do_the_boys_go_2.png" figcaption="" class="" %}
@@ -104,10 +104,13 @@ Sorti en 1984, contrairement à Pop Goes the World, les paroles de cette chanson
 Ces faux semblent avoir été loués avant et après par certains carnavals de la province. On les retrouve un peu partout dans les années 80, 90 et même 2000.
 
 <!-- carrousel -->
-{% include figure.html filename="/ressources/men-without-hats/blainville.jpg" figcaption="Blainville" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/blainville.jpg" figcaption="Blainville" class="portrait" %}
+{% include figure.html filename="/ressources/men-without-hats/cpe_enfant_lumiere.jpg" figcaption="CPE Enfant Lumière" class="portrait" %}
+{% include figure.html filename="/ressources/men-without-hats/st-andre-avelin.png" figcaption="St-André-Avelin" class="" %}
+<!-- fin-carrousel -->
+<!-- carrousel -->
 {% include figure.html filename="/ressources/men-without-hats/chapitre_fort_saint-jean_branch.jpg" figcaption="Chapitre Fort Saint-Jean Branch" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/coaticook.jpg" figcaption="Coaticook" class="" %}
-{% include figure.html filename="/ressources/men-without-hats/cpe_enfant_lumiere.jpg" figcaption="CPE Enfant Lumière" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/hawksbury_1964.png" figcaption="Hawksbury 1964" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/hochelaga.jpg" figcaption="Hochelaga" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/le_gardeur_1990.png" figcaption="Le Gardeur 1990" class="" %}
@@ -115,17 +118,16 @@ Ces faux semblent avoir été loués avant et après par certains carnavals de l
 {% include figure.html filename="/ressources/men-without-hats/ottawa_1966.png" figcaption="Ottawa 1966" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/saint-lazare_2.jpg" figcaption="Saint-Lazare" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/saint-zotique.jpg" figcaption="Saint-Zotique" class="" %}
-{% include figure.html filename="/ressources/men-without-hats/st-andre-avelin.png" figcaption="St-André-Avelin" class="" %}
-{% include figure.html filename="/ressources/men-without-hats/tracy_1977.pdf" figcaption="Tracy 1977" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/tracy_1977.jpg" figcaption="Tracy 1977" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/varennes.jpg" figcaption="Varennes" class="" %}
 <!-- fin-carrousel -->
 
 ## La fin de J. Bonhomme
 
-Le costume de J. Bonhomme a été revendu au costumier plusieurs années plus tard. De nos jours, on voit de temps en temps l'utilisation de l'image de J. Bonhomme ou du Bonhomme de la ville de Québec sur les médias sociaux du groupe. C'est toujours amusant de voir des fan d'en dehors du Québec se questionner sur ceux-ci. Je dois avouer que sans contexte (et même avec contexte des fois, je l'avoue), les bonhommes sont vraiment étranges! Chose certaine, ce groupe iconique a vraiment pu porter honneur au Carnaval à travers les années!
+Le costume de J. Bonhomme a été revendu au costumier plusieurs années plus tard. De nos jours, on voit de temps en temps l'utilisation de l'image de J. Bonhomme ou du Bonhomme de la ville de Québec sur les médias sociaux du groupe. C'est toujours amusant de voir des fan de l'extérieur du Québec se questionner sur ceux-ci. Je dois avouer que sans contexte (et même avec contexte des fois, je l'avoue), les bonhommes sont vraiment étranges! Chose certaine, ce groupe iconique a vraiment pu faire rayonner le Québec et la culture des carnavals à travers les années!
 
 <!-- carrousel -->
-{% include figure.html filename="/ressources/men-without-hats/capture_decran_le_2026-12-18_a_210433.png" figcaption="" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/bonhomme.png" figcaption="" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/480507644_672721641748661_8974252249242398184_n.jpg" figcaption="" class="" %}
 {% include figure.html filename="/ressources/men-without-hats/481229048_679511017736390_7178954993560908332_n.jpg" figcaption="" class="" %}
 <!-- fin-carrousel -->
