@@ -10,9 +10,9 @@ publication:
 
 {% include figure.html filename="/ressources/men-without-hats/men-without-hats-pop-goes-the-world-first-year-pressing-1987-us-mercury-422-832-730-1-q-1-vintage-vinyl-record-album-2jpg.webp" figcaption="" class="" %}
 
-De très rares faux ne représentent pas un Carnaval local, mais sont dans la catégorie autre. C'est particulièrement difficile de faire de la recherche sur ces faux comme la plupart des informations les concernant se trouvaient dans des magazines ou dans des entrevues télé. Comme ces sources sont difficilement accessibles ou même des fois carrément perdues (c'est le cas de beaucoup de contenu de Musique plus), la rédaction de ces articles sort de mon processus de recherche habituel. 
+De très rares faux ne représentent pas un Carnaval local, mais sont dans la catégorie autre. C'est particulièrement difficile de faire de la recherche sur ces faux comme la plupart des informations les concernant se trouvaient dans des magazines ou dans des entrevues télé. Comme ces sources sont difficilement accessibles ou même des fois carrément perdues (c'est le cas de beaucoup de contenu de Musique plus), la rédaction de ces articles sort de mon processus de recherche habituel.
 
-J'ai eu envie de faire un article plus léger pour le temps des fêtes, mais aussi de parler d'un personnage qui a amené la culture québécoise un peu partout: Le Faux Bonhomme du groupe Men Without Hats, mais aussi les deux dizaines de faux d'un de leurs vidéoclips. Je remercie Cory White de Shocore Music Inc. et MWH Entertainment Inc. d'avoir répondu à mes questions afin de rendre cet article un peu plus étoffé! 
+J'ai eu envie de faire un article plus léger pour le temps des fêtes, mais aussi de parler d'un personnage qui a amené la culture québécoise un peu partout: Le Faux Bonhomme du groupe Men Without Hats, mais aussi les deux dizaines de faux d'un de leurs vidéoclips. Je remercie Cory White de Shocore Music Inc. et MWH Entertainment Inc. d'avoir répondu à mes questions afin de rendre cet article un peu plus étoffé!
 
 ## Le groupe 
 
@@ -97,13 +97,13 @@ Pop goes the world
 (Pop goes the world)
 (Pop goes the world)
 
-https://youtu.be/3zUUtf7gOe8?si=T5efTvB7_gXOUsH3
+[Vidéoclip](https://youtu.be/3zUUtf7gOe8?si=T5efTvB7_gXOUsH3)
 
-## Where do the boys go ou la multiplication de J. Bonhomme
+## Where Do The Boys Go ou la multiplication de J. Bonhomme
 
-https://youtu.be/8T3N6a24A9I?si=-agVlPXZbizlfgml
+[Where do the boys go](https://youtu.be/8T3N6a24A9I?si=-agVlPXZbizlfgml)
 
-Sorti en 1984, contrairement à Pop Goes the World, les paroles de cette chanson n'ont aucun lien évident avec Bonhomme. On peut voir dans le vidéoclip plus d'une vingtaine de faux bonhommes en plus de J. Bonhomme. On les voit à des endroits iconiques de Montréal: le restaurant Gibeau Orange Julep, le stade olympique et la biosphère. La vingtaine de costumes avait été louée à Ponton pour le tournage. 
+Sorti en 1984, contrairement à Pop Goes the World, les paroles de cette chanson n'ont aucun lien évident avec Bonhomme. On peut voir dans le vidéoclip plus d'une vingtaine de faux bonhommes en plus de J. Bonhomme. On les voit à des endroits iconiques de Montréal: le restaurant Gibeau Orange Julep, le stade olympique et la biosphère. La vingtaine de costumes avait été louée à Ponton pour le tournage.
 
 <!-- carrousel -->
 {% include figure.html filename="/ressources/men-without-hats/men_without_hats_-_where_do_the_boys_go_2.png" figcaption="" class="" %}
@@ -113,7 +113,7 @@ Sorti en 1984, contrairement à Pop Goes the World, les paroles de cette chanson
 {% include figure.html filename="/ressources/men-without-hats/men_without_hats_-_where_do_the_boys_go_7.png" figcaption="" class="" %}
 <!-- fin-carrousel -->
 
-Ces faux semblent avoir été loués avant et après par certains carnavals de la province
+Ces faux semblent avoir été loués avant et après par certains carnavals de la province.
 
 Galeries de faux similaires
 <!-- carrousel -->
@@ -133,11 +133,11 @@ Galeries de faux similaires
 {% include figure.html filename="/ressources/men-without-hats/varennes.jpg" figcaption="Varennes" class="" %}
 <!-- fin-carrousel -->
 
- ## Labatt
+## Labatt
 
-https://youtu.be/6OhrCeX8J0I?si=Xin-b-enchpHF_P7&t=11
+[Vidéoclip](https://youtu.be/6OhrCeX8J0I?si=Xin-b-enchpHF_P7&t=11)
 
-Cette publicité de 1984 met en valeur J. Bonhomme avant même qu'il soit vendu au groupe de musique.  
+Cette publicité de 1984 met en valeur J. Bonhomme avant même qu'il soit vendu au groupe de musique.
 
 ## Aujourd'hui
 
