@@ -25,16 +25,17 @@ Le village de Sainte-Apolline-de-Patton, ici appelé Saint-Apolline a eu un Carn
 
 L'histoire du Carnaval de Saint-Apolline commence dans le village voisin. Depuis 1966, on tient un Carnaval à l'école secondaire Dumais de Saint-Paul. L'école accueille les jeunes des municipalités du haut du comté de Montmagny dont ceux de Sainte-Apolline. En 1968, 1969, 1970 et 1971, les reines couronnées venaient de Sainte-Apolline.[^1][^2]
 
-{% include figure.html filename="/ressources/sainte-apolline-de-patton/image_1_le_peuple_organe_du_district_de_montmagny_19_fevrier_1970_page_9.jpg" figcaption="[^1]" class="" %}
+{% include figure.html filename="/ressources/sainte-apolline-de-patton/image_1_le_peuple_organe_du_district_de_montmagny_19_fevrier_1970_page_9.jpg" figcaption="La reine de 1970[^1]" class="portrait" %}
 
-{% include figure.html filename="/ressources/sainte-apolline-de-patton/image_2_le_peuple_organe_du_district_de_montmagny_4_mars_1971_page_10.jpg" figcaption="[^2]" class="" %}
+{% include figure.html filename="/ressources/sainte-apolline-de-patton/image_2_le_peuple_organe_du_district_de_montmagny_4_mars_1971_page_10.jpg" figcaption="Le drôle de Bonhomme présent au Carnaval de l'école Dumais[^2]" class="" %}
 
-## 1972 
+## 1972
+
 Le premier Carnaval de Sainte-Apolline a lieu en 1972. Il comprend plusieurs activités et épreuves qui reviendront pour les deux prochaines décennies: un concours de monuments de glace, un rallye de motos-neige, des compétitions sur la patinoire, du sciot, de la scie mécanique et de la souque à la corde. On note aussi des prix de présence comme un stéréo, une peinture et un chèque de 10$. La Reine de 1972 fut Line 1er et le Bonhomme est personnifié par Wilson Mercier. On note aussi l'épreuve du «tapecul» qui reviendra aussi dans les prochaines éditions avec plus de détails. [^4]
 
-{% include figure.html filename="/ressources/sainte-apolline-de-patton/image_3_le_peuple_organe_du_district_de_montmagny_24_fevrier_1972_page_6.jpg" figcaption="[^4]" class="" %} 
+{% include figure.html filename="/ressources/sainte-apolline-de-patton/image_3_le_peuple_organe_du_district_de_montmagny_24_fevrier_1972_page_6.jpg" figcaption="[^4]" class="" %}
 
-## 1973 
+## 1973
 
 La présentation des duchesses a eu lieu le 16 décembre 1972 à la salle paroissiale. Les jeunes femmes avaient jusqu'au 2 décembre pour présenter leur candidature au bureau de poste du village.[^5][^6] On annonce cette édition avec la thématique le «Carnaval de tout le Monde». On tient les mêmes activités que l'année précédente: un rallye de moto-neige, des compétitions sur glace avec des courses de patins, un concours de scie mécanique, du ballon-balai de la souque à la corde, un souper canadien et une soirée avec orchestre. Encore une fois, l'épreuve du tapecul revient. (On) «promet pour la circonstance : des descentes effrénées à flanc de montagne.»[^7]
 
@@ -64,7 +65,7 @@ Le 4e Carnaval a quelques nouveautés: le 9 février a lieu une activité appel�
 
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_8-19_le_peuple-courrier_de_la_cote-du-sud_19_fevrier_1975_cahier_1_page_29.jpg" figcaption="[^19]" class="" %}
 
-## 1976 
+## 1976
 
 Le cinquième Carnaval débute le 18 janvier avec la présentation des duchesses et se termine le 22 février. La thématique de cette année est «Partons ensemble».[^21] On tient des compétitions sur glace, un rallye de motoneige, des danses avec orchestre et le tapecul. [^20] La soirée de couronnement est prévue le 8 février et quatre duchesses tentent de remporter le titre de reine: Monique Nadeau, Louise Desjardins, Rollande Nadeau et Ghyslaine Lachance. C'est Ghyslaine Lachance qui est finalement couronnée.
 
@@ -74,15 +75,15 @@ Le cinquième Carnaval débute le 18 janvier avec la présentation des duchesses
 
 Contrairement aux autres années, on a plus d'une dizaine de sources qui donne beaucoup de détails sur cette édition du Carnaval. Il a lieu entre le 15 janvier et le 12 mars. On ouvre les festivités avec l'arrivée du Bonhomme Carnaval et la présentation des duchesses lors d'une soirée dansante avec orchestre. Entre le 16 et le 29 janvier, les seules activités sont les tournois de hockey, 18 ans et plus, Pee-wee et 15 à 17 ans. Par la suite se tient un rallye de moto-neige, des tournois de ballon-balai pour hommes et femmes, l'épreuve du tapecul et un tournoi de Charlemagne.
 
-Les jeunes filles entre 16 et 25 ans sont invitées à se présenter comme duchesse. On précise que «celles qui se sont déjà présentées, mais qui n'ont pas été élues reines ont droit de répéter l'expérience.» Chose qu'on voit rarement dans les carnavals, mais je n'ai pas pu constater une duchesse qui aurait fait l'expérience deux fois. [^23] Johanne Bernier, Suzette Collin et Lise Nadeau sont les trois duchesses. [^24] La reine Suzette 1re est couronnée le 13 février lors d'une soirée dansante. 
+Les jeunes filles entre 16 et 25 ans sont invitées à se présenter comme duchesse. On précise que «celles qui se sont déjà présentées, mais qui n'ont pas été élues reines ont droit de répéter l'expérience.» Chose qu'on voit rarement dans les carnavals, mais je n'ai pas pu constater une duchesse qui aurait fait l'expérience deux fois. [^23] Johanne Bernier, Suzette Collin et Lise Nadeau sont les trois duchesses. [^24] La reine Suzette 1re est couronnée le 13 février lors d'une soirée dansante.
 
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_11-26_le_peuple-courrier_de_la_cote-du-sud_16_mars_1977_cahier_3_page_3.jpg" figcaption="[^26]" class="" %}
 
-On termine le Carnaval le 12 mars avec un buffet froid en l'honneur de la reine et des duchesses. La soirée a lieu à la salle du couvent avec l'orchestre «Les Blue stars». On profite de l'occasion pour remettre les trophées des gagnants des différentes activités. [^25] La reine et les duchesses se sont fait donner un séchoir à cheveux. «Les dames de compagnie ainsi que le bonhomme ont reçu chacun un billet de Loto Canada pour le travail qu'ils avaient accompli.»[^26] 
+On termine le Carnaval le 12 mars avec un buffet froid en l'honneur de la reine et des duchesses. La soirée a lieu à la salle du couvent avec l'orchestre «Les Blue stars». On profite de l'occasion pour remettre les trophées des gagnants des différentes activités. [^25] La reine et les duchesses se sont fait donner un séchoir à cheveux. «Les dames de compagnie ainsi que le bonhomme ont reçu chacun un billet de Loto Canada pour le travail qu'ils avaient accompli.»[^26]
 
 ## 1978
 
-Le septième Carnaval de 1978 a eu lieu du 15 janvier au 4 mars, mais on en sait peu sur la programmation ou la cour royale. On apprend l'année suivante que la reine était Lise 1re Bernier. On parle de compétitions de patins sur glace, d'un rallye de motoneige, [^27] de Charlemagne ainsi que de nombreux tirages. 
+Le septième Carnaval de 1978 a eu lieu du 15 janvier au 4 mars, mais on en sait peu sur la programmation ou la cour royale. On apprend l'année suivante que la reine était Lise 1re Bernier. On parle de compétitions de patins sur glace, d'un rallye de motoneige, [^27] de Charlemagne ainsi que de nombreux tirages.
 
 ## 1979
 
@@ -94,22 +95,22 @@ Trois duchesses se battaient pour le titre de reine: Linda Bernier, Brigitte Mer
 
 ## 1980
 
-Le Carnaval 1980 a lieu du 15 décembre 1979 au 16 février 1980. On note quelques petits changements comparés aux autres éditions presque toutes similaires de la dernière décennie. Non seulement le Carnaval commence en décembre au lieu de janvier, mais on note la présence d'une publiciste et d'articles plus étoffés. Celui-ci débute en décembre avec la soirée de présentation des duchesses avec un orchestre: on a encore trois duchesses qui ont cette fois-ci un commanditaire: Claudette 1re Gagné, représentant la Fabrique, Rollande 1re Tanguay, le Cercle des Fermières, Nancy 1re Filion, les Loisirs et Nathalie 1re Bertrand, les étudiants.[^32] On rajoute une nouvelle activité, on parle d'un marché aux puces qui eut lieu pendant deux jours. Mais on retrouve les mêmes activités qu'avant: un tournoi de Charlemagne, un concours de monuments de glace et le tapecul. Le couronnement de la reine est prévu le 2 février et c'est Nancy Fillion qui remporte le titre devant 400 personnes.[^34]: Le Carnaval se termine le 16 février lors d'une soirée de danse avec orchestre.[^33] 
+Le Carnaval 1980 a lieu du 15 décembre 1979 au 16 février 1980. On note quelques petits changements comparés aux autres éditions presque toutes similaires de la dernière décennie. Non seulement le Carnaval commence en décembre au lieu de janvier, mais on note la présence d'une publiciste et d'articles plus étoffés. Celui-ci débute en décembre avec la soirée de présentation des duchesses avec un orchestre: on a encore trois duchesses qui ont cette fois-ci un commanditaire: Claudette 1re Gagné, représentant la Fabrique, Rollande 1re Tanguay, le Cercle des Fermières, Nancy 1re Filion, les Loisirs et Nathalie 1re Bertrand, les étudiants.[^32] On rajoute une nouvelle activité, on parle d'un marché aux puces qui eut lieu pendant deux jours. Mais on retrouve les mêmes activités qu'avant: un tournoi de Charlemagne, un concours de monuments de glace et le tapecul. Le couronnement de la reine est prévu le 2 février et c'est Nancy Fillion qui remporte le titre devant 400 personnes.[^34]: Le Carnaval se termine le 16 février lors d'une soirée de danse avec orchestre.[^33]
 
 <div class="gallery">
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_13-34_le_peuple-courrier_de_la_cote-du-sud_6_fevrier_1980_cahier_1_page_2.jpg" figcaption="[^34]" class="" %}
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_14-35_le_peuple-courrier_de_la_cote-du-sud_19_mars_1980_cahier_1_page_12.jpg" figcaption="[^35]" class="" %}
 </div>
 
-## 1981 
+## 1981
 
-Le 10e Carnaval a lieu du 17 janvier au 1er mars. Cette fois-ci c'est quatre duchesses qui tentent de remporter le titre de reine: Diane Desjardins, Aline Denault, Josée Marceau et Suzon Lachance. Suzon Lachance devient reine. On voit encore un concours de monuments de glace, mais aussi un concours pour trouver un nom au nouveau chalet des sports. On voit encore un rallye de motoneige, une promenade aux flambeaux, un tournoi de Charlemagne et des activités sur la patinoire. La soirée de couronnement a eu lieu le 14 février. [^36] Le Carnaval s'est terminé avec un souper canadien et la remise des trophées. 
+Le 10e Carnaval a lieu du 17 janvier au 1er mars. Cette fois-ci c'est quatre duchesses qui tentent de remporter le titre de reine: Diane Desjardins, Aline Denault, Josée Marceau et Suzon Lachance. Suzon Lachance devient reine. On voit encore un concours de monuments de glace, mais aussi un concours pour trouver un nom au nouveau chalet des sports. On voit encore un rallye de motoneige, une promenade aux flambeaux, un tournoi de Charlemagne et des activités sur la patinoire. La soirée de couronnement a eu lieu le 14 février. [^36] Le Carnaval s'est terminé avec un souper canadien et la remise des trophées.
 
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_16-36-_le_peuple-courrier_de_la_cote-du-sud_7_janvier_1981_cahier_1_page_8.jpg" figcaption="[^36]" class="" %}
 
-## 1982 
+## 1982
 
-Le 11e Carnaval de Ste-Apoline eut lieu du 16 janvier au 27 mars. Il devait se terminer le 6 mars, mais la soirée aurait été «contremandée».[^40] On y trouve des tournois de ballon-balai, un tournoi de Charlemagne, un rallye de motoneige, une parade aux flambeaux et la soirée de couronnement le 20 février. Par la suite, on a fait un souper canadien et la soirée de clôture du Carnaval avec le groupe «Les Rétros».[^37] [^39] On dit aussi qu'on va faire tirer l'effigie du Bonhomme au cours de la soirée, mais je n'ai pas trouvé d'explication sur ce que ça voulait dire. 
+Le 11e Carnaval de Ste-Apoline eut lieu du 16 janvier au 27 mars. Il devait se terminer le 6 mars, mais la soirée aurait été «contremandée».[^40] On y trouve des tournois de ballon-balai, un tournoi de Charlemagne, un rallye de motoneige, une parade aux flambeaux et la soirée de couronnement le 20 février. Par la suite, on a fait un souper canadien et la soirée de clôture du Carnaval avec le groupe «Les Rétros».[^37] [^39] On dit aussi qu'on va faire tirer l'effigie du Bonhomme au cours de la soirée, mais je n'ai pas trouvé d'explication sur ce que ça voulait dire.
 
 Quatre duchesses se battaient pour le titre de reine: Nancy Gaudreau, Marlyn Bertrand, Guylaine Langlois et Nicole Couture. La reine fut décidée selon le principe des capsules accumulées selon le nombre de billets vendus. Nancy, Marlyn et Nicole avaient vendu la totalité de leurs billets, soit 400. Guylaine était la seule qui n'avait pas réussi à sa tâche. Elle avait accumulé 37 capsules au lieu des 40 maximum, soit une par 10 billets vendus. C'est Nancy 1re qui devient reine comme elle obtient ses 13 capsules avant les autres selon le hasard. Le Carnaval fini le 6 mars avec un souper canadien. Les prix de l'année étaient des sommes de 150$, 50$ et une chaise berçante. [^38]
 
@@ -141,7 +142,7 @@ portaient les numéros 95 et 270 ont été réclamés par MM Guy Boulet et Gasto
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_e2_45.png" figcaption="Des macarons de ma collection personnelle utilisés pour les tirages. Je n'en ai pas trouvé du Carnaval de Sainte-Apolline" class="" %}
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_e3_46.png" figcaption="" class="" %}
 
-## 1985 
+## 1985
 
 Le Carnaval de 1985 a lieu jusqu'au 2 mars et s'échelonne sur sept fins de semaine. On a encore quatre duchesses: Sylvie Côté, Vicky Nadeau, Ginette Lachance et Johanne Boutin. Le couronnement de la reine eut lieu le 23 février lors d'une soirée avec orchestre à la salle paroissiale[^47]. La soirée de clôture met en vedette une soirée rock. [^48] C'est finalement Vicky Nadeau qui devient reine comme on a pigé ses dix capsules avant les autres. On a aussi fait tirer les prix du Carnaval: un four micro-ondes, une télévision couleur, une radio et 100$.
 
@@ -167,7 +168,7 @@ Le 19e Carnaval de Ste-Apolline a lieu du 16 janvier au 5 mars avec de nouvelles
 
 ## 1989
 
-Le Carnaval commence le 14 janvier pour terminer le 4 mars, soit une durée de huit fins de semaine. Les duchesses sont Stéphanie Nadeau, Isabelle Nadeau, Julie Lafontaine , Isabelle Dion. Stéphaie Nadeau devient reine suite au tirage de capsules. Toutes les duchesses avaient un maximum de 30 capsules maximum. 
+Le Carnaval commence le 14 janvier pour terminer le 4 mars, soit une durée de huit fins de semaine. Les duchesses sont Stéphanie Nadeau, Isabelle Nadeau, Julie Lafontaine , Isabelle Dion. Stéphaie Nadeau devient reine suite au tirage de capsules. Toutes les duchesses avaient un maximum de 30 capsules maximum.
 
 Neuf équipes inscrites au tournoi de hockey. Il y a encore un rallye de nuit de raquettes sur un trajet de 2km avec trente personnes inscrites. On trouve aussi du bingo, une journée des jeunes, une soirée canadienne, un tournoi de Charlemagne[^58] et une soirée de clôture avec le groupe de rock commercial «Relax». [^59]
 
@@ -179,7 +180,7 @@ Neuf équipes inscrites au tournoi de hockey. Il y a encore un rallye de nuit de
 
 On trouve certaines nouveautés pour ce dernier Carnaval de Sainte-Apolline soit un jeu double défi, une soirée disco et un concours de lipsing où « les plus braves ont performé sous les traits de Mitsou et Vanessa Paradis».  [^61]
 
-Les duchesses, Karine Nadeau, Linda Nicole, Nancy Marceau et Guylaine Maltais sont présentées le 13 janvier lors de la soirée d'ouverture. L'orchestre «Entregent» joua après un souper où plus de 200 personnes étaient présentes. Les duchesses devaient écouler 300 livrets de billets chacune et ce fut finalement Karine Nadeau qui fut élue reine devant une salle bondée. 
+Les duchesses, Karine Nadeau, Linda Nicole, Nancy Marceau et Guylaine Maltais sont présentées le 13 janvier lors de la soirée d'ouverture. L'orchestre «Entregent» joua après un souper où plus de 200 personnes étaient présentes. Les duchesses devaient écouler 300 livrets de billets chacune et ce fut finalement Karine Nadeau qui fut élue reine devant une salle bondée.
 
 On voit les activités habituelles: rallye de nuit en raquette avec plus de 24 participants, une journée des jeunes, un tournoi de hockey et un patinothon. Le bal de la reine eut lieu le 24 février et la soirée de clôture le 17 mars avec le groupe «Shoe-clack».[^60] Pour cette édition, on note que le recrutement de bénévoles pour l'organisation du Carnaval est difficile. On note aussi que le Carnaval de la ville de Saint-François n'existe plus pour cette raison. Chose certaine, cet article est annonciateur comme il s'agit vraisemblablement de la dernière édition pour le Carnaval de Sainte-Apolline. [^62]
 
@@ -191,14 +192,13 @@ On voit les activités habituelles: rallye de nuit en raquette avec plus de 24 p
 
 ## Bonhomme
 
-Bonhomme apparaît pour la première fois en 1977 et pour la dernière fois en 1990. Cet âge de 13 ans est très respectable pour un Faux. Il semble avoir été en bon état même dans ses dernières années. Il a une petite tête très ronde avec des sourcils peints foncés et de très petits yeux qui servent à la personne à l'intérieur à voir. Son nez est petit et peint et sa bouche n'a pas d'ouverture. Il a un costume pâle avec trois boutons, une ceinture à la taille de couleur unie assortie à son foulard avec des franges. Sa tuque est particulière: elle est très petite et le pompon repose sur le dessus. Elle est solide, semble aussi fait en papier maché et elle ne retombe pas sur le côté ou l'arrière. Bonhomme a deux oreilles peintes en couleur foncée. Il porte des mitaines qui contrastent avec son costume pâle. Il a un air timide. On le voit toujours sur des photos avec les membres de la cour royale et jamais en animation. Il fait partie de la fête et on en parle non pas comme un Bonhomme mystérieux, mais comme un autre bénévole ou membre de la cour royale. On mentionne souvent qui est la personne qui l'anime. 
+Bonhomme apparaît pour la première fois en 1977 et pour la dernière fois en 1990. Cet âge de 13 ans est très respectable pour un Faux. Il semble avoir été en bon état même dans ses dernières années. Il a une petite tête très ronde avec des sourcils peints foncés et de très petits yeux qui servent à la personne à l'intérieur à voir. Son nez est petit et peint et sa bouche n'a pas d'ouverture. Il a un costume pâle avec trois boutons, une ceinture à la taille de couleur unie assortie à son foulard avec des franges. Sa tuque est particulière: elle est très petite et le pompon repose sur le dessus. Elle est solide, semble aussi fait en papier maché et elle ne retombe pas sur le côté ou l'arrière. Bonhomme a deux oreilles peintes en couleur foncée. Il porte des mitaines qui contrastent avec son costume pâle. Il a un air timide. On le voit toujours sur des photos avec les membres de la cour royale et jamais en animation. Il fait partie de la fête et on en parle non pas comme un Bonhomme mystérieux, mais comme un autre bénévole ou membre de la cour royale. On mentionne souvent qui est la personne qui porte le costume.
 
 {% include figure.html filename="/ressources/sainte-apolline-de-patton/image_10_1977_sainte-apolline-de-patton_1977.jpg" figcaption="[^65]" class="" %}
 
 ## Conclusion
 
-Je dois dire que malgré les nombreuses sources qui ont rendu la recherche d'informations très facile, j'ai eu de la difficulté avec la rédaction de cet article comme on a peu d'informations non factuelles ou de souvenirs de gens qui y ont participé. On peut voir que c'était un Carnaval qui paraissait bien organisé et populaire qui misait sur la même formule gagnante année après année. 
-
+Je dois dire que malgré les nombreuses sources qui ont rendu la recherche d'informations très facile, j'ai eu de la difficulté avec la rédaction de cet article comme on a peu d'informations non factuelles ou de souvenirs de gens qui y ont participé. On peut voir que c'était un Carnaval qui paraissait bien organisé et populaire qui misait sur la même formule gagnante année après année.
 
 [^1]: Le peuple organe du district de Montmagny, 19 février 1970, page 9
 [^2]: Le peuple organe du district de Montmagny, 4 mars 1971, page 10
@@ -245,7 +245,7 @@ Je dois dire que malgré les nombreuses sources qui ont rendu la recherche d'inf
 [^43]: Le peuple-courrier de la Côte-du-Sud, 11 janvier 1984, Cahier 1 page 20
 [^44]: Le peuple-courrier de la Côte-du-Sud, 1 février 1984, Cahier 1 page 8
 [^45]: Le peuple-courrier de la Côte-du-Sud, 22 février 1984, Cahier 1 page 1
-[^46]: Le peuple-courrier de la Côte-du-Sud, 22 février 1984, Cahier 1 page 
+[^46]: Le peuple-courrier de la Côte-du-Sud, 22 février 1984, Cahier 1 page
 [^47]: Le peuple-courrier de la Côte-du-Sud, 16 janvier 1985, Cahier 1 page 18
 [^48]: Le peuple-courrier de la Côte-du-Sud, 27 février 1985, page 8
 [^49]: Le peuple-courrier de la Côte-du-Sud, 6 mars 1985, Cahier 1 page 6
@@ -264,4 +264,4 @@ Je dois dire que malgré les nombreuses sources qui ont rendu la recherche d'inf
 [^62]: L'Oie blanche, vol5, no13, 1990-03-05, page 19
 [^63]: L'Oie blanche, vol5, no12, 1990-02-05, page 15
 [^64]: L'Oie blanche, vol5, no16, 1990-04-23, page 26
-[^65]: Archives de la Côte-Sud, Le Peuple-Courrier, 19 janvier 1977 
+[^65]: Archives de la Côte-Sud, Le Peuple-Courrier, 19 janvier 1977
