@@ -124,9 +124,9 @@ Ces faux semblent avoir été loués avant et après par certains carnavals de l
 
 ## Moonbeam
 
-*Mise à jour du 29 décembre. Merci à Stefan pour la découverte*
+**Mise à jour du 29 décembre. Merci à Stefan pour la découverte**
 
-Après ces deux vidéoclips, J. Bonhomme fait une très brève apparition au début du vidéo pour Moonbeam avant de tomber de l'échelle et de disparaître. 
+Après ces deux vidéoclips, J. Bonhomme fait une très brève apparition au début du vidéo pour Moonbeam avant de tomber de l'échelle et de disparaître.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IbHJ5mjQPzY?si=CLxkV3H_xWNdkInP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
