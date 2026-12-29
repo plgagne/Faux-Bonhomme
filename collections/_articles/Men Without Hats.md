@@ -122,6 +122,20 @@ Ces faux semblent avoir été loués avant et après par certains carnavals de l
 {% include figure.html filename="/ressources/men-without-hats/varennes.jpg" figcaption="Varennes" class="" %}
 <!-- fin-carrousel -->
 
+## Moonbeam
+
+*Mise à jour du 29 décembre. Merci à Stefan pour la découverte*
+
+Après ces deux vidéoclips, J. Bonhomme fait une très brève apparition au début du vidéo pour Moonbeam avant de tomber de l'échelle et de disparaître. 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IbHJ5mjQPzY?si=CLxkV3H_xWNdkInP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<!-- carrousel -->
+{% include figure.html filename="ressources/men-without-hats/1.png" figcaption="Légende" class="" %}
+{% include figure.html filename="ressources/men-without-hats/2.png" figcaption="Légende" class="" %}
+{% include figure.html filename="ressources/men-without-hats/3.png" figcaption="Légende" class="" %}
+<!-- fin-carrousel -->
+
 ## La fin de J. Bonhomme
 
 Le costume de J. Bonhomme a été revendu au costumier plusieurs années plus tard. De nos jours, on voit de temps en temps l'utilisation de l'image de J. Bonhomme ou du Bonhomme de la ville de Québec sur les médias sociaux du groupe. C'est toujours amusant de voir des fan de l'extérieur du Québec se questionner sur ceux-ci. Je dois avouer que sans contexte (et même avec contexte des fois, je l'avoue), les bonhommes sont vraiment étranges! Chose certaine, ce groupe iconique a vraiment pu faire rayonner le Québec et la culture des carnavals à travers les années!
