@@ -161,13 +161,13 @@ Pop goes the world
 &lt;iframe width="560" height="315" src="https://www.youtube.com/embed/IbHJ5mjQPzY?si=CLxkV3H_xWNdkInP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""&gt;&lt;/iframe&gt;
 &lt;!-- carrousel --&gt;
 &lt;figure class="figure "&gt;
-&lt;img class="figure_img" loading="lazy" src="/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/1.png" alt="" /&gt;
+&lt;img class="figure_img" loading="lazy" src="/ressources/men-without-hats/1.png" alt="" /&gt;
 &lt;/figure&gt;
 &lt;figure class="figure "&gt;
-&lt;img class="figure_img" loading="lazy" src="/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/2.png" alt="" /&gt;
+&lt;img class="figure_img" loading="lazy" src="/ressources/men-without-hats/2.png" alt="" /&gt;
 &lt;/figure&gt;
 &lt;figure class="figure "&gt;
-&lt;img class="figure_img" loading="lazy" src="/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/3.png" alt="" /&gt;
+&lt;img class="figure_img" loading="lazy" src="/ressources/men-without-hats/3.png" alt="" /&gt;
 &lt;/figure&gt;
 &lt;!-- fin-carrousel --&gt;
 &lt;h2 id="la-fin-de-j-bonhomme"&gt;La fin de J. Bonhomme&lt;/h2&gt;

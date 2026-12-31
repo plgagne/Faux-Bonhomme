@@ -131,9 +131,9 @@ Après ces deux vidéoclips, J. Bonhomme fait une très brève apparition au dé
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IbHJ5mjQPzY?si=CLxkV3H_xWNdkInP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <!-- carrousel -->
-{% include figure.html filename="/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/1.png" figcaption="" class="" %}
-{% include figure.html filename="/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/2.png" figcaption="" class="" %}
-{% include figure.html filename="/Users/annie/Library/Mobile Documents/com~apple~CloudDocs/Dossiers Annie Perso/Famille/Faux bonhomme/Faux bonhommes - articles/00_Autres/Men without hats/3.png" figcaption="" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/1.png" figcaption="" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/2.png" figcaption="" class="" %}
+{% include figure.html filename="/ressources/men-without-hats/3.png" figcaption="" class="" %}
 <!-- fin-carrousel -->
 
 ## La fin de J. Bonhomme
