@@ -61,11 +61,13 @@ Ce système ressemble beaucoup à celui des concours de beauté et enlève l'asp
 
 ## Le principe des capsules
 
+{% include figure.html filename="/ressources/comment-choisir-une-reine/capsules_2014_isle_aux_coudres" figcaption="" class="" %}
+
 Le principe du tirage par capsule est utilisé depuis 1959 au Carnaval de Québec et est très répandu dans les carnavals d'hiver. Le tout mélange hasard et participation. J'ai souvent pu lire dans certains articles que la reine choisie n'était pas nécessairement celle qui avait le plus de capsules. Le hasard fait les choses différemment! Ainsi, on utilise un boulier de bingo. Dans celui-ci, les duchesses ont des «capsules» comme on voit dans les machines distributrices pour les surprises. Elles y écrivent leur nom et les places dans le boulier. La première duchesse qui voit son nom ressortir du boulier un nombre prédéterminé est nommée reine.
 
-Au Carnaval de Gentilly, «Chaque duchesse aura droit à une capsule par 50 livrets vendus. La première à obtenir 6 capsules sera élue reine.[^12] À Québec, en 2015, «les duchesses devaient organiser des évènements afin de faire participer la population du secteur de la ville qu'elles représentent.[^8] À Sainte-Apolline-de-Patton, on mettait les capsules dans une ancienne baratte. Selon l'année, le nombre de capsules nécessaire pour devenir reine était de 5, 10, 13.
+{% include figure.html filename="/ressources/comment-choisir-une-reine/capsules_brebeuf" figcaption="" class="float left" %}
 
-# Sources
+Au Carnaval de Gentilly, «Chaque duchesse aura droit à une capsule par 50 livrets vendus. La première à obtenir 6 capsules sera élue reine.[^12] À Québec, en 2015, «les duchesses devaient organiser des évènements afin de faire participer la population du secteur de la ville qu'elles représentent.[^8] À Sainte-Apolline-de-Patton, on mettait les capsules dans une ancienne baratte. Selon l'année, le nombre de capsules nécessaire pour devenir reine était de 5, 10, 13.
 
 [^1]: Bonhomme Carnaval, 1960-1984, Archives nationales à Montréal, Fonds La Presse, (06M,P833,S4,D199), Photographe non identifié.
 [^2]: Le Droit, 10 janvier 1966
